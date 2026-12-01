@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:75bc47126d-seattle-happenings@nichkt.github.io
+DTSTAMP:20261201T001003Z
+SEQUENCE:0
+DTSTART:20261212T023000Z
+DTEND:20261212T033000Z
+SUMMARY:Cathay Post #186 — 2026 Christmas Holiday Party
+LOCATION:Joyale Seafood Restaurant\, 900 S. Jackson St\, Seattle\, WA\, 981
+ 04
+DESCRIPTION:RSVP by Friday\, December 4 Register here: https://forms.gle/jd
+ o8HCx7oTcwCjfu8\n\nhttps://nwasianweekly.com/community-calendar/cathay-pos
+ t-186-2026-christmas-holiday-party/
+URL:https://nwasianweekly.com/community-calendar/cathay-post-186-2026-chris
+ tmas-holiday-party/
+END:VEVENT
+END:VCALENDAR

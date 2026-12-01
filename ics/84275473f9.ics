@@ -4,18 +4,17 @@ PRODID:-//Nicholas Ton//Seattle Happenings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:b8492fe2af-seattle-happenings@nichkt.github.io
-DTSTAMP:20261112T185958Z
+UID:84275473f9-seattle-happenings@nichkt.github.io
+DTSTAMP:20261201T001003Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261130
-TRANSP:TRANSPARENT
+DTSTART:20261219T190000Z
+DTEND:20261220T013000Z
 SUMMARY:Nordstrom Santa Parade
 LOCATION:Nordstrom – Downtown Seattle\, 500 Pine Street\, Seattle\, WA\, 
  98101
-DESCRIPTION:Hours: 11 AM–5:30 PM\n\nThe holidays are here!\n\nhttps://www
- .parentmap.com/calendar/santa-parade-and-storytime-mrs-claus/2026-11-27/
+DESCRIPTION:The holidays are here!\n\nhttps://www.parentmap.com/calendar/sa
+ nta-parade-and-storytime-mrs-claus/2026-12-19/
 URL:https://www.parentmap.com/calendar/santa-parade-and-storytime-mrs-claus
- /2026-11-27/
+ /2026-12-19/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:66fc0f0970-seattle-happenings@nichkt.github.io
+DTSTAMP:20261201T001003Z
+SEQUENCE:0
+DTSTART:20261205T200000Z
+DTEND:20261206T010000Z
+SUMMARY:Theatre33's Annual Craft Fair
+LOCATION:Studio33\, Studio33\, 13259 Northeast 20th St\, WA
+DESCRIPTION:Join Theatre33 for a free\, family-friendly holiday craft marke
+ t featuring local makers\, refreshments\, children's activities\, outdoor 
+ carolers\, and a special…\n\nhttps://bellevuewa.gov/events/theatre33s-an
+ nual-craft-fair
+URL:https://bellevuewa.gov/events/theatre33s-annual-craft-fair
+END:VEVENT
+END:VCALENDAR

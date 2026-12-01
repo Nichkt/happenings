@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ebdef47a6-seattle-happenings@nichkt.github.io
+DTSTAMP:20261201T001003Z
+SEQUENCE:0
+DTSTART:20261211T010000Z
+DTEND:20261211T050000Z
+SUMMARY:Holiday Night Market at Pike Place Market
+LOCATION:Pike Place Market\, 85 Pike Street\, Seattle\, WA\, 98101
+DESCRIPTION:Step into the sparkle of the season at Pike Place Market’s Ho
+ liday Night Market!\n\nhttps://www.parentmap.com/calendar/holiday-night-ma
+ rket-pike-place-market/
+URL:https://www.parentmap.com/calendar/holiday-night-market-pike-place-mark
+ et/
+END:VEVENT
+END:VCALENDAR

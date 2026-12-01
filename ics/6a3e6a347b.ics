@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6a3e6a347b-seattle-happenings@nichkt.github.io
+DTSTAMP:20261201T001003Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:Little Saigon Creative Tết Celebration
+LOCATION:Little Saigon Creative.\, 1227 S Weller St Suite A\, Seattle\, WA\
+ , 98144
+DESCRIPTION:https://nwasianweekly.com/community-calendar/little-saigon-crea
+ tive-tet-celebration/
+URL:https://nwasianweekly.com/community-calendar/little-saigon-creative-tet
+ -celebration/
+END:VEVENT
+END:VCALENDAR

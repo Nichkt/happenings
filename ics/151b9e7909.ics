@@ -4,16 +4,13 @@ PRODID:-//Nicholas Ton//Seattle Happenings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:c45c35271e-seattle-happenings@nichkt.github.io
-DTSTAMP:20261118T192704Z
-SEQUENCE:1
-LAST-MODIFIED:20261118T192704Z
+UID:151b9e7909-seattle-happenings@nichkt.github.io
+DTSTAMP:20261201T001003Z
+SEQUENCE:0
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
 SUMMARY:Arboretum Winter Market
-LOCATION:Washington Park Arboretum\, Washington Park Arboretum\, 2300 Arbor
- etum Drive East\, WA
 DESCRIPTION:Hours: 10 AM–4 PM\n\nDon’t miss the Washington Park Arboret
  um’s annual winter market on Saturday\, December 5 and Sunday\, December
   6 (10am to 4pm)!\n\nhttps://www.parentmap.com/calendar/arboretum-winter-m

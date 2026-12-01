@@ -5,16 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3378fcec7c-seattle-happenings@nichkt.github.io
-DTSTAMP:20261127T200356Z
-SEQUENCE:0
-DTSTART:20261219T010000Z
-DTEND:20261219T023000Z
+DTSTAMP:20261201T001003Z
+SEQUENCE:1
+LAST-MODIFIED:20261201T001003Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
 SUMMARY:Bloedel Reserve Candlelit Solstice Walks
 LOCATION:Bloedel Reserve\, 7571 NE Dolphin Dr\, Bainbridge Island\, WA\, 98
  110-3001
-DESCRIPTION:Experience the magic of candlelit Solstice Walks through the qu
- iet woods of Bloedel Reserve.\n\nhttps://www.parentmap.com/calendar/bloede
- l-reserve-candlelit-solstice-walks/2026-12-18/
+DESCRIPTION:Hours: 5–6:30 PM\n\nExperience the magic of candlelit Solstic
+ e Walks through the quiet woods of Bloedel Reserve.\n\nhttps://www.parentm
+ ap.com/calendar/bloedel-reserve-candlelit-solstice-walks/2026-12-18/
 URL:https://www.parentmap.com/calendar/bloedel-reserve-candlelit-solstice-w
  alks/2026-12-18/
 END:VEVENT

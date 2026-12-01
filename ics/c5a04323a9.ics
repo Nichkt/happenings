@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c5a04323a9-seattle-happenings@nichkt.github.io
-DTSTAMP:20261118T192704Z
-SEQUENCE:1
-LAST-MODIFIED:20261118T192704Z
+DTSTAMP:20261201T001003Z
+SEQUENCE:2
+LAST-MODIFIED:20261201T001003Z
 DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20261220
 TRANSP:TRANSPARENT
-SUMMARY:Garden d'Lights
-LOCATION:Bellevue Botanical Garden\, Bellevue Botanical Garden\, 1200 164th
-  Ave SE\, Bellevue\, WA 98008
-DESCRIPTION:Hours: 4:30–9 PM\n\nGarden d’Lights is a dazzling holiday t
- radition that transforms the Bellevue Botanical Garden into a magical wond
- erland of over half a million sparkling lights…\n\nhttps://bellevuewa.go
- v/events/garden-dlights-0
-URL:https://bellevuewa.gov/events/garden-dlights-0
+SUMMARY:Garden d’Lights
+LOCATION:Bellevue Botanical Garden\, 12001 Main St\, Bellevue\, WA\, 98005-
+ 3529
+DESCRIPTION:Garden d’Lights is a dazzling holiday tradition that transfor
+ ms the Bellevue Botanical Garden into a magical wonderland of over half a 
+ million sparkling lights…\n\nhttps://www.parentmap.com/calendar/garden-d
+ lights-2/2026-11-28/
+URL:https://www.parentmap.com/calendar/garden-dlights-2/2026-11-28/
 END:VEVENT
 END:VCALENDAR
