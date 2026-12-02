@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5f7812108-seattle-happenings@nichkt.github.io
+DTSTAMP:20261202T090901Z
+SEQUENCE:0
+DTSTART:20261205T200000Z
+DTEND:20261206T013000Z
+SUMMARY:Mill Creek Holidays on Main
+LOCATION:Mill Creek Town Center\, 161st St SE\, Mill Creek\, WA\, 98012-736
+ 1
+DESCRIPTION:Saturday\, December 5\, 2026 Santa’s Snowflake Village Time: 
+ 12:00 p.m.\n\nhttps://www.parentmap.com/calendar/mill-creek-holidays-on-ma
+ in/
+URL:https://www.parentmap.com/calendar/mill-creek-holidays-on-main/
+END:VEVENT
+END:VCALENDAR

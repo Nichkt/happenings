@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:74cf23ce27-seattle-happenings@nichkt.github.io
+DTSTAMP:20261202T090901Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Christmas Art & Play at Studio Norii
+LOCATION:Studio Norii\, 16108 Ash Way STE 112\, Lynnwood\, WA\, 98087
+DESCRIPTION:Celebrate the holiday season with Christmas Art & Play at Studi
+ o Norii!\n\nhttps://www.parentmap.com/calendar/christmas-art-play-at-studi
+ o-norii/2026-12-19/1/
+URL:https://www.parentmap.com/calendar/christmas-art-play-at-studio-norii/2
+ 026-12-19/1/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c223f689c-seattle-happenings@nichkt.github.io
+DTSTAMP:20261202T090901Z
+SEQUENCE:0
+DTSTART:20261213T033000Z
+DTEND:20261213T053000Z
+SUMMARY:Holiday Jingle Jam
+LOCATION:Center for Spiritual Living Ballard\, 2007 NW 61st St\, Seattle\, 
+ 98107
+DESCRIPTION:Come MIX and MINGLE at CSL Ballard’s 4th annual FREE HOLIDAY 
+ JINGLE JAM on December 12 at 7:30pm.\n\nhttps://www.visitballard.com/event
+ /holiday-jingle-jam-2/
+URL:https://www.visitballard.com/event/holiday-jingle-jam-2/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:318e737d68-seattle-happenings@nichkt.github.io
+DTSTAMP:20261202T090901Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Santa Photos at Tulip Town
+LOCATION:Tulip Town\, 15002 Bradshaw Road\, Mount Vernon\, WA\, 98273
+DESCRIPTION:Hours: 10 AM–5 PM\n\nOut in the fields\, acres of tulips are 
+ sleeping\, dreaming of April.\n\nhttps://www.parentmap.com/calendar/santa-
+ photos-at-tulip-town/2026-12-18/
+URL:https://www.parentmap.com/calendar/santa-photos-at-tulip-town/2026-12-1
+ 8/
+END:VEVENT
+END:VCALENDAR

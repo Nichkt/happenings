@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9b56ad4dc0-seattle-happenings@nichkt.github.io
+DTSTAMP:20261202T090901Z
+SEQUENCE:0
+DTSTART:20261213T230000Z
+DTEND:20261214T010000Z
+SUMMARY:Barnas Julefest – Children’s Christmas Party
+LOCATION:Leif Erikson Hall\, 2245 57th Street\, Seattle\, WA\, 98107
+DESCRIPTION:Get ready for a fun-filled afternoon of holiday cheer\, with si
+ nging\, dancing\, games\, treats\, and surprises just for the little ones!
+ \n\nhttps://www.visitballard.com/event/barnas-julefest-childrens-christmas
+ -party/
+URL:https://www.visitballard.com/event/barnas-julefest-childrens-christmas-
+ party/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:99e4ae6b35-seattle-happenings@nichkt.github.io
+DTSTAMP:20261202T090901Z
+SEQUENCE:0
+DTSTART:20270213T210000Z
+DTEND:20270214T000000Z
+SUMMARY:Lunar New Year
+LOCATION:Risdon Middle School\, 6928 116th Avenue SE\, Newcastle\, Washingt
+ on\, 98056
+DESCRIPTION:Add to calendar Google Calendar iCalendar Outlook 365 Outlook L
+ ive @\n\nhttps://newcastlewa.gov/event/lunar-new-year/
+URL:https://newcastlewa.gov/event/lunar-new-year/
+END:VEVENT
+END:VCALENDAR

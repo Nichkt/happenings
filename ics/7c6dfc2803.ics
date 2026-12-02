@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7c6dfc2803-seattle-happenings@nichkt.github.io
+DTSTAMP:20261202T090901Z
+SEQUENCE:0
+DTSTART:20270218T180000Z
+DTEND:20270219T000000Z
+SUMMARY:Burien Winter Market
+LOCATION:Burien Town Square\, 480 SW 152nd Street\, Burien\, WA\, 98166
+DESCRIPTION:Burien Farmer’s Market Farmers markets are an essential part 
+ of our economy and community.\n\nhttps://www.discoverburien.org/calendar/2
+ 026/1/8/burien-winter-market-2nxr5-http2-rglbx-preea-95t5s-5t382
+URL:https://www.discoverburien.org/calendar/2026/1/8/burien-winter-market-2
+ nxr5-http2-rglbx-preea-95t5s-5t382
+END:VEVENT
+END:VCALENDAR

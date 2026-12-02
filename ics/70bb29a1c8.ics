@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:70bb29a1c8-seattle-happenings@nichkt.github.io
+DTSTAMP:20261202T090901Z
+SEQUENCE:0
+DTSTART:20261212T000000Z
+DTEND:20261212T040000Z
+SUMMARY:UIATF Holiday Party
+LOCATION:Daybreak Star Indian Cultural Center\, 5011 Bernie Whitebear Way\,
+  Seattle\, WA\, 98199
+DESCRIPTION:🎄✨ You’re Invited to Our Holiday Party!\n\nhttps://unite
+ dindians.org/event/uiatf-holiday-party/
+URL:https://unitedindians.org/event/uiatf-holiday-party/
+END:VEVENT
+END:VCALENDAR

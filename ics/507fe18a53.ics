@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:507fe18a53-seattle-happenings@nichkt.github.io
-DTSTAMP:20261119T193130Z
-SEQUENCE:0
-DTSTART:20261207T000000Z
-DTEND:20261207T020000Z
+DTSTAMP:20261202T090901Z
+SEQUENCE:1
+LAST-MODIFIED:20261202T090901Z
+DTSTART:20261207T010000Z
+DTEND:20261207T030000Z
 SUMMARY:Secular Humanistic Hanukkah Celebration
-LOCATION:Wallingford neighborhood\, (exact address furnished upon regsitrat
- ion)\, Seattle\, 98103
+LOCATION:OmCulture\, 2210 N. Pacific St.\, Seattle\, WA\, 98103
 DESCRIPTION:Join the Secular Jewish Circle of Puget Sound\, Washington’s 
  ONLY non-religious / cultural congregation\, for a Secular Humanistic Hanu
  kkah celebration in the…\n\nhttps://www.parentmap.com/calendar/secular-h
- umanistic-hanukkah-celebration/
+ umanistic-hanukkah-celebration-2/
 URL:https://www.parentmap.com/calendar/secular-humanistic-hanukkah-celebrat
- ion/
+ ion-2/
 END:VEVENT
 END:VCALENDAR

@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:650621bde5-seattle-happenings@nichkt.github.io
-DTSTAMP:20261201T001003Z
-SEQUENCE:19
-LAST-MODIFIED:20261201T001003Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261220
+DTSTAMP:20261202T090901Z
+SEQUENCE:20
+LAST-MODIFIED:20261202T090901Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Photos with Santa at South Hill Mall – Puyallup\, WA
 LOCATION:South Hill Mall\, 3500 S. Meridian\, Puyallup\, WA\, 98373
 DESCRIPTION:Hours: 11 AM–7 PM\n\nSanta is coming to South Hill Mall!\n\nh
  ttps://www.parentmap.com/calendar/photos-with-santa-at-south-hill-mall-puy
- allup-wa/2026-11-28/
+ allup-wa/2026-11-30/
 URL:https://www.parentmap.com/calendar/photos-with-santa-at-south-hill-mall
- -puyallup-wa/2026-11-28/
+ -puyallup-wa/2026-11-30/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:44966d2261-seattle-happenings@nichkt.github.io
+DTSTAMP:20261202T090901Z
+SEQUENCE:0
+DTSTART:20261212T190000Z
+DTEND:20261213T010000Z
+SUMMARY:Phinery Holiday Market
+LOCATION:The Phinery\, 8055 15th Ave NW\, Seattle\, 98117
+DESCRIPTION:Join us December 12th for The Phinery’s Holiday Market!\n\nht
+ tps://www.visitballard.com/event/phinery-holiday-market/
+URL:https://www.visitballard.com/event/phinery-holiday-market/
+END:VEVENT
+END:VCALENDAR
