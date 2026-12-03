@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a4d4ba0586-seattle-happenings@nichkt.github.io
-DTSTAMP:20261118T192704Z
-SEQUENCE:0
+DTSTAMP:20261203T133635Z
+SEQUENCE:1
+LAST-MODIFIED:20261203T133635Z
 DTSTART:20261205T180000Z
 DTEND:20261206T010000Z
 SUMMARY:JASSW Holiday Market
 LOCATION:Seattle Buddhist Temple\, 1427 S Main St\, Seattle\, WA\, 98144-20
  34
-DESCRIPTION:Event Info: Date: Saturday\, December 5\, 2026 Time: 10:00 AM 
- – 5:00 PM Location: Seattle Betsuin Buddhist Temple\, Seattle\, WA 1427 
- S Main St\, Seattle\, WA 98144…\n\nhttps://www.parentmap.com/calendar/ja
- ssw-holiday-market/
-URL:https://www.parentmap.com/calendar/jassw-holiday-market/
+DESCRIPTION:@ Shop unique gifts\, handcrafted items\, specialty foods\, and
+  products from local small businesses and entrepreneurs.\n\nhttps://seattl
+ ebetsuin.org/event/jassw-holiday-market/
+URL:https://seattlebetsuin.org/event/jassw-holiday-market/
 END:VEVENT
 END:VCALENDAR

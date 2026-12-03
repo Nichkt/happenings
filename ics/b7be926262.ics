@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b7be926262-seattle-happenings@nichkt.github.io
-DTSTAMP:20261202T090901Z
-SEQUENCE:5
-LAST-MODIFIED:20261202T090901Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261203T133635Z
+SEQUENCE:6
+LAST-MODIFIED:20261203T133635Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
 SUMMARY:Photos with Santa at Marketplace at Factoria
 LOCATION:THE MARKETPLACE AT FACTORIA\, Factoria Blvd SE\,\, Bellevue\, WA\,
   98006
 DESCRIPTION:Hours: 11 AM–7 PM\n\nSanta is coming to Marketplace at Factor
  ia!\n\nhttps://www.parentmap.com/calendar/photos-with-santa-at-marketplace
- -at-factoria-2/2026-11-30/
+ -at-factoria-2/2026-12-01/
 URL:https://www.parentmap.com/calendar/photos-with-santa-at-marketplace-at-
- factoria-2/2026-11-30/
+ factoria-2/2026-12-01/
 END:VEVENT
 END:VCALENDAR

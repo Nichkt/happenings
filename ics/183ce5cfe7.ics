@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:183ce5cfe7-seattle-happenings@nichkt.github.io
+DTSTAMP:20261203T133635Z
+SEQUENCE:0
+DTSTART:20261212T180000Z
+DTEND:20261212T220000Z
+SUMMARY:Winter Faire
+LOCATION:Seattle Waldorf School\, 2728 NE 100th St\, Seattle\, WA\, 98125-7
+ 712
+DESCRIPTION:Join us for a Seattle tradition: Preschoolers and adults alike 
+ can make dipped and rolled candles\, wreaths\, gnome hats\, felted soap an
+ d more.\n\nhttps://www.parentmap.com/calendar/winter-faire-2/
+URL:https://www.parentmap.com/calendar/winter-faire-2/
+END:VEVENT
+END:VCALENDAR

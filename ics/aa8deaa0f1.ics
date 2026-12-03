@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:aa8deaa0f1-seattle-happenings@nichkt.github.io
-DTSTAMP:20261202T090901Z
-SEQUENCE:10
-LAST-MODIFIED:20261202T090901Z
-DTSTART;VALUE=DATE:20261130
+DTSTAMP:20261203T133635Z
+SEQUENCE:11
+LAST-MODIFIED:20261203T133635Z
+DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Snowflake Lane
@@ -16,7 +16,7 @@ LOCATION:Bellevue Square\, 575 Bellevue Square\, Bellevue\, WA\, 98004
 DESCRIPTION:Hours: 7–7:45 PM\n\nExperience the wonder of falling snow\, d
  azzling lights\, festive music\, toy drummers and dancers in this complime
  ntary nightly parade of holiday floats.\n\nhttps://www.parentmap.com/calen
- dar/snowflake-lane/2026-11-30/
-URL:https://www.parentmap.com/calendar/snowflake-lane/2026-11-30/
+ dar/snowflake-lane/2026-12-01/
+URL:https://www.parentmap.com/calendar/snowflake-lane/2026-12-01/
 END:VEVENT
 END:VCALENDAR

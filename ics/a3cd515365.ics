@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a3cd515365-seattle-happenings@nichkt.github.io
+DTSTAMP:20261203T133635Z
+SEQUENCE:0
+DTSTART:20261212T190000Z
+DTEND:20261213T010000Z
+SUMMARY:Beacon Arts Winter Art Fair
+LOCATION:Centilia Cultural Center\, 1660 S Roberto Maestas Festival St\, Se
+ attle\, WA\, 98144
+DESCRIPTION:Shop a variety of local makers\, enjoy live music\, photos with
+  Santa\, a kids’ art table\, door prizes\, warm drinks and cookies.\n\nh
+ ttps://www.parentmap.com/calendar/beacon-arts-winter-art-fair/
+URL:https://www.parentmap.com/calendar/beacon-arts-winter-art-fair/
+END:VEVENT
+END:VCALENDAR

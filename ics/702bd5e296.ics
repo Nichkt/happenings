@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:702bd5e296-seattle-happenings@nichkt.github.io
+DTSTAMP:20261203T133635Z
+SEQUENCE:0
+DTSTART:20261206T000000Z
+DTEND:20261206T040000Z
+SUMMARY:Merrysville for the Holidays
+LOCATION:Comeford Park\, 514 Delta Ave\, Marysville\, WA\, 98270
+DESCRIPTION:Merrysville for the Holidays With our name beginning in “Merr
+ y\,” it’s no surprise that Marysville is the place to be for some fest
+ ive holiday fun!\n\nhttps://www.parentmap.com/calendar/merrysville-holiday
+ s/
+URL:https://www.parentmap.com/calendar/merrysville-holidays/
+END:VEVENT
+END:VCALENDAR

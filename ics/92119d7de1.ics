@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:92119d7de1-seattle-happenings@nichkt.github.io
+DTSTAMP:20261203T133635Z
+SEQUENCE:0
+DTSTART:20261212T180000Z
+DTEND:20261213T000000Z
+SUMMARY:Mid Winter Frost Carnival at Freighthouse Square
+LOCATION:Freighthouse Square\, 440 E 25th st\, Tacoma\, WA\, 98421
+DESCRIPTION:Midwinter Frost – A Carnival & Craft Faire!\n\nhttps://www.pa
+ rentmap.com/calendar/mid-winter-frost-carnival-at-freighthouse-square/
+URL:https://www.parentmap.com/calendar/mid-winter-frost-carnival-at-freight
+ house-square/
+END:VEVENT
+END:VCALENDAR

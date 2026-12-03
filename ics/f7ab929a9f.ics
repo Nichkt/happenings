@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f7ab929a9f-seattle-happenings@nichkt.github.io
+DTSTAMP:20261203T133635Z
+SEQUENCE:0
+DTSTART:20261212T180000Z
+DTEND:20261213T000000Z
+SUMMARY:Roosevelt Holiday Bazaar
+LOCATION:Roosevelt High School\, 1410 NE 66th St\, Seattle\, WA\, 98115-674
+ 4
+DESCRIPTION:Come do some holiday shopping at Roosevelt’s annual Holiday B
+ azaar!\n\nhttps://www.parentmap.com/calendar/roosevelt-holiday-bazaar/
+URL:https://www.parentmap.com/calendar/roosevelt-holiday-bazaar/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d62eeae137-seattle-happenings@nichkt.github.io
+DTSTAMP:20261203T133635Z
+SEQUENCE:0
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:Winter Festival with Kiddie Academy Bellevue
+LOCATION:Kiddie Academy of Bellevue\, 990 102nd Avenue NE\, Bellevue\, WA\,
+  98004
+DESCRIPTION:You’re invited to our Winter Festival!\n\nhttps://www.parentm
+ ap.com/calendar/winter-festival-with-kiddie-academy-bellevue/
+URL:https://www.parentmap.com/calendar/winter-festival-with-kiddie-academy-
+ bellevue/
+END:VEVENT
+END:VCALENDAR
