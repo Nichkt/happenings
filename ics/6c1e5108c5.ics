@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6c1e5108c5-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20261218T220000Z
+DTEND:20261219T020000Z
+SUMMARY:Cookies and Cocoa with Santa
+LOCATION:Blu Dental & Wellness\, 1322 Ave D\, Snohomish\, 98290
+DESCRIPTION:Bring the family and come see Santa!\n\nhttps://www.parentmap.c
+ om/calendar/cookies-and-cocoa-with-santa/
+URL:https://www.parentmap.com/calendar/cookies-and-cocoa-with-santa/
+END:VEVENT
+END:VCALENDAR

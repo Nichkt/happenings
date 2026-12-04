@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:155da76dcb-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20261212T220000Z
+DTEND:20261212T230000Z
+SUMMARY:Seattle Festival Orchestra: Sounds of the Season
+LOCATION:Aurora Community Nazarene Church\, 1900 N 175th St\, Shoreline\, W
+ A\, 98133-5104
+DESCRIPTION:Join Seattle’s friendliest orchestra for a cup of cheer at ou
+ r holiday family concerts.\n\nhttps://www.parentmap.com/calendar/seattle-f
+ estival-orchestra-sounds-of-the-season/
+URL:https://www.parentmap.com/calendar/seattle-festival-orchestra-sounds-of
+ -the-season/
+END:VEVENT
+END:VCALENDAR

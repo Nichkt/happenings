@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0250b08aca-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20261218T230000Z
+DTEND:20261219T010000Z
+SUMMARY:Winter Festival with Kiddie Academy Seattle at Queen Anne
+LOCATION:Kiddie Academy of Seattle at Queen Anne\, 601 Valley Street\, Seat
+ tle\, WA\, 98109
+DESCRIPTION:You’re invited to our Winter Festival!\n\nhttps://www.parentm
+ ap.com/calendar/winter-festival-with-kiddie-academy-seattle-at-queen-anne/
+URL:https://www.parentmap.com/calendar/winter-festival-with-kiddie-academy-
+ seattle-at-queen-anne/
+END:VEVENT
+END:VCALENDAR

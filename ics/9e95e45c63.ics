@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9e95e45c63-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20270130T190000Z
+DTEND:20270131T000000Z
+SUMMARY:Lunar New Year Community Celebration
+LOCATION:Seattle Asian Art Museum\, 1400 E Prospect St\, Seattle\, WA\, 981
+ 12
+DESCRIPTION:https://nwasianweekly.com/community-calendar/lunar-new-year-com
+ munity-celebration/
+URL:https://nwasianweekly.com/community-calendar/lunar-new-year-community-c
+ elebration/
+END:VEVENT
+END:VCALENDAR

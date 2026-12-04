@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16bda57b0c-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20261212T190000Z
+DTEND:20261212T220000Z
+SUMMARY:Albert Lee Appliance- Cookies For a Cause
+LOCATION:Albert Lee Appliance- Event Center\, 404 Strander Blvd\, Tukwila\,
+  WA\, 98188
+DESCRIPTION:Join us at Albert Lee Appliance for Santa Pictures and Cookie D
+ ecorating!\n\nhttps://www.parentmap.com/calendar/albert-lee-appliance-cook
+ ies-for-a-cause/
+URL:https://www.parentmap.com/calendar/albert-lee-appliance-cookies-for-a-c
+ ause/
+END:VEVENT
+END:VCALENDAR

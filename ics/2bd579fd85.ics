@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2bd579fd85-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20261212T210000Z
+DTEND:20261213T000000Z
+SUMMARY:Holiday Wonder Lab – Family Edition
+LOCATION:RainbowLand Art – Face Painting\, Balloons & Art Studio\, 1603 1
+ 16th Ave NE #100\, Bellevue\, WA\, 98004
+DESCRIPTION:Create\, explore and celebrate together at Ruby Vibe Co’s Hol
+ iday Wonder Lab – Family Edition\, a free\, festive hands-on workshop fo
+ r children\, teens and adults…\n\nhttps://www.parentmap.com/calendar/hol
+ iday-wonder-lab-family-edition/
+URL:https://www.parentmap.com/calendar/holiday-wonder-lab-family-edition/
+END:VEVENT
+END:VCALENDAR

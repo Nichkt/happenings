@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ff2194c203-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20270207T200000Z
+DTEND:20270208T000000Z
+SUMMARY:PNA’s Annual Lunar New Year Celebration
+LOCATION:PNA Phinney Center: Brick Building\, 6532 Phinney Ave. N.\, Seattl
+ e\, WA\, 98103
+DESCRIPTION:https://nwasianweekly.com/community-calendar/pnas-annual-lunar-
+ new-year-celebration-2/
+URL:https://nwasianweekly.com/community-calendar/pnas-annual-lunar-new-year
+ -celebration-2/
+END:VEVENT
+END:VCALENDAR

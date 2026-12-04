@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a31860bac5-seattle-happenings@nichkt.github.io
-DTSTAMP:20261203T133635Z
-SEQUENCE:0
+DTSTAMP:20261204T194813Z
+SEQUENCE:1
+LAST-MODIFIED:20261204T194813Z
 DTSTART:20270108T010000Z
 DTEND:20270108T040000Z
 SUMMARY:First Thursday: ARTS at King Street Station
@@ -15,8 +16,8 @@ LOCATION:ARTS at King Street Station\, ARTS at King Street Station\, 303 So
 DESCRIPTION:Event Types: Arts\,Community\,Museum/Gallery\,Special Events Ne
  ighborhoods: Citywide\,Pioneer Square Contact: Rana San Contact Phone: (20
  6) 256-6279 Contact Email:…\n\nhttps://www.seattle.gov/event-calendar?tr
- umbaEmbed=view%3Devent%26eventid%3D214910012
+ umbaEmbed=view%3Devent%26eventid%3D214910013
 URL:https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26event
- id%3D214910012
+ id%3D214910013
 END:VEVENT
 END:VCALENDAR

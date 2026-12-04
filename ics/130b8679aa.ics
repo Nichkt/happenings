@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:130b8679aa-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:PNW Witches’ Market Yule Celebration
+LOCATION:Lynnwood Event Center\, 3711 196th St\, Lynnwood\, WA\, 98036
+DESCRIPTION:Hours: 12–5 PM\n\nJoin us for a free\, all-ages\, witches mar
+ ket and Yule Celebration in Lynnwood\, Washington featuring local makers\,
+  tarot and spiritual readers\, astrology\,…\n\nhttps://www.parentmap.com
+ /calendar/pnw-witches-market-yule-celebration/
+URL:https://www.parentmap.com/calendar/pnw-witches-market-yule-celebration/
+END:VEVENT
+END:VCALENDAR

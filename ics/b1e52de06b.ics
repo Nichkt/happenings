@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b1e52de06b-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20270207T190000Z
+DTEND:20270207T230000Z
+SUMMARY:Lincoln District Lunar New Year Festival
+LOCATION:Lincoln District\, 38th st\, Tacoma\, WA\, 98418
+DESCRIPTION:https://nwasianweekly.com/community-calendar/lincoln-district-l
+ unar-new-year-festival/
+URL:https://nwasianweekly.com/community-calendar/lincoln-district-lunar-new
+ -year-festival/
+END:VEVENT
+END:VCALENDAR

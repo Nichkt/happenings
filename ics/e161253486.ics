@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e161253486-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+TRANSP:TRANSPARENT
+SUMMARY:Redmond’s Frozen Over
+LOCATION:Redmond High School’s Performing Arts Center\, 17272 NE 104th St
+ \, Redmond\, WA\, 98052-2813
+DESCRIPTION:Join Redmond High School’s Band\, Choir\, Drama\, and Orchest
+ ra for our SECOND annual celebration of winter!\n\nhttps://www.parentmap.c
+ om/calendar/redmonds-frozen-over/2026-12-13/1/
+URL:https://www.parentmap.com/calendar/redmonds-frozen-over/2026-12-13/1/
+END:VEVENT
+END:VCALENDAR

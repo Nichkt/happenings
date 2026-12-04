@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0e3242399-seattle-happenings@nichkt.github.io
+DTSTAMP:20261204T194813Z
+SEQUENCE:0
+DTSTART:20270213T183000Z
+DTEND:20270214T020000Z
+SUMMARY:APCC Annual Asia Pacific New Year Celebration
+LOCATION:Tacome Dome Exhibition Hall\, 2727 East D Street\, Tacoma\, WA\, 9
+ 8421
+DESCRIPTION:https://nwasianweekly.com/community-calendar/apcc-annual-asia-p
+ acific-new-year-celebration-2/
+URL:https://nwasianweekly.com/community-calendar/apcc-annual-asia-pacific-n
+ ew-year-celebration-2/
+END:VEVENT
+END:VCALENDAR
