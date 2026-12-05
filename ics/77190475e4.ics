@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77190475e4-seattle-happenings@nichkt.github.io
+DTSTAMP:20261205T192438Z
+SEQUENCE:0
+DTSTART:20270227T190000Z
+DTEND:20270228T010000Z
+SUMMARY:CIDBIA’s annual Lunar New Year Celebration
+LOCATION:Hing Hay Park\, 423 Maynard Ave S\, Seattle\, WA\, 98104
+DESCRIPTION:https://nwasianweekly.com/community-calendar/cidbias-annual-lun
+ ar-new-year-celebration/
+URL:https://nwasianweekly.com/community-calendar/cidbias-annual-lunar-new-y
+ ear-celebration/
+END:VEVENT
+END:VCALENDAR

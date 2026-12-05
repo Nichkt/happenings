@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7963bbd489-seattle-happenings@nichkt.github.io
+DTSTAMP:20261205T192438Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Coliseum of Light: Let There Be Light
+LOCATION:The Coliseum\, 500 Pike St\, Seattle\, 98101
+DESCRIPTION:Hours: 12–6 PM\n\nSeattle gets dark at 4:30.\n\nhttps://www.p
+ arentmap.com/calendar/coliseum-of-light-let-there-be-light-2/2026-12-05/
+URL:https://www.parentmap.com/calendar/coliseum-of-light-let-there-be-light
+ -2/2026-12-05/
+END:VEVENT
+END:VCALENDAR
