@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:26fc8fc74f-seattle-happenings@nichkt.github.io
-DTSTAMP:20261205T192438Z
-SEQUENCE:10
-LAST-MODIFIED:20261205T192438Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261221
+DTSTAMP:20261206T192417Z
+SEQUENCE:11
+LAST-MODIFIED:20261206T192417Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
 SUMMARY:The Holiday Lane
 DESCRIPTION:Hours: 5–9 PM\n\nThe Holiday Lane is a free neighborhood holi
  day lights contest in NE Tacoma and Browns Point.\n\nhttps://www.parentmap
- .com/calendar/the-holiday-lane/2026-12-03/
-URL:https://www.parentmap.com/calendar/the-holiday-lane/2026-12-03/
+ .com/calendar/the-holiday-lane/2026-12-04/
+URL:https://www.parentmap.com/calendar/the-holiday-lane/2026-12-04/
 END:VEVENT
 END:VCALENDAR

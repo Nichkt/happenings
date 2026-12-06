@@ -5,19 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c30cdd5b72-seattle-happenings@nichkt.github.io
-DTSTAMP:20261022T155613Z
-SEQUENCE:1
-LAST-MODIFIED:20261022T155613Z
+DTSTAMP:20261206T192417Z
+SEQUENCE:2
+LAST-MODIFIED:20261206T192417Z
 DTSTART:20261222T020000Z
 DTEND:20261222T060000Z
 SUMMARY:Longest Night: Solstice Ceremony
-LOCATION:ARTS at King Street Station\, ARTS at King Street Station\, 303 S.
-  Jackson Street\, Top Floor\, Seattle\, WA 98104
-DESCRIPTION:Event Types: Arts\,Community\,Dance\,Film\,Holiday/Seasonal Eve
- nts\,Music\,Special Events\,Youth Neighborhoods: Citywide\,Pioneer Square 
- Contact: Rana San Contact…\n\nhttps://www.seattle.gov/event-calendar?tru
- mbaEmbed=view%3Devent%26eventid%3D206638345
-URL:https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26event
- id%3D206638345
+LOCATION:ARTS at King Street Station\, 303 South Jackson Street\, Seattle\,
+  WA\, 98104
+DESCRIPTION:Enter a waking dream as King Street Station is transformed in c
+ elebration of the longest night of 2026.\n\nhttps://www.parentmap.com/cale
+ ndar/longest-night-solstice-ceremony/
+URL:https://www.parentmap.com/calendar/longest-night-solstice-ceremony/
 END:VEVENT
 END:VCALENDAR

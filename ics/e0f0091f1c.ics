@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0f0091f1c-seattle-happenings@nichkt.github.io
+DTSTAMP:20261206T192417Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Celebration on Ice: ‘Home for the Holidays’
+LOCATION:Kraken Community Iceplex\, 10601 5th Ave NE\, Seattle\, WA\, 98125
+DESCRIPTION:Kraken Skating Academy is excited to present the sixth annual C
+ elebration on Ice\, a holiday ice show.\n\nhttps://www.parentmap.com/calen
+ dar/celebration-ice-winter-wonderland/2026-12-21/1/
+URL:https://www.parentmap.com/calendar/celebration-ice-winter-wonderland/20
+ 26-12-21/1/
+END:VEVENT
+END:VCALENDAR
