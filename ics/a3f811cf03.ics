@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a3f811cf03-seattle-happenings@nichkt.github.io
-DTSTAMP:20261206T192417Z
-SEQUENCE:10
-LAST-MODIFIED:20261206T192417Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261222
+DTSTAMP:20261208T003633Z
+SEQUENCE:11
+LAST-MODIFIED:20261208T003633Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
 SUMMARY:Santa Photos at Tacoma Mall
 LOCATION:Tacoma Mall\, 4502 S Steele St\, Tacoma\, WA\, 98409-7242
 DESCRIPTION:Hours: 11 AM–7 PM\n\nSanta photos and holiday visits return t
  o Tacoma Mall\, inviting guests to experience one of the season’s most c
  herished traditions.\n\nhttps://www.parentmap.com/calendar/santa-photos-at
- -tacoma-mall/2026-12-04/
+ -tacoma-mall/2026-12-05/
 URL:https://www.parentmap.com/calendar/santa-photos-at-tacoma-mall/2026-12-
- 04/
+ 05/
 END:VEVENT
 END:VCALENDAR

@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5cefcf5ecd-seattle-happenings@nichkt.github.io
-DTSTAMP:20261206T192417Z
-SEQUENCE:15
-LAST-MODIFIED:20261206T192417Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261222
+DTSTAMP:20261208T003633Z
+SEQUENCE:16
+LAST-MODIFIED:20261208T003633Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261223
 TRANSP:TRANSPARENT
 SUMMARY:Evergreen Christmas Lights
 LOCATION:Evergreen Church\, 3429 240th St. S.E.\, Bothell\, WA\, 98021
 DESCRIPTION:Hours: 6–9 PM\n\nBe filled with wonder and amazement at the E
  vergreen Christmas Light show in Bothell\, Washington.\n\nhttps://www.pare
- ntmap.com/calendar/evergreen-christmas-lights/2026-12-04/
+ ntmap.com/calendar/evergreen-christmas-lights/2026-12-05/
 URL:https://www.parentmap.com/calendar/evergreen-christmas-lights/2026-12-0
- 4/
+ 5/
 END:VEVENT
 END:VCALENDAR
