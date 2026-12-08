@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:229f18aca7-seattle-happenings@nichkt.github.io
+DTSTAMP:20261208T222907Z
+SEQUENCE:0
+DTSTART:20270130T180000Z
+DTEND:20270130T203000Z
+SUMMARY:Genesee Winter Wonderland with Weeds
+LOCATION:3800 45th Ave S\, Seattle\, WA 98118
+DESCRIPTION:Neighborhoods: Columbia City\,Seward Park Sponsoring Organizati
+ on: Green Seattle Partnership Contact: Elissa Ostergaard Contact Phone: 20
+ 6-477-4792 Contact…\n\nhttp://seattle.greencitypartnerships.org/event/45
+ 177/
+URL:http://seattle.greencitypartnerships.org/event/45177/
+END:VEVENT
+END:VCALENDAR

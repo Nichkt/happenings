@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:61dca15213-seattle-happenings@nichkt.github.io
+DTSTAMP:20261208T222907Z
+SEQUENCE:0
+DTSTART:20270206T180000Z
+DTEND:20270206T220000Z
+SUMMARY:Crossroads Lunar New Year Celebration
+LOCATION:Crossroads Community Center\, Crossroads Community Center\, 16000 
+ NE 10th St\, Bellevue\, WA 98008
+DESCRIPTION:Lunar New Year 2027: Year of the Goat — Home & Health Celebra
+ te the Year of the Goat with a free day of culture\, community\, and conne
+ ction!\n\nhttps://bellevuewa.gov/events/crossroads-lunar-new-year-celebrat
+ ion
+URL:https://bellevuewa.gov/events/crossroads-lunar-new-year-celebration
+END:VEVENT
+END:VCALENDAR

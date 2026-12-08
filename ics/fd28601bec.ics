@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fd28601bec-seattle-happenings@nichkt.github.io
+DTSTAMP:20261208T222907Z
+SEQUENCE:0
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:Green Up Your Holiday\, Every Plant Is A Story !
+LOCATION:5551 Southwest Admiral Way\, Seattle\, WA 98116
+DESCRIPTION:Neighborhoods: Alki/Admiral Sponsoring Organization: Green Seat
+ tle Partnership Contact: Dan Nye Contact Phone: 2069358139 Contact Email: 
+ danielnye@seanet.com…\n\nhttp://seattle.greencitypartnerships.org/event/
+ 45371/
+URL:http://seattle.greencitypartnerships.org/event/45371/
+END:VEVENT
+END:VCALENDAR
