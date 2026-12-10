@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9dbab54d35-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20270206T190000Z
+DTEND:20270206T220000Z
+SUMMARY:Lunar New Year
+LOCATION:Burien Community Center\, 14700 6th Ave Southwest\, Burien\, WA\, 
+ 98166
+DESCRIPTION:Lunar New Year Community Celebration 🧧 FREE Event | February
+  6 | 11:00 AM – 1:00 PM Burien Community Center Join us for a joyful FRE
+ E Lunar New Year…\n\nhttps://www.discoverburien.org/calendar/2027/lunar-
+ new-year
+URL:https://www.discoverburien.org/calendar/2027/lunar-new-year
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3318b3c8d6-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20261221T013000Z
+DTEND:20261221T043000Z
+SUMMARY:Bowling with Santa & the Grinch
+LOCATION:Family Fun Center\, 7300 Fun Center Way\, Tukwila\, WA\, 98188
+DESCRIPTION:Get ready for a holly-jolly good time with a little holiday mis
+ chief mixed in!\n\nhttps://www.parentmap.com/calendar/bowling-with-santa-t
+ he-grinch/
+URL:https://www.parentmap.com/calendar/bowling-with-santa-the-grinch/
+END:VEVENT
+END:VCALENDAR

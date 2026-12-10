@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f40d6b74d2-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20261219T170000Z
+DTEND:20261219T180000Z
+SUMMARY:Wreaths Across America
+LOCATION:Evergreen Washelli Cemetery\, 11111 Aurora Ave. N\, Seattle\, WA\,
+  98133
+DESCRIPTION:One Veteran.\n\nhttps://www.parentmap.com/calendar/wreaths-acro
+ ss-america/
+URL:https://www.parentmap.com/calendar/wreaths-across-america/
+END:VEVENT
+END:VCALENDAR

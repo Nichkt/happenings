@@ -4,13 +4,12 @@ PRODID:-//Nicholas Ton//Seattle Happenings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:a31860bac5-seattle-happenings@nichkt.github.io
-DTSTAMP:20261204T194813Z
-SEQUENCE:1
-LAST-MODIFIED:20261204T194813Z
-DTSTART:20270108T010000Z
-DTEND:20270108T040000Z
-SUMMARY:First Thursday: ARTS at King Street Station
+UID:6d9ad3167a-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20270108T020000Z
+DTEND:20270108T023000Z
+SUMMARY:First Thursday: Decad Celebration
 LOCATION:ARTS at King Street Station\, ARTS at King Street Station\, 303 So
  uth Jackson Street\, Top Floor\, Seattle\, WA 98104
 DESCRIPTION:Event Types: Arts\,Community\,Museum/Gallery\,Special Events Ne

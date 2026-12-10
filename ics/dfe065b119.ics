@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfe065b119-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261213
+TRANSP:TRANSPARENT
+SUMMARY:South Lake Union Winter Market
+LOCATION:Nitro Plaza\, 2250 7th Ave.\, Seattle\, WA\, 98109
+DESCRIPTION:Hours: 11 AM–3 PM\n\nCelebrate the season at Winter Market in
+  South Lake Union.\n\nhttps://www.parentmap.com/calendar/south-lake-union-
+ winter-market/2026-12-11/
+URL:https://www.parentmap.com/calendar/south-lake-union-winter-market/2026-
+ 12-11/
+END:VEVENT
+END:VCALENDAR

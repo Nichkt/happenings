@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9b9a4fdf98-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20261217T030000Z
+DTEND:20261217T040000Z
+SUMMARY:Holiday Paw-Meet
+LOCATION:Ounces Taproom & Beer Garden\, 3809 Delridge Way SW\, Seattle\, WA
+ \, 98106
+DESCRIPTION:Join Paw-meets and Ounces Taproom for a Holiday Paw-Meet!\n\nht
+ tps://www.parentmap.com/calendar/holiday-paw-meet/
+URL:https://www.parentmap.com/calendar/holiday-paw-meet/
+END:VEVENT
+END:VCALENDAR

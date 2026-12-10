@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a26e3e2ef-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20261219T000000Z
+DTEND:20261219T040000Z
+SUMMARY:Waterfront Holiday Market at Hyatt Regency Lake Washington
+LOCATION:Hyatt Regency Lake Washington at Seattle’s Southport\, 1053 Lake
+  Washington Blvd. N\, Renton\, WA\, 98056
+DESCRIPTION:Find something for everyone on your list at the waterfront holi
+ day market at Hyatt Regency Lake Washington.\n\nhttps://www.parentmap.com/
+ calendar/waterfront-holiday-market-at-hyatt-regency-lake-washington/
+URL:https://www.parentmap.com/calendar/waterfront-holiday-market-at-hyatt-r
+ egency-lake-washington/
+END:VEVENT
+END:VCALENDAR

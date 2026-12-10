@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:78a322dd45-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20261220T190000Z
+DTEND:20261220T210000Z
+SUMMARY:Plant Powered Community Potluck
+LOCATION:Mosaic Room\, 11742 15th Ave NE\, Seattle\, WA\, 98125
+DESCRIPTION:We’re having a potluck!! Join us for a fun gathering where ev
+ eryone brings a vegan dish to share — homemade or store-bought both welc
+ ome!\n\nhttps://www.parentmap.com/calendar/plant-powered-community-potluck
+ /
+URL:https://www.parentmap.com/calendar/plant-powered-community-potluck/
+END:VEVENT
+END:VCALENDAR

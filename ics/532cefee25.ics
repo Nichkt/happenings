@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:532cefee25-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20261219T170000Z
+DTEND:20261219T180000Z
+SUMMARY:My First Holiday Party at My Gym Kent
+LOCATION:My Gym Kent\, 24030 132nd Ave SE\, Kent\, WA\, 98042
+DESCRIPTION:Let’s Celebrate your baby’s 1st Holiday with music\, games\
+ , playtime and holiday fun!\n\nhttps://www.parentmap.com/calendar/my-first
+ -holiday-party-at-my-gym-kent/
+URL:https://www.parentmap.com/calendar/my-first-holiday-party-at-my-gym-ken
+ t/
+END:VEVENT
+END:VCALENDAR

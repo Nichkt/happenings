@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17a1912856-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20261213T190000Z
+DTEND:20261214T000000Z
+SUMMARY:Photos With Santa in Pioneer Square
+LOCATION:210 SEATTLE\, 301 Occidental Ave S\, Seattle\, WA\, 98104
+DESCRIPTION:Family and pet friendly Holiday Market in the heart of Pioneer 
+ Square\, featuring photos with Santa!\n\nhttps://www.parentmap.com/calenda
+ r/photos-with-santa-in-pioneer-square/
+URL:https://www.parentmap.com/calendar/photos-with-santa-in-pioneer-square/
+END:VEVENT
+END:VCALENDAR

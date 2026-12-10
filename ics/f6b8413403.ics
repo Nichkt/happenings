@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f6b8413403-seattle-happenings@nichkt.github.io
-DTSTAMP:20261208T222907Z
-SEQUENCE:1
-LAST-MODIFIED:20261208T222907Z
-DTSTART;VALUE=DATE:20261206
+DTSTAMP:20261210T013534Z
+SEQUENCE:2
+LAST-MODIFIED:20261210T013534Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:Bellevue Festival of the Nativity — A Christmas Tradition for the
@@ -18,8 +18,8 @@ LOCATION:Bellevue Festival of the Nativity\, 15205 S.E. 28th St.\, Bellevue
 DESCRIPTION:Hours: 1–9 PM\n\nBring your family to the Bellevue Festival o
  f the Nativity\, December 5–13\, 2026\, from 1–9 p.m.\n\nhttps://www.p
  arentmap.com/calendar/bellevue-festival-of-the-nativity-a-christmas-tradit
- ion-for-the-whole-family/2026-12-06/
+ ion-for-the-whole-family/2026-12-07/
 URL:https://www.parentmap.com/calendar/bellevue-festival-of-the-nativity-a-
- christmas-tradition-for-the-whole-family/2026-12-06/
+ christmas-tradition-for-the-whole-family/2026-12-07/
 END:VEVENT
 END:VCALENDAR

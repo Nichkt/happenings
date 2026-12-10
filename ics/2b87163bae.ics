@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b87163bae-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20270107T010000Z
+DTEND:20270107T030000Z
+SUMMARY:Monthly Pride Mingle
+LOCATION:Hobknobber Tavern\, 447 Southwest 153rd Street\, Burien\, WA\, 981
+ 66
+DESCRIPTION:🌈🎬 Burien Pride Mingle 🌈 Join us for our Monthly Pride
+  Mingle — a welcoming\, affirming space to relax\, connect\, and build c
+ ommunity.\n\nhttps://www.discoverburien.org/calendar/2027/pridemingle
+URL:https://www.discoverburien.org/calendar/2027/pridemingle
+END:VEVENT
+END:VCALENDAR

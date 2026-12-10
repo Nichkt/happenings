@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:88168523f0-seattle-happenings@nichkt.github.io
+DTSTAMP:20261210T013534Z
+SEQUENCE:0
+DTSTART:20261219T190000Z
+DTEND:20261220T030000Z
+SUMMARY:Waterfront Holiday Market\, Photos with Santa\, and Dog Adoption
+LOCATION:Hyatt Regency Lake Washington at Seattle’s Southport\, 1053 Lake
+  Washington Blvd. N\, Renton\, WA\, 98056
+DESCRIPTION:Find something for everyone on your list at the waterfront holi
+ day market at Hyatt Regency Lake Washington.\n\nhttps://www.parentmap.com/
+ calendar/waterfront-holiday-market-photos-with-santa-and-dog-adoption/
+URL:https://www.parentmap.com/calendar/waterfront-holiday-market-photos-wit
+ h-santa-and-dog-adoption/
+END:VEVENT
+END:VCALENDAR

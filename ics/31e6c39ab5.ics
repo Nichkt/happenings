@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:31e6c39ab5-seattle-happenings@nichkt.github.io
-DTSTAMP:20261208T222907Z
-SEQUENCE:7
-LAST-MODIFIED:20261208T222907Z
-DTSTART;VALUE=DATE:20261206
+DTSTAMP:20261210T013534Z
+SEQUENCE:8
+LAST-MODIFIED:20261210T013534Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
 SUMMARY:Visit Santa at Redmond Town Center
 LOCATION:Redmond Town Center\, 7525 166th Ave NE\, Redmond\, WA\, 98052-782
  8
 DESCRIPTION:Come get your picture taken with Santa!\n\nhttps://www.parentma
- p.com/calendar/visit-santa-redmond-town-center-0-s9/2026-12-06/
-URL:https://www.parentmap.com/calendar/visit-santa-redmond-town-center-0-s9
- /2026-12-06/
+ p.com/calendar/visit-santa-redmond-town-center-0/2026-12-07/
+URL:https://www.parentmap.com/calendar/visit-santa-redmond-town-center-0/20
+ 26-12-07/
 END:VEVENT
 END:VCALENDAR

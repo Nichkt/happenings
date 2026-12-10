@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9b80cf1193-seattle-happenings@nichkt.github.io
-DTSTAMP:20261208T222907Z
-SEQUENCE:12
-LAST-MODIFIED:20261208T222907Z
-DTSTART;VALUE=DATE:20261206
+DTSTAMP:20261210T013534Z
+SEQUENCE:13
+LAST-MODIFIED:20261210T013534Z
+DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261213
 TRANSP:TRANSPARENT
 SUMMARY:Hanukkah Treats from Trophy Cupcakes
 DESCRIPTION:Hours: 10 AM–8 PM\n\nMake All Eight Nights a Little Sweeter.\
  n\nhttps://www.parentmap.com/calendar/hanukkah-cupcakes-trophy-cupcakes/20
- 26-12-06/
+ 26-12-07/
 URL:https://www.parentmap.com/calendar/hanukkah-cupcakes-trophy-cupcakes/20
- 26-12-06/
+ 26-12-07/
 END:VEVENT
 END:VCALENDAR
