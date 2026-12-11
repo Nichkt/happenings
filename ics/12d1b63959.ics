@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:12d1b63959-seattle-happenings@nichkt.github.io
+DTSTAMP:20261211T043044Z
+SEQUENCE:0
+DTSTART:20261231T173000Z
+DTEND:20270101T010000Z
+SUMMARY:New Year’s Eve Countdown at KidsQuest
+LOCATION:KidsQuest Children’s Museum\, 1116 108th Ave NE\, Bellevue\, WA\
+ , 98004
+DESCRIPTION:Join us for an all-day celebration as we ring in the new year a
+ t KidsQuest!\n\nhttps://www.parentmap.com/calendar/new-years-eve-countdown
+ -kidsquest-0/
+URL:https://www.parentmap.com/calendar/new-years-eve-countdown-kidsquest-0/
+END:VEVENT
+END:VCALENDAR

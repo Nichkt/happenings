@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d4f7935b9-seattle-happenings@nichkt.github.io
+DTSTAMP:20261211T043044Z
+SEQUENCE:0
+DTSTART:20261225T000000Z
+DTEND:20261225T050000Z
+SUMMARY:Nochebuena: A Christmas Eve Celebration at 1 Hotel Seattle
+LOCATION:La Loba\, 2125 Terry Ave\, Seattle\, WA\, 98121
+DESCRIPTION:This Christmas Eve\, gather around a Spanish table.\n\nhttps://
+ www.parentmap.com/calendar/nochebuena-a-christmas-eve-celebration-at-1-hot
+ el-seattle/
+URL:https://www.parentmap.com/calendar/nochebuena-a-christmas-eve-celebrati
+ on-at-1-hotel-seattle/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d999f1a8de-seattle-happenings@nichkt.github.io
+DTSTAMP:20261211T043044Z
+SEQUENCE:0
+DTSTART:20261224T030000Z
+DTEND:20261224T040000Z
+SUMMARY:Christmas Eve Eve Service – The Light of Love Is with Us
+LOCATION:Center for Spiritual Living Seattle\, 6318 Linden Ave N\, Seattle\
+ , WA\, 98103
+DESCRIPTION:On two sacred nights\, we celebrate the miracle of Love becomin
+ g visible.\n\nhttps://www.parentmap.com/calendar/christmas-eve-eve-service
+ -the-light-of-love-is-with-us/
+URL:https://www.parentmap.com/calendar/christmas-eve-eve-service-the-light-
+ of-love-is-with-us/
+END:VEVENT
+END:VCALENDAR

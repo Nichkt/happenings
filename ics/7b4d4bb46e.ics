@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7b4d4bb46e-seattle-happenings@nichkt.github.io
-DTSTAMP:20261210T013534Z
-SEQUENCE:17
-LAST-MODIFIED:20261210T013534Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261230
+DTSTAMP:20261211T043044Z
+SEQUENCE:18
+LAST-MODIFIED:20261211T043044Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
 SUMMARY:Westlake Park Holiday Carousel
 LOCATION:Westlake Park\, 401 Pine Street\, Seattle\, WA\, 98101
 DESCRIPTION:After a six-year hiatus\, this beloved family tradition is back
  !\n\nhttps://www.parentmap.com/calendar/westlake-park-holiday-carousel/202
- 6-12-07/
+ 6-12-08/
 URL:https://www.parentmap.com/calendar/westlake-park-holiday-carousel/2026-
- 12-07/
+ 12-08/
 END:VEVENT
 END:VCALENDAR

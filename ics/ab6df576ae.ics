@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ab6df576ae-seattle-happenings@nichkt.github.io
+DTSTAMP:20261211T043044Z
+SEQUENCE:0
+DTSTART:20261231T180000Z
+DTEND:20261231T230000Z
+SUMMARY:Noon Year’s Eve: Ball Bash
+LOCATION:Seattle Children’s Museum\, 305 Harrison St\, Seattle\, WA\, 981
+ 09-4623
+DESCRIPTION:Who says you have to stay up until midnight to celebrate the Ne
+ w Year?\n\nhttps://www.parentmap.com/calendar/noon-years-eve-colorful-coun
+ tdown/
+URL:https://www.parentmap.com/calendar/noon-years-eve-colorful-countdown/
+END:VEVENT
+END:VCALENDAR

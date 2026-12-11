@@ -5,17 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:23319b50c9-seattle-happenings@nichkt.github.io
-DTSTAMP:20261208T003633Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261207
+DTSTAMP:20261211T043044Z
+SEQUENCE:1
+LAST-MODIFIED:20261211T043044Z
+DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
 SUMMARY:PNA Winter Festival Juried Art Show
 LOCATION:Piano Nobile\, PNA — Level 2\, Brick Building\, 6532 Phinney Ave
  nue North\, Seattle\, WA\, 98103
 DESCRIPTION:Hours: 10 AM–5 PM\n\nhttps://www.phinneycenter.org/event/pna-
- winter-festival-juried-art-show/2026-12-07/
+ winter-festival-juried-art-show/2026-12-08/
 URL:https://www.phinneycenter.org/event/pna-winter-festival-juried-art-show
- /2026-12-07/
+ /2026-12-08/
 END:VEVENT
 END:VCALENDAR

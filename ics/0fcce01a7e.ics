@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0fcce01a7e-seattle-happenings@nichkt.github.io
+DTSTAMP:20261211T043044Z
+SEQUENCE:0
+DTSTART:20261231T180000Z
+DTEND:20261231T210000Z
+SUMMARY:Noon Year’s Eve Party
+LOCATION:Frontier Park\, 21714 Meridian E.\, Graham\, WA\, 98338
+DESCRIPTION:Join us for a fun-filled morning as we countdown the New Year!\
+ n\nhttps://www.parentmap.com/calendar/noon-years-eve-party-0/
+URL:https://www.parentmap.com/calendar/noon-years-eve-party-0/
+END:VEVENT
+END:VCALENDAR

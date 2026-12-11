@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:bb74df7872-seattle-happenings@nichkt.github.io
-DTSTAMP:20261210T013534Z
-SEQUENCE:22
-LAST-MODIFIED:20261210T013534Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261230
+DTSTAMP:20261211T043044Z
+SEQUENCE:23
+LAST-MODIFIED:20261211T043044Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
 SUMMARY:Redmond Lights
 DESCRIPTION:Hours: 5–11 PM\n\nA free\, month-long celebration of light an
  d art in Downtown Park & Esterra Park.\n\nhttps://www.parentmap.com/calend
- ar/redmond-lights/2026-12-07/
-URL:https://www.parentmap.com/calendar/redmond-lights/2026-12-07/
+ ar/redmond-lights/2026-12-08/
+URL:https://www.parentmap.com/calendar/redmond-lights/2026-12-08/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c708ca55dc-seattle-happenings@nichkt.github.io
+DTSTAMP:20261211T043044Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Waterfront Winter Solstice Market
+LOCATION:Pier 66\, 2225 Alaskan Way\, Seattle\, WA\, 98121-1604
+DESCRIPTION:Join Friends of Waterfront Park for the Waterfront Winter Solst
+ ice Market\, a FREE two-day festive celebration featuring 35 local vendors
+ \, presented by the Port…\n\nhttps://www.parentmap.com/calendar/waterfro
+ nt-winter-solstice-market/2026-12-19/
+URL:https://www.parentmap.com/calendar/waterfront-winter-solstice-market/20
+ 26-12-19/
+END:VEVENT
+END:VCALENDAR
