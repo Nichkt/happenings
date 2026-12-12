@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d399845ee0-seattle-happenings@nichkt.github.io
+DTSTAMP:20261212T042027Z
+SEQUENCE:0
+DTSTART:20270101T033000Z
+DTEND:20270101T053000Z
+SUMMARY:All Ages NYE Glow Party
+LOCATION:Mosaic Room\, 11742 15th Ave NE\, Seattle\, WA\, 98125
+DESCRIPTION:Family-Friendly New Year’s Eve Glow Party Ring in the New Yea
+ r with a fun\, festive celebration!\n\nhttps://www.parentmap.com/calendar/
+ all-ages-nye-glow-party/
+URL:https://www.parentmap.com/calendar/all-ages-nye-glow-party/
+END:VEVENT
+END:VCALENDAR

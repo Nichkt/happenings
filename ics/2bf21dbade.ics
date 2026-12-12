@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2bf21dbade-seattle-happenings@nichkt.github.io
-DTSTAMP:20261211T043044Z
-SEQUENCE:13
-LAST-MODIFIED:20261211T043044Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261212T042027Z
+SEQUENCE:14
+LAST-MODIFIED:20261212T042027Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
 SUMMARY:Holiday Train Window Display
 LOCATION:Pacific Place Shopping Center\, 600 Pine Street\, Seattle\, WA\, 9
  8101
 DESCRIPTION:Hours: 9 AM–5 PM\n\nRelive nostalgic holiday memories at an a
  ll-new interactive train window display in downtown Seattle.\n\nhttps://ww
- w.parentmap.com/calendar/holiday-train-window-display/2026-12-08/
+ w.parentmap.com/calendar/holiday-train-window-display/2026-12-09/
 URL:https://www.parentmap.com/calendar/holiday-train-window-display/2026-12
- -08/
+ -09/
 END:VEVENT
 END:VCALENDAR

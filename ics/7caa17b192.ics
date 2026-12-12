@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7caa17b192-seattle-happenings@nichkt.github.io
+DTSTAMP:20261212T042027Z
+SEQUENCE:0
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:Des Moines Burning Boat Festival
+LOCATION:Des Moines Marina\, 410 S 222nd St\, Des Moines\, WA\, 98198
+DESCRIPTION:New Year’s Eve | 6–9 p.m.\n\nhttps://www.parentmap.com/cale
+ ndar/des-moines-burning-boat-festival/
+URL:https://www.parentmap.com/calendar/des-moines-burning-boat-festival/
+END:VEVENT
+END:VCALENDAR

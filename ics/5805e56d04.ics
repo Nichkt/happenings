@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5805e56d04-seattle-happenings@nichkt.github.io
+DTSTAMP:20261212T042027Z
+SEQUENCE:0
+DTSTART:20261231T210000Z
+DTEND:20261231T214500Z
+SUMMARY:New Year’s Celebration at My Gym Kent
+LOCATION:My Gym Kent\, 24030 132nd Ave SE\, Kent\, WA\, 98042
+DESCRIPTION:Let’s ring in the new year with a New Year’s Celebration!\n
+ \nhttps://www.parentmap.com/calendar/new-years-celebration-0/
+URL:https://www.parentmap.com/calendar/new-years-celebration-0/
+END:VEVENT
+END:VCALENDAR

@@ -5,12 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:04c95b6351-seattle-happenings@nichkt.github.io
-DTSTAMP:20261113T183627Z
-SEQUENCE:0
+DTSTAMP:20261212T042027Z
+SEQUENCE:1
+LAST-MODIFIED:20261212T042027Z
 DTSTART:20261231T230000Z
 DTEND:20270101T050000Z
 SUMMARY:Bellevue New Year’s Eve Night Market
-LOCATION:Old Bellevue\, Old Bellevue\, 9 103rd Ave NE\, WA
+LOCATION:Old Bellevue\, Old Bellevue\, 9 103rd Ave NE
 DESCRIPTION:Join Ascend Hospitality Group for a vibrant New Year’s Eve co
  mmunity marketplace featuring local businesses\, artists\, makers\, food a
  nd beverage vendors\, and…\n\nhttps://bellevuewa.gov/events/bellevue-new

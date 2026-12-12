@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:03909a5416-seattle-happenings@nichkt.github.io
+DTSTAMP:20261212T042027Z
+SEQUENCE:0
+DTSTART:20261231T190000Z
+DTEND:20261231T201500Z
+SUMMARY:Noon Year’s Eve Balloon Drop
+LOCATION:My Gym Bellevue\, 13800 NE Bel Red Rd Ste 3\, Bellevue\, WA\, 9800
+ 5-4521
+DESCRIPTION:Ring in the New Year (Early!) at Our EPIC ‘Noon’ Year’s E
+ ve Balloon Drop!\n\nhttps://www.parentmap.com/calendar/noon-years-eve-ball
+ oon-drop/
+URL:https://www.parentmap.com/calendar/noon-years-eve-balloon-drop/
+END:VEVENT
+END:VCALENDAR

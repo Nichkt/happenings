@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f4d099dd5f-seattle-happenings@nichkt.github.io
-DTSTAMP:20261211T043044Z
-SEQUENCE:4
-LAST-MODIFIED:20261211T043044Z
-DTSTART;VALUE=DATE:20261208
+DTSTAMP:20261212T042027Z
+SEQUENCE:5
+LAST-MODIFIED:20261212T042027Z
+DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:Hometown Holiday Carousel and Ferris Wheel
 LOCATION:Legion Park\, 114 Olympic Ave.\, Arlington\, WA\, 98223
 DESCRIPTION:Holiday Carousel and Ferris Wheel A Holiday Carousel and Ferris
   Wheel are located downtown Arlington next to Legion Park.\n\nhttps://www.
- parentmap.com/calendar/hometown-holiday-carousel/2026-12-08/
-URL:https://www.parentmap.com/calendar/hometown-holiday-carousel/2026-12-08
+ parentmap.com/calendar/hometown-holiday-carousel/2026-12-09/
+URL:https://www.parentmap.com/calendar/hometown-holiday-carousel/2026-12-09
  /
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0177f68112-seattle-happenings@nichkt.github.io
+DTSTAMP:20261212T042027Z
+SEQUENCE:0
+DTSTART:20270101T020000Z
+DTEND:20270101T060000Z
+SUMMARY:Tacoma Light Trail
+LOCATION:Tollefson Plaza\, Commerce Street\, Tacoma\, WA\, 98402
+DESCRIPTION:The Tacoma Light Trail is a free annual winter festival of ligh
+ t art in downtown Tacoma that feature outdoor performances\, dragon parade
+ s\, lumens concerts\, a…\n\nhttps://www.parentmap.com/calendar/tacoma-li
+ ght-trail/2026-12-31/
+URL:https://www.parentmap.com/calendar/tacoma-light-trail/2026-12-31/
+END:VEVENT
+END:VCALENDAR

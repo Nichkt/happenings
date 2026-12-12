@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:664ceaba60-seattle-happenings@nichkt.github.io
+DTSTAMP:20261212T042027Z
+SEQUENCE:0
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Noon Year’s Eve: Dancing Through the Decades at the Lakewood Libr
+ ary
+LOCATION:Lakewood Library\, 6300 Wildaire Rd SW\, Lakewood\, WA\, 98499-132
+ 1
+DESCRIPTION:Stop by and help us ring in the new year at our “Noon Year’
+ s Eve” celebration!\n\nhttps://www.parentmap.com/calendar/noon-years-eve
+ -dancing-through-the-decades/
+URL:https://www.parentmap.com/calendar/noon-years-eve-dancing-through-the-d
+ ecades/
+END:VEVENT
+END:VCALENDAR

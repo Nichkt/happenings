@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:08c765c0c5-seattle-happenings@nichkt.github.io
+DTSTAMP:20261212T042027Z
+SEQUENCE:0
+DTSTART:20261231T190000Z
+DTEND:20261231T203000Z
+SUMMARY:Noon Year’s Eve Celebration at the Newcastle Library
+LOCATION:Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA\, 98056-1
+ 331
+DESCRIPTION:Say “farewell” to 2026 and “hello” to 2027!\n\nhttps://
+ www.parentmap.com/calendar/noon-years-eve-celebration-at-the-newcastle-lib
+ rary/
+URL:https://www.parentmap.com/calendar/noon-years-eve-celebration-at-the-ne
+ wcastle-library/
+END:VEVENT
+END:VCALENDAR

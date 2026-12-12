@@ -5,14 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f01b13a973-seattle-happenings@nichkt.github.io
-DTSTAMP:20261211T043044Z
-SEQUENCE:0
-DTSTART:20261230T220000Z
-DTEND:20261231T040000Z
+DTSTAMP:20261212T042027Z
+SEQUENCE:1
+LAST-MODIFIED:20261212T042027Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
 SUMMARY:Coliseum of Art: Let There Be Light
 LOCATION:The Coliseum\, 500 Pike St\, Seattle\, 98101
-DESCRIPTION:Seattle gets dark at 4:30.\n\nhttps://www.parentmap.com/calenda
- r/coliseum-of-light-let-there-be-light/2026-12-30/
+DESCRIPTION:Hours: 2–8 PM\n\nSeattle gets dark at 4:30.\n\nhttps://www.pa
+ rentmap.com/calendar/coliseum-of-light-let-there-be-light/2026-12-30/
 URL:https://www.parentmap.com/calendar/coliseum-of-light-let-there-be-light
  /2026-12-30/
 END:VEVENT
