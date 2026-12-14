@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca2ecbe596-seattle-happenings@nichkt.github.io
+DTSTAMP:20261214T023312Z
+SEQUENCE:0
+DTSTART:20270109T190000Z
+DTEND:20270109T230000Z
+SUMMARY:Mochi Tsuki Festival
+LOCATION:Woodward Middle School\, 9125 Sportsman Club Road NE\, Bainbridge 
+ Island\, WA\, 98110
+DESCRIPTION:Come and learn about how mochi is made and why.\n\nhttps://www.
+ parentmap.com/calendar/mochi-tsuki-festival/
+URL:https://www.parentmap.com/calendar/mochi-tsuki-festival/
+END:VEVENT
+END:VCALENDAR

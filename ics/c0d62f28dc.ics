@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c0d62f28dc-seattle-happenings@nichkt.github.io
-DTSTAMP:20261213T030244Z
-SEQUENCE:1
-LAST-MODIFIED:20261213T030244Z
-DTSTART;VALUE=DATE:20261210
+DTSTAMP:20261214T023312Z
+SEQUENCE:2
+LAST-MODIFIED:20261214T023312Z
+DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
 SUMMARY:Festival of Trees at White River Valley Museum
 LOCATION:White River Valley Museum\, 918 H St SE\, Auburn\, WA\, 98002-6112
 DESCRIPTION:Hours: 12–4 PM\n\n2026 Festival of Trees will feature trees d
  ecorated by local businesses and community organizations.\n\nhttps://www.p
- arentmap.com/calendar/festival-trees-white-river-valley-museum/2026-12-10/
+ arentmap.com/calendar/festival-trees-white-river-valley-museum/2026-12-11/
 URL:https://www.parentmap.com/calendar/festival-trees-white-river-valley-mu
- seum/2026-12-10/
+ seum/2026-12-11/
 END:VEVENT
 END:VCALENDAR
