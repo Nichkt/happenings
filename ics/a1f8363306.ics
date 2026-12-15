@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a1f8363306-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+SUMMARY:Edible Books Festival
+LOCATION:Third Place Commons\, 17171 Bothell Way NE\, Lake Forest Park\, WA
+ \, 98155
+DESCRIPTION:It’s the 10th Anniversary of Edible Books!\n\nhttps://www.par
+ entmap.com/calendar/edible-books-festival/
+URL:https://www.parentmap.com/calendar/edible-books-festival/
+END:VEVENT
+END:VCALENDAR

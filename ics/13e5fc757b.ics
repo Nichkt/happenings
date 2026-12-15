@@ -4,19 +4,19 @@ PRODID:-//Nicholas Ton//Seattle Happenings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:77277bc206-seattle-happenings@nichkt.github.io
-DTSTAMP:20261020T154143Z
+UID:13e5fc757b-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
 SEQUENCE:0
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
 SUMMARY:Waterfront Park Firepit Socials
 LOCATION:Pier 62\, 1951 Alaskan Way\, Seattle\, WA\, 98101
 DESCRIPTION:Hours: 3–6 PM\n\nCome to the waterfront and enjoy the wood-bu
  rning fire on Pier 62 with hot beverages\, beautiful views\, sunsets\, and
   meeting new and old friends!\n\nhttps://www.parentmap.com/calendar/waterf
- ront-park-firepit-socials/2026-12-12/
-URL:https://www.parentmap.com/calendar/waterfront-park-firepit-socials/2026
- -12-12/
+ ront-park-firepit-socials/2027-01-30/
+URL:https://www.parentmap.com/calendar/waterfront-park-firepit-socials/2027
+ -01-30/
 END:VEVENT
 END:VCALENDAR

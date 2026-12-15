@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:233bb7d544-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART:20270206T190000Z
+DTEND:20270206T220000Z
+SUMMARY:World Wetlands Day
+LOCATION:Mercer Slough Environmental Education Center\, 1625 118th Ave SE\,
+  Bellevue\, WA\, 98005-3801
+DESCRIPTION:World Wetlands Day is a global event that recognizes the import
+ ance of protecting our wetland ecosystems.\n\nhttps://www.parentmap.com/ca
+ lendar/world-wetlands-day/
+URL:https://www.parentmap.com/calendar/world-wetlands-day/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:27861e664f-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART:20270207T200000Z
+DTEND:20270208T000000Z
+SUMMARY:PhinneyWood Lunar New Year Celebration
+LOCATION:Phinney Neighborhood Center\, 6532 Phinney Ave N\, Seattle\, WA\, 
+ 98103-5234
+DESCRIPTION:Chúc Mừng Năm Mới!\n\nhttps://www.parentmap.com/calendar/
+ phinneywood-lunar-new-year-celebration/
+URL:https://www.parentmap.com/calendar/phinneywood-lunar-new-year-celebrati
+ on/
+END:VEVENT
+END:VCALENDAR

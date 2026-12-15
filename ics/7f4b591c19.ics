@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f4b591c19-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:PNW Reptile and Exotic Animal Show
+LOCATION:MattressFIRM Showplex\, 110 9th Ave SW\, Puyallup\, WA\, 98371-681
+ 1
+DESCRIPTION:The Pacific NW Reptile and Exotic Animal Show is a public trade
+  show.\n\nhttps://www.parentmap.com/calendar/pnw-reptile-and-exotic-animal
+ -show/2027-01-30/
+URL:https://www.parentmap.com/calendar/pnw-reptile-and-exotic-animal-show/2
+ 027-01-30/
+END:VEVENT
+END:VCALENDAR

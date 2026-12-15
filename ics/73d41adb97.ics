@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:73d41adb97-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART:20270117T203000Z
+DTEND:20270118T010000Z
+SUMMARY:MLK Community Celebration at BIMA
+LOCATION:Bainbridge Island Museum of Art\, 550 Winslow Way E\, Bainbridge I
+ sland\, WA\, 98110-2418
+DESCRIPTION:Honor the leaders\, artists\, and culture-bearers who led the p
+ ath towards the justice and unity that Dr.\n\nhttps://www.parentmap.com/ca
+ lendar/mlk-community-celebration-bima/
+URL:https://www.parentmap.com/calendar/mlk-community-celebration-bima/
+END:VEVENT
+END:VCALENDAR

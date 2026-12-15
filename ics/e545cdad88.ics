@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e545cdad88-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART:20270116T183000Z
+DTEND:20270116T210000Z
+SUMMARY:Federal Way MLK Day Celebration
+LOCATION:Federal Way Performing Arts and Event Center\, 31510 Pete von Reic
+ hbauer Way South\, Federal Way\, WA\, 98003
+DESCRIPTION:Join us at the Performing Arts & Event Center for our MLK Celeb
+ ration on Saturday\, January 16\, 2027 at 31510 Pete von Reichbauer Way S\
+ , Federal Way\, WA 98003…\n\nhttps://www.parentmap.com/calendar/federal-
+ way-mlk-day-celebration/
+URL:https://www.parentmap.com/calendar/federal-way-mlk-day-celebration/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f371a6b09f-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:Kwanzaa Lights at Wa Na Wari
+LOCATION:Wa Na Wari\, 911 24th Avenue\, Seattle\, WA\, 98122
+DESCRIPTION:Hours: 5–8 PM\n\nKwanzaa Lights is baaaccckk?\n\nhttps://www.
+ parentmap.com/calendar/kwanzaa-lights-wa-na-wari/2026-12-26/
+URL:https://www.parentmap.com/calendar/kwanzaa-lights-wa-na-wari/2026-12-26
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:429c2ef727-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Tết in Seattle – Vietnamese Lunar New Year
+LOCATION:Seattle Center Armory\, 305 Harrison Street\, Seattle\, WA\, 98109
+DESCRIPTION:Hours: 11 AM–6 PM\n\nTết in Seattle – Vietnamese Lunar Ne
+ w Year is January 30-31\, 2027 at the Armory Food & Event Hall and Fisher 
+ Pavilion.\n\nhttps://www.parentmap.com/calendar/tet-seattle-vietnamese-lun
+ ar-new-year-2/2027-01-30/
+URL:https://www.parentmap.com/calendar/tet-seattle-vietnamese-lunar-new-yea
+ r-2/2027-01-30/
+END:VEVENT
+END:VCALENDAR

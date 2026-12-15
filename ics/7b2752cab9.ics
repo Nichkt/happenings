@@ -5,9 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7b2752cab9-seattle-happenings@nichkt.github.io
-DTSTAMP:20261213T030244Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261211
+DTSTAMP:20261215T084722Z
+SEQUENCE:1
+LAST-MODIFIED:20261215T084722Z
+DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
 SUMMARY:Garden d’Lights
@@ -15,7 +16,7 @@ LOCATION:Garden Grounds\, 12001 Main Street\, Bellevue\, 98005
 DESCRIPTION:Hours: 4:30–9 PM\n\nGarden d’Lights is a dazzling holiday t
  radition that transforms the Bellevue Botanical Garden into a magical wond
  erland\, featuring over half a million…\n\nhttps://bellevuebotanical.org
- /event/garden-dlights-6/2026-12-11/
-URL:https://bellevuebotanical.org/event/garden-dlights-6/2026-12-11/
+ /event/garden-dlights-6/2026-12-13/
+URL:https://bellevuebotanical.org/event/garden-dlights-6/2026-12-13/
 END:VEVENT
 END:VCALENDAR

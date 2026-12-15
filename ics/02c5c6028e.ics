@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02c5c6028e-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART:20270228T150000Z
+DTEND:20270228T190000Z
+SUMMARY:Hot Chocolate Run Seattle
+LOCATION:Seattle Center-WA\, 305 Harrison Street\, Seattle\, WA\, 98109
+DESCRIPTION:The SKECHERS Hot Chocolate Run series is back for the 2026/2027
+  season!\n\nhttps://www.parentmap.com/calendar/hot-chocolate-run-seattle-0
+ /
+URL:https://www.parentmap.com/calendar/hot-chocolate-run-seattle-0/
+END:VEVENT
+END:VCALENDAR

@@ -5,9 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:cf8a30d553-seattle-happenings@nichkt.github.io
-DTSTAMP:20261214T023312Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261212
+DTSTAMP:20261215T084722Z
+SEQUENCE:1
+LAST-MODIFIED:20261215T084722Z
+DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Holiday Ice Skating Rink in Occidental Square
@@ -15,8 +16,8 @@ LOCATION:Occidental Square Park\, 117 S Washington St\, Seattle\, WA\, 9810
  4
 DESCRIPTION:Hours: 12–6 PM\n\nTake a twirl on our free pop-up ice skating
   rink\, returning to Occidental Square Dec.\n\nhttps://www.parentmap.com/c
- alendar/holiday-ice-skating-rink-occidental-square/2026-12-12/
+ alendar/holiday-ice-skating-rink-occidental-square/2026-12-13/
 URL:https://www.parentmap.com/calendar/holiday-ice-skating-rink-occidental-
- square/2026-12-12/
+ square/2026-12-13/
 END:VEVENT
 END:VCALENDAR

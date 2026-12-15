@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b987a586f6-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Reflection and Setting Intensions for the New Year
+LOCATION:The Aaron Education Center at the Bellevue Botanical Garden\, 1200
+ 1 Main St\, Bellevue\, WA\, 98005
+DESCRIPTION:Taught by Jeanne Hansen of Red Circle Shadow . In this quiet s
+ eason of the Garden\, join us for a time of thoughtful reflection as we se
+ t a course for the year…\n\nhttps://bellevuebotanical.org/event/reflecti
+ on-and-setting-intensions-for-the-new-year/
+URL:https://bellevuebotanical.org/event/reflection-and-setting-intensions-f
+ or-the-new-year/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5d8f2415ad-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART:20270130T213000Z
+DTEND:20270131T003000Z
+SUMMARY:Kirkland Lunar New Year Celebration
+LOCATION:Peter Kirk Community Center\, 352 Kirkland Avenue\, Kirkland\, WA\
+ , 98033
+DESCRIPTION:Learn about the Lunar New Year\, and how it’s traditionally c
+ elebrated!\n\nhttps://www.parentmap.com/calendar/kirkland-lunar-new-year-c
+ elebration/
+URL:https://www.parentmap.com/calendar/kirkland-lunar-new-year-celebration/
+END:VEVENT
+END:VCALENDAR

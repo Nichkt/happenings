@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:b9540da953-seattle-happenings@nichkt.github.io
-DTSTAMP:20261208T222907Z
-SEQUENCE:17
-LAST-MODIFIED:20261208T222907Z
-DTSTART;VALUE=DATE:20261211
+DTSTAMP:20261215T084722Z
+SEQUENCE:18
+LAST-MODIFIED:20261215T084722Z
+DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
 SUMMARY:Snow Globe at Pacific Place
 LOCATION:Pacific Place\, 600 Pine St.\, Seattle\, WA\, 98101
 DESCRIPTION:Celebrate the season with a new downtown Seattle holiday tradit
  ion!\n\nhttps://www.parentmap.com/calendar/snow-globe-at-pacific-place-2/2
- 026-12-11/
+ 026-12-13/
 URL:https://www.parentmap.com/calendar/snow-globe-at-pacific-place-2/2026-1
- 2-11/
+ 2-13/
 END:VEVENT
 END:VCALENDAR

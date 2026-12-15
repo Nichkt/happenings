@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f90333fc86-seattle-happenings@nichkt.github.io
+DTSTAMP:20261215T084722Z
+SEQUENCE:0
+DTSTART:20270206T160000Z
+DTEND:20270206T220000Z
+SUMMARY:Seattle Bike Swap & E-Bike Demo
+LOCATION:Seattle Center Exhibition Hall\, 301 Mercer St\, Seattle\, WA\, 98
+ 109-4600
+DESCRIPTION:The Seattle Bike Swap is the bike community at its best.\n\nhtt
+ ps://www.parentmap.com/calendar/29659/
+URL:https://www.parentmap.com/calendar/29659/
+END:VEVENT
+END:VCALENDAR
