@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3b17e1eff-seattle-happenings@nichkt.github.io
+DTSTAMP:20261216T202122Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:Arlington-Stillaguamish Eagle Festival
+LOCATION:Legion Park\, 114 Olympic Ave.\, Arlington\, WA\, 98223
+DESCRIPTION:Hours: 9 AM–5 PM\n\nWith winter comes the return of the eagle
+  to the Stillaguamish River.\n\nhttps://www.parentmap.com/calendar/arlingt
+ on-stillaguamish-eagle-festival/2027-02-05/
+URL:https://www.parentmap.com/calendar/arlington-stillaguamish-eagle-festiv
+ al/2027-02-05/
+END:VEVENT
+END:VCALENDAR

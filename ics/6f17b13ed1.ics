@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6f17b13ed1-seattle-happenings@nichkt.github.io
+DTSTAMP:20261216T202122Z
+SEQUENCE:0
+DTSTART:20261221T210000Z
+DTEND:20261221T220000Z
+SUMMARY:Wild & Wonder — A Little Solstice Magic
+LOCATION:Back 40 Outfitters\, 205 W Meeker St\, Kent\, WA\, 98032
+DESCRIPTION:Celebrate the winter solstice with lanterns\, sun catchers\, a 
+ treasure hunt and shadow theater.\n\nhttps://www.parentmap.com/calendar/wi
+ ld-wonder-a-little-solstice-magic/
+URL:https://www.parentmap.com/calendar/wild-wonder-a-little-solstice-magic/
+END:VEVENT
+END:VCALENDAR

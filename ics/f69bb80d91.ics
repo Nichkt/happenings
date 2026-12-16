@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f69bb80d91-seattle-happenings@nichkt.github.io
+DTSTAMP:20261216T202122Z
+SEQUENCE:0
+DTSTART:20270124T180000Z
+DTEND:20270124T200000Z
+SUMMARY:Live Stake Harvest and Knowledge Share
+LOCATION:5300 26th Ave SW\, Seattle\, WA 98106
+DESCRIPTION:Neighborhoods: Delridge/North Delridge Sponsoring Organization:
+  Green Seattle Partnership Contact: DNDA Nature Contact Phone: 206-935-299
+ 9 Contact Email:…\n\nhttp://seattle.greencitypartnerships.org/event/4547
+ 1/
+URL:http://seattle.greencitypartnerships.org/event/45471/
+END:VEVENT
+END:VCALENDAR

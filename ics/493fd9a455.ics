@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:493fd9a455-seattle-happenings@nichkt.github.io
-DTSTAMP:20261215T084722Z
-SEQUENCE:1
-LAST-MODIFIED:20261215T084722Z
-DTSTART;VALUE=DATE:20261213
+DTSTAMP:20261216T202122Z
+SEQUENCE:2
+LAST-MODIFIED:20261216T202122Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
 SUMMARY:The Midwinter Revels Celebrate the Winter Solstice
 LOCATION:Rialto Theatre\, 310 9th Street\, Tacoma\, WA\, 98402
-DESCRIPTION:Celebrate the Winter Solstice with joyful Midwinter Revels insp
- ired by the traditions and folklore of Old Bavaria.\n\nhttps://www.parentm
- ap.com/calendar/midwinter-revels-celebrate-winter-solstice/2026-12-13/
+DESCRIPTION:Hours: 7–8 PM\n\nCelebrate the Winter Solstice with joyful Mi
+ dwinter Revels inspired by the traditions and folklore of Old Bavaria.\n\n
+ https://www.parentmap.com/calendar/midwinter-revels-celebrate-winter-solst
+ ice/2026-12-15/
 URL:https://www.parentmap.com/calendar/midwinter-revels-celebrate-winter-so
- lstice/2026-12-13/
+ lstice/2026-12-15/
 END:VEVENT
 END:VCALENDAR

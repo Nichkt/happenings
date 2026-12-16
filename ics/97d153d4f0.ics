@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:97d153d4f0-seattle-happenings@nichkt.github.io
+DTSTAMP:20261216T202122Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:Wintergrass Music Festival
+LOCATION:Hyatt Regency Bellevue\, 900 Bellevue Way N.E.\, Bellevue\, WA\, 9
+ 8004
+DESCRIPTION:Wintergrass is a four-day\, full-immersion\, musical joyfest he
+ ld indoors at the Hyatt Regency in Bellevue WA.  Jam in your jammies.\n\n
+ https://www.parentmap.com/calendar/wintergrass-music-festival/2027-02-18/
+URL:https://www.parentmap.com/calendar/wintergrass-music-festival/2027-02-1
+ 8/
+END:VEVENT
+END:VCALENDAR

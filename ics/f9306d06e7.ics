@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f9306d06e7-seattle-happenings@nichkt.github.io
+DTSTAMP:20261216T202122Z
+SEQUENCE:0
+DTSTART:20270116T180000Z
+DTEND:20270116T210000Z
+SUMMARY:Westcrest Park- Martin Luther King Jr. Celebration
+LOCATION:9000 8th Ave SW\, Seattle\, WA 98106
+DESCRIPTION:Neighborhoods: Highland Park Sponsoring Organization: Green Sea
+ ttle Partnership Contact: Dirt Corps Contact Email: community@thedirtcorps
+ .com Audience: All…\n\nhttp://seattle.greencitypartnerships.org/event/45
+ 509/
+URL:http://seattle.greencitypartnerships.org/event/45509/
+END:VEVENT
+END:VCALENDAR

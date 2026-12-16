@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:32e9944615-seattle-happenings@nichkt.github.io
+DTSTAMP:20261216T202122Z
+SEQUENCE:0
+DTSTART:20261219T200000Z
+DTEND:20261220T000000Z
+SUMMARY:Little Ornament Studio
+LOCATION:Pacific Place\, 600 Pine St.\, Seattle\, WA\, 98101
+DESCRIPTION:Kids are invited to paint a wooden ornament at Rapozza’s stud
+ io on Saturday\, Dec 19.\n\nhttps://www.parentmap.com/calendar/little-orna
+ ment-studio/
+URL:https://www.parentmap.com/calendar/little-ornament-studio/
+END:VEVENT
+END:VCALENDAR
