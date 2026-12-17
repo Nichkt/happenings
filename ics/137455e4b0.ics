@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:137455e4b0-seattle-happenings@nichkt.github.io
+DTSTAMP:20261217T171559Z
+SEQUENCE:0
+DTSTART:20270304T010000Z
+DTEND:20270304T030000Z
+SUMMARY:Monthly Pride Mingle
+LOCATION:Smarty Pants Garage\, 626 Southwest 152nd Street\, Burien\, WA\, 9
+ 8166
+DESCRIPTION:🌈🎬 Burien Pride Mingle 🌈 Join us for our Monthly Pride
+  Mingle — a welcoming\, affirming space to relax\, connect\, and build c
+ ommunity.\n\nhttps://www.discoverburien.org/calendar/2027/pridemingle-3psh
+ 8-fg7pk
+URL:https://www.discoverburien.org/calendar/2027/pridemingle-3psh8-fg7pk
+END:VEVENT
+END:VCALENDAR

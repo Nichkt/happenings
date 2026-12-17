@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e63ee5c9be-seattle-happenings@nichkt.github.io
+DTSTAMP:20261217T171559Z
+SEQUENCE:0
+DTSTART:20270130T190000Z
+DTEND:20270131T000000Z
+SUMMARY:Lunar New Year Family Celebration at SAAM
+LOCATION:Seattle Asian Art Museum\, 1400 E. Prospect St.\, Seattle\, WA\, 9
+ 8112
+DESCRIPTION:Ring in the Year of the Fire Goat with SAM’s annual Lunar New
+  Year Family Festival at the Seattle Asian Art Museum!\n\nhttps://www.pare
+ ntmap.com/calendar/lunar-new-year-family-celebration-saam/
+URL:https://www.parentmap.com/calendar/lunar-new-year-family-celebration-sa
+ am/
+END:VEVENT
+END:VCALENDAR
