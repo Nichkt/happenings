@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d6dcfacc29-seattle-happenings@nichkt.github.io
-DTSTAMP:20261213T030244Z
-SEQUENCE:0
+DTSTAMP:20261218T165120Z
+SEQUENCE:1
+LAST-MODIFIED:20261218T165120Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
@@ -15,8 +16,8 @@ LOCATION:Front Street Park\, 820 Front St\, Leavenworth\, WA\, 98826
 DESCRIPTION:Hours: 10 AM–8 PM\n\nHalf a million lights\, snow-capped peak
  s\, and Bavarian charm—this January\, celebrate Leavenworth’s Winter K
  arneval!\n\nhttps://www.parentmap.com/calendar/leavenworth-winter-karneval
- /2027-01-02/
-URL:https://www.parentmap.com/calendar/leavenworth-winter-karneval/2027-01-
- 02/
+ -2/2027-01-02/
+URL:https://www.parentmap.com/calendar/leavenworth-winter-karneval-2/2027-0
+ 1-02/
 END:VEVENT
 END:VCALENDAR

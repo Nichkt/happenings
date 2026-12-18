@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f92613e09-seattle-happenings@nichkt.github.io
+DTSTAMP:20261218T165120Z
+SEQUENCE:0
+DTSTART:20270109T200000Z
+DTEND:20270110T000000Z
+SUMMARY:Second Saturdays – Mobile Building with Teruko Nimura & Exquisite
+  Corpse Drawing
+LOCATION:Postmark Center for the Arts\, 20 Auburn Avenue\, Auburn\, WA\, 98
+ 002
+DESCRIPTION:Visit Postmark Center for the Arts gallery\, open to the public
+  each Second Saturday from 12-4PM! Each month features FREE\, all ages per
+ formances\, crafts\, and…\n\nhttps://www.parentmap.com/calendar/second-s
+ aturdays-art-x-music-spring-festival-celebration-celebration-painting-acti
+ vity/
+URL:https://www.parentmap.com/calendar/second-saturdays-art-x-music-spring-
+ festival-celebration-celebration-painting-activity/
+END:VEVENT
+END:VCALENDAR

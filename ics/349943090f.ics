@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:349943090f-seattle-happenings@nichkt.github.io
-DTSTAMP:20261217T171559Z
-SEQUENCE:39
-LAST-MODIFIED:20261217T171559Z
-DTSTART;VALUE=DATE:20261215
+DTSTAMP:20261218T165120Z
+SEQUENCE:40
+LAST-MODIFIED:20261218T165120Z
+DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
 SUMMARY:Winterfest Train & Village Display
@@ -16,7 +16,7 @@ LOCATION:Seattle Center Armory\, 305 Harrison Street\, Seattle\, WA\, 98109
 DESCRIPTION:Hours: 10 AM–6 PM\n\nDelight in viewing a late 19th-century m
  odel train and village display\, installed inside the Seattle Center Armor
  y Food & Event Hall.\n\nhttps://www.parentmap.com/calendar/28004/2026-12-1
- 5/
-URL:https://www.parentmap.com/calendar/28004/2026-12-15/
+ 6/
+URL:https://www.parentmap.com/calendar/28004/2026-12-16/
 END:VEVENT
 END:VCALENDAR

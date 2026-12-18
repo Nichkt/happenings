@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:896d821d74-seattle-happenings@nichkt.github.io
-DTSTAMP:20261217T171559Z
-SEQUENCE:39
-LAST-MODIFIED:20261217T171559Z
-DTSTART;VALUE=DATE:20261215
+DTSTAMP:20261218T165120Z
+SEQUENCE:40
+LAST-MODIFIED:20261218T165120Z
+DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
 SUMMARY:Swansons Nursery Model Train and Holiday Décor
 LOCATION:Swansons Nursery\, 9701 15th Ave NW\, Seattle\, WA\, 98117-2315
 DESCRIPTION:Hours: 9 AM–6 PM\n\nAdd a little magic to your life this holi
  day season.\n\nhttps://www.parentmap.com/calendar/swansons-nursery-model-t
- rain-and-holiday-decor/2026-12-15/
+ rain-and-holiday-decor/2026-12-16/
 URL:https://www.parentmap.com/calendar/swansons-nursery-model-train-and-hol
- iday-decor/2026-12-15/
+ iday-decor/2026-12-16/
 END:VEVENT
 END:VCALENDAR

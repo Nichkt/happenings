@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:830db7e11d-seattle-happenings@nichkt.github.io
+DTSTAMP:20261218T165120Z
+SEQUENCE:0
+DTSTART:20270109T190000Z
+DTEND:20270109T200000Z
+SUMMARY:Taste of Asia Pacific 2027 — HAWAII
+LOCATION:Asia Pacific Cultural Center\, 4851 South Tacoma Way\, Tacoma\, WA
+ \, 98409
+DESCRIPTION:https://nwasianweekly.com/community-calendar/taste-of-asia-paci
+ fic-2027-hawaii/
+URL:https://nwasianweekly.com/community-calendar/taste-of-asia-pacific-2027
+ -hawaii/
+END:VEVENT
+END:VCALENDAR
