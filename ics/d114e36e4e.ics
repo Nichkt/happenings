@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d114e36e4e-seattle-happenings@nichkt.github.io
-DTSTAMP:20261218T165120Z
-SEQUENCE:37
-LAST-MODIFIED:20261218T165120Z
-DTSTART;VALUE=DATE:20261216
+DTSTAMP:20261219T155750Z
+SEQUENCE:38
+LAST-MODIFIED:20261219T155750Z
+DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
 SUMMARY:Winterfest Campus Lighting
@@ -16,8 +16,8 @@ LOCATION:Seattle Center Campus\, 305 Harrison Street\, Seattle\, WA\, 98109
 DESCRIPTION:Hours: 5–9 PM\n\nWe are keeping the annual tradition of decki
  ng out our campus alive with twinkling lights in the trees and other speci
  alty light features across the grounds.\n\nhttps://www.parentmap.com/calen
- dar/winterfest-campus-lighting/2026-12-16/
+ dar/winterfest-campus-lighting/2026-12-17/
 URL:https://www.parentmap.com/calendar/winterfest-campus-lighting/2026-12-1
- 6/
+ 7/
 END:VEVENT
 END:VCALENDAR
