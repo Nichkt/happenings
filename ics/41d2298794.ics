@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:41d2298794-seattle-happenings@nichkt.github.io
-DTSTAMP:20261208T222907Z
-SEQUENCE:11
-LAST-MODIFIED:20261208T222907Z
-DTSTART;VALUE=DATE:20261217
+DTSTAMP:20261220T161437Z
+SEQUENCE:12
+LAST-MODIFIED:20261220T161437Z
+DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
 SUMMARY:Seattle’s Christmas Towne
@@ -16,7 +16,7 @@ LOCATION:Westlake Center\, 400 Pine Street\, Seattle\, 98101
 DESCRIPTION:Explore an immersive indoor Christmas world in the heart of dow
  ntown Seattle\, filled with interactive characters\, family activities\, h
  oliday treats\, and…\n\nhttps://www.parentmap.com/calendar/seattles-chri
- stmas-towne/2026-12-17/
-URL:https://www.parentmap.com/calendar/seattles-christmas-towne/2026-12-17/
+ stmas-towne/2026-12-18/
+URL:https://www.parentmap.com/calendar/seattles-christmas-towne/2026-12-18/
 END:VEVENT
 END:VCALENDAR
