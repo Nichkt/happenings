@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a224664358-seattle-happenings@nichkt.github.io
-DTSTAMP:20261208T003633Z
-SEQUENCE:4
-LAST-MODIFIED:20261208T003633Z
-DTSTART;VALUE=DATE:20261218
+DTSTAMP:20261221T202039Z
+SEQUENCE:5
+LAST-MODIFIED:20261221T202039Z
+DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261223
 TRANSP:TRANSPARENT
 SUMMARY:Hidden Meadows Hometown Country Christmas
@@ -16,8 +16,8 @@ LOCATION:Hidden Meadows\, 11805 Springhetti Rd\, Snohomish\, WA\, 98296
 DESCRIPTION:Hours: 5–8 PM\n\nLast year\, for the first time ever\, Hidden
   Meadows transformed into a winter wonderland of fun & games for all ages 
  to enjoy for the entire holiday season!\n\nhttps://www.parentmap.com/calen
- dar/hidden-meadows-hometown-country-christmas/2026-12-18/
+ dar/hidden-meadows-hometown-country-christmas/2026-12-19/
 URL:https://www.parentmap.com/calendar/hidden-meadows-hometown-country-chri
- stmas/2026-12-18/
+ stmas/2026-12-19/
 END:VEVENT
 END:VCALENDAR

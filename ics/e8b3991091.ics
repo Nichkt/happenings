@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e8b3991091-seattle-happenings@nichkt.github.io
-DTSTAMP:20261220T161437Z
-SEQUENCE:4
-LAST-MODIFIED:20261220T161437Z
-DTSTART;VALUE=DATE:20261218
+DTSTAMP:20261221T202039Z
+SEQUENCE:5
+LAST-MODIFIED:20261221T202039Z
+DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
 SUMMARY:Photos with Santa at the Outlet Collection
@@ -16,8 +16,8 @@ LOCATION:The Outlet Collection | Seattle\, 1101 Outlet Collection Way\, Aub
  urn\, WA\, 98001
 DESCRIPTION:Santa Claus is coming to The Outlet Collection Seattle!\n\nhttp
  s://www.parentmap.com/calendar/photos-with-santa-at-the-outlet-collection/
- 2026-12-18/
+ 2026-12-19/
 URL:https://www.parentmap.com/calendar/photos-with-santa-at-the-outlet-coll
- ection/2026-12-18/
+ ection/2026-12-19/
 END:VEVENT
 END:VCALENDAR

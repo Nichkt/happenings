@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:26fc8fc74f-seattle-happenings@nichkt.github.io
-DTSTAMP:20261220T161437Z
-SEQUENCE:24
-LAST-MODIFIED:20261220T161437Z
-DTSTART;VALUE=DATE:20261218
+DTSTAMP:20261221T202039Z
+SEQUENCE:25
+LAST-MODIFIED:20261221T202039Z
+DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:The Holiday Lane
 DESCRIPTION:Hours: 5–10 PM\n\nHoliday lights\, neighbors\, and a little f
  riendly competition.\n\nhttps://www.parentmap.com/calendar/the-holiday-lan
- e/2026-12-18/
-URL:https://www.parentmap.com/calendar/the-holiday-lane/2026-12-18/
+ e/2026-12-19/
+URL:https://www.parentmap.com/calendar/the-holiday-lane/2026-12-19/
 END:VEVENT
 END:VCALENDAR

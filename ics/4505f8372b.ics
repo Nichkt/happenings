@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4505f8372b-seattle-happenings@nichkt.github.io
+DTSTAMP:20261221T202039Z
+SEQUENCE:0
+DTSTART:20270213T210000Z
+DTEND:20270213T230000Z
+SUMMARY:SCIDpda Lunar New Year Event
+LOCATION:Donnie Chin International Children’s Park\, 700 S Lane St\, Seat
+ tle\, WA\, 98104
+DESCRIPTION:https://nwasianweekly.com/community-calendar/scidpda-lunar-new-
+ year-event/
+URL:https://nwasianweekly.com/community-calendar/scidpda-lunar-new-year-eve
+ nt/
+END:VEVENT
+END:VCALENDAR

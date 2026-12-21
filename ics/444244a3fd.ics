@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:444244a3fd-seattle-happenings@nichkt.github.io
+DTSTAMP:20261221T202039Z
+SEQUENCE:0
+DTSTART:20270123T230000Z
+DTEND:20270124T010000Z
+SUMMARY:Chinatown-International District Lunar New Year Parade
+LOCATION:Chinatown-International District\, 423 Maynard Ave S\, Seattle\, W
+ A\, 98104
+DESCRIPTION:https://nwasianweekly.com/community-calendar/chinatown-internat
+ ional-district-lunar-new-year-parade/
+URL:https://nwasianweekly.com/community-calendar/chinatown-international-di
+ strict-lunar-new-year-parade/
+END:VEVENT
+END:VCALENDAR
