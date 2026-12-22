@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:35de42707e-seattle-happenings@nichkt.github.io
-DTSTAMP:20261221T202039Z
-SEQUENCE:17
-LAST-MODIFIED:20261221T202039Z
-DTSTART;VALUE=DATE:20261219
+DTSTAMP:20261222T180240Z
+SEQUENCE:18
+LAST-MODIFIED:20261222T180240Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
 SUMMARY:Holiday Hooves
 LOCATION:Port of Everett\, Pacific Rim Plaza\, 1028 13th Street\, Everett\,
   WA\, 98201
 DESCRIPTION:Holiday Hooves is back for a third season from December 13-24!\
- n\nhttps://www.parentmap.com/calendar/holiday-hooves/2026-12-19/
-URL:https://www.parentmap.com/calendar/holiday-hooves/2026-12-19/
+ n\nhttps://www.parentmap.com/calendar/holiday-hooves/2026-12-20/
+URL:https://www.parentmap.com/calendar/holiday-hooves/2026-12-20/
 END:VEVENT
 END:VCALENDAR

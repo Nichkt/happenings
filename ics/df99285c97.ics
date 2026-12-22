@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:df99285c97-seattle-happenings@nichkt.github.io
-DTSTAMP:20261221T202039Z
-SEQUENCE:6
-LAST-MODIFIED:20261221T202039Z
-DTSTART;VALUE=DATE:20261219
+DTSTAMP:20261222T180240Z
+SEQUENCE:7
+LAST-MODIFIED:20261222T180240Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
 SUMMARY:Holiday Magic at The Fair
@@ -17,7 +17,7 @@ LOCATION:Washington State Fair Events Center (MattressFIRM Showplex)\, 110
 DESCRIPTION:Hours: 4:30–9:30 PM\n\nEvery December\, Holiday Magic transfo
  rms the Washington State Fair Event Center into a sparkling winter wonderl
  and filled with millions of lights\, festive…\n\nhttps://www.parentmap.c
- om/calendar/holiday-magic-fair/2026-12-19/
-URL:https://www.parentmap.com/calendar/holiday-magic-fair/2026-12-19/
+ om/calendar/holiday-magic-fair/2026-12-20/
+URL:https://www.parentmap.com/calendar/holiday-magic-fair/2026-12-20/
 END:VEVENT
 END:VCALENDAR

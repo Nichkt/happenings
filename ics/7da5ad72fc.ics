@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:7da5ad72fc-seattle-happenings@nichkt.github.io
-DTSTAMP:20261221T202039Z
-SEQUENCE:21
-LAST-MODIFIED:20261221T202039Z
-DTSTART;VALUE=DATE:20261219
+DTSTAMP:20261222T180240Z
+SEQUENCE:22
+LAST-MODIFIED:20261222T180240Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
 SUMMARY:Luckie Farms Christmas Experience
 LOCATION:Luckie Farms\, 930 Sunnyside Blvd\, Lake Stevens\, WA\, 98258
 DESCRIPTION:The perfect holiday tradition: Christmas at the farm!\n\nhttps:
- //www.parentmap.com/calendar/santas-farm-adventure/2026-12-19/
-URL:https://www.parentmap.com/calendar/santas-farm-adventure/2026-12-19/
+ //www.parentmap.com/calendar/santas-farm-adventure/2026-12-20/
+URL:https://www.parentmap.com/calendar/santas-farm-adventure/2026-12-20/
 END:VEVENT
 END:VCALENDAR

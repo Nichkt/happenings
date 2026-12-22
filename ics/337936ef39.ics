@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:337936ef39-seattle-happenings@nichkt.github.io
-DTSTAMP:20261221T202039Z
-SEQUENCE:39
-LAST-MODIFIED:20261221T202039Z
-DTSTART;VALUE=DATE:20261219
+DTSTAMP:20261222T180240Z
+SEQUENCE:40
+LAST-MODIFIED:20261222T180240Z
+DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261227
 TRANSP:TRANSPARENT
 SUMMARY:2026 Seattle Christmas Market
@@ -17,8 +17,8 @@ LOCATION:Seattle Center Fisher Pavilion\, 305 Harrison St\, Seattle\, WA\,
 DESCRIPTION:With European and local vendors\, holiday karaoke\, Santa meeti
  ngs\, festive drinks and more\, there’s a little something for everyone.
  \n\nhttps://www.parentmap.com/calendar/2026-seattle-christmas-market-4/202
- 6-12-19/
+ 6-12-20/
 URL:https://www.parentmap.com/calendar/2026-seattle-christmas-market-4/2026
- -12-19/
+ -12-20/
 END:VEVENT
 END:VCALENDAR

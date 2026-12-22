@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:69e003e0a7-seattle-happenings@nichkt.github.io
+DTSTAMP:20261222T180240Z
+SEQUENCE:0
+DTSTART:20261231T230000Z
+DTEND:20270101T020000Z
+SUMMARY:Glow Family New Year’s Eve Party
+LOCATION:Pacific Place\, 600 Pine St.\, Seattle\, WA\, 98101
+DESCRIPTION:Join us at Pacific Place for a kid-friendly New Year’s Eve ce
+ lebration!\n\nhttps://www.parentmap.com/calendar/glow-family-new-years-eve
+ -party/
+URL:https://www.parentmap.com/calendar/glow-family-new-years-eve-party/
+END:VEVENT
+END:VCALENDAR
