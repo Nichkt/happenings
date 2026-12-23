@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad400aede8-seattle-happenings@nichkt.github.io
+DTSTAMP:20261223T175904Z
+SEQUENCE:0
+DTSTART:20270108T010000Z
+DTEND:20270108T040000Z
+SUMMARY:The Studio at SAM: Bowie Bash
+LOCATION:Seattle Art Museum\, 1300 1st Ave\, Seattle\, WA\, 98101-2003
+DESCRIPTION:Join us in the Studio on Free First Thursday to celebrate David
+  Bowie’s 80th birthday with a museum dance party in the Studio at SAM. D
+ ress up like your…\n\nhttps://www.parentmap.com/calendar/the-studio-at-s
+ am-bowie-bash/
+URL:https://www.parentmap.com/calendar/the-studio-at-sam-bowie-bash/
+END:VEVENT
+END:VCALENDAR

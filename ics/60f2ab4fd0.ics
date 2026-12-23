@@ -5,17 +5,17 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:60f2ab4fd0-seattle-happenings@nichkt.github.io
-DTSTAMP:20261222T180240Z
-SEQUENCE:15
-LAST-MODIFIED:20261222T180240Z
-DTSTART;VALUE=DATE:20261220
+DTSTAMP:20261223T175904Z
+SEQUENCE:16
+LAST-MODIFIED:20261223T175904Z
+DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
 SUMMARY:Kent Station Santa House
 LOCATION:Kent Station\, 417 Ramsay Way\, Kent\, WA\, 98032-4502
-DESCRIPTION:The magic of the holidays is waiting at the Kent Station Santa 
- House!\n\nhttps://www.parentmap.com/calendar/kent-station-santa-house/2026
- -12-20/
-URL:https://www.parentmap.com/calendar/kent-station-santa-house/2026-12-20/
+DESCRIPTION:Hours: 11 AM–7 PM\n\nThe magic of the holidays is waiting at 
+ the Kent Station Santa House!\n\nhttps://www.parentmap.com/calendar/kent-s
+ tation-santa-house/2026-12-21/
+URL:https://www.parentmap.com/calendar/kent-station-santa-house/2026-12-21/
 END:VEVENT
 END:VCALENDAR

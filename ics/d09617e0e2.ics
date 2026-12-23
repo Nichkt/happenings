@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d09617e0e2-seattle-happenings@nichkt.github.io
+DTSTAMP:20261223T175904Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:Tacoma Home + Garden Show
+LOCATION:Tacoma Dome\, 2727 E D St\, Tacoma\, WA\, 98421-1216
+DESCRIPTION:The Tacoma Home & Garden Show is back January 28-31 at the Taco
+ ma Dome\, offering personal advice from experts\, take-home tips\, and a s
+ hoppable marketplace.\n\nhttps://www.parentmap.com/calendar/tacoma-home-ga
+ rden-show/2027-01-28/
+URL:https://www.parentmap.com/calendar/tacoma-home-garden-show/2027-01-28/
+END:VEVENT
+END:VCALENDAR

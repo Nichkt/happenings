@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e0d343a25c-seattle-happenings@nichkt.github.io
-DTSTAMP:20261221T202039Z
-SEQUENCE:0
+DTSTAMP:20261223T175904Z
+SEQUENCE:1
+LAST-MODIFIED:20261223T175904Z
 DTSTART:20270227T190000Z
 DTEND:20270228T010000Z
 SUMMARY:Lunar New Year Celebration
 LOCATION:Historic Chinatown Gate\, 504 5th Ave S\, Seattle\, WA\, 98104
-DESCRIPTION:https://nwasianweekly.com/community-calendar/lunar-new-year-cel
- ebration-2/
+DESCRIPTION:Welcome to CIDBIA’s annual Lunar New Year Celebration.\n\nhtt
+ ps://nwasianweekly.com/community-calendar/lunar-new-year-celebration-2/
 URL:https://nwasianweekly.com/community-calendar/lunar-new-year-celebration
  -2/
 END:VEVENT

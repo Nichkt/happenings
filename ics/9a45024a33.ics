@@ -5,18 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9a45024a33-seattle-happenings@nichkt.github.io
-DTSTAMP:20261222T180240Z
-SEQUENCE:6
-LAST-MODIFIED:20261222T180240Z
-DTSTART;VALUE=DATE:20261220
+DTSTAMP:20261223T175904Z
+SEQUENCE:7
+LAST-MODIFIED:20261223T175904Z
+DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
 SUMMARY:Holidays with Santa at the Space Needle
 LOCATION:Space Needle\, 400 Broad St\, Seattle\, WA\, 98109-4607
 DESCRIPTION:Hours: 10 AM–2 PM\n\nSanta Claus returns to the Space Needle 
  this holiday season!\n\nhttps://www.parentmap.com/calendar/holidays-santa-
- space-needle/2026-12-20/
+ space-needle/2026-12-21/
 URL:https://www.parentmap.com/calendar/holidays-santa-space-needle/2026-12-
- 20/
+ 21/
 END:VEVENT
 END:VCALENDAR
