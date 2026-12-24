@@ -12,6 +12,8 @@
  * Refresh loads the newest list. "Search with Gemini" reads what the app
  * reads only with a Gemini key, from this browser and with the visitor's own
  * free key: the feed's gemini block says what (see "Search with Gemini" below).
+ * "Biggest events" is separate: a transient, explicitly requested Google Search
+ * for the chosen local dates and estimated daily attendance (biggest.js).
  */
 'use strict';
 
@@ -35,7 +37,7 @@
   const bySeries = new Map();
   let today = 0;
   let loadedAt = 0;
-  let store = 'happenings';
+  let store = document.body.dataset.city ? `happenings:${document.body.dataset.city.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-happenings:v1` : 'happenings';
   let stars = {};
   let filters = null;
   let words = [];
@@ -48,12 +50,17 @@
   /** Why the last Gemini search stopped short, for the status box. */
   let problem = null;
   let refreshing = false;
+  const biggest = { preset: 'today', day: null, from: null, to: null, limit: 3, initialized: false, running: null, days: [], sources: [], suggestions: [], queries: [], progress: null, error: null, searched: null };
+  let keyAction = 'search';
 
   // Dates are days since 1970-01-01, in the area: the feed's dates are the area's.
 
   function epochDay(iso) {
     const [y, m, d] = iso.split('-').map(Number);
-    return Math.floor(Date.UTC(y, m - 1, d) / DAY_MS);
+    const date = new Date(0);
+    date.setUTCFullYear(y, m - 1, d);
+    date.setUTCHours(0, 0, 0, 0);
+    return date.getTime() / DAY_MS;
   }
 
   const utc = (day) => new Date(day * DAY_MS);
@@ -407,6 +414,12 @@
   }
 
   function render() {
+    if (!feed) return;
+    if (view.mode === 'biggest') {
+      paintBiggest();
+      updateCounts();
+      return;
+    }
     const list = $('list');
     list.setAttribute('aria-busy', 'false');
     const shown = groups(today);
@@ -925,19 +938,22 @@
    * both), is asked again in plain words, as is every later one like it to
    * that model.
    */
-  async function ask(c, system, user, url) {
+  async function ask(c, system, user, url, search = false) {
     const busy = new Set();
     const began = Date.now();
     let waited = false;
     for (let attempt = 1; ; attempt++) {
-      const plain = c.plain.has(`${c.model}|${url}`);
-      const r = await send(c, system, user, url, plain);
-      if (r.ok) return parseReply(r.body, url);
+      const plain = search || c.plain.has(`${c.model}|${url}`);
+      const r = await send(c, system, user, url, plain, search);
+      if (r.ok) {
+        const reply = parseReply(r.body, url);
+        return search ? { json: reply, grounding: HappeningsBiggest.grounding(replyGrounding(r.body)) } : reply;
+      }
       const err = errorOf(r.body);
       const code = r.status;
       if (keyRejected(code, err)) throw new GeminiError('key', 'Google didn\'t accept the key.');
       if (code === 400 && /location is not supported/i.test(err.message)) throw new GeminiError('place', TROUBLE.place);
-      if (code === 400 && !plain && (url || /schema|mime|json|tool|function/i.test(err.message))) {
+      if (code === 400 && !search && !plain && (url || /schema|mime|json|tool|function/i.test(err.message))) {
         c.plain.add(`${c.model}|${url}`);
       } else if (code === 404) {
         c.gone.add(c.model);
@@ -969,18 +985,19 @@
   const PLAIN_JSON = 'Reply with JSON only, no other words: {"events": [...]}, each item with doc, title, start, end, ' +
     'startTime, endTime, venue, city, cost, free, forKids, political, category and summary.';
 
-  async function send(c, system, user, url, plain) {
+  async function send(c, system, user, url, plain, search = false) {
     const wait = c.last + SPACING_MS - Date.now();
     if (c.last && wait > 0) await sleep(wait, c.signal);
     c.last = Date.now();
     const config = {};
-    if (!plain || !url) config.responseMimeType = 'application/json';
-    if (!plain) config.responseSchema = eventsSchema();
+    if (!search && (!plain || !url)) config.responseMimeType = 'application/json';
+    if (!search && !plain) config.responseSchema = eventsSchema();
     const body = {
-      systemInstruction: { parts: [{ text: plain ? `${system}\n${PLAIN_JSON}` : system }] },
+      systemInstruction: { parts: [{ text: plain && !search ? `${system}\n${PLAIN_JSON}` : system }] },
       contents: [{ role: 'user', parts: [{ text: user }] }],
-      generationConfig: config,
     };
+    if (!search) body.generationConfig = config;
+    if (search) body.tools = [{ google_search: {} }];
     if (url) body.tools = [{ url_context: {} }];
     return call(`${GEMINI}/models/${c.model}:generateContent`, {
       method: 'POST',
@@ -1018,6 +1035,15 @@
     const meta = cand.urlContextMetadata || cand.url_context_metadata;
     const list = meta && (meta.urlMetadata || meta.url_metadata);
     return Array.isArray(list) && list.some((m) => m && /SUCCESS/.test(String(m.urlRetrievalStatus || m.url_retrieval_status || '')));
+  }
+
+  function replyGrounding(body) {
+    try {
+      const candidate = JSON.parse(body).candidates[0];
+      return candidate.groundingMetadata || candidate.grounding_metadata || null;
+    } catch {
+      return null;
+    }
   }
 
   /** The JSON Gemini wrote, in a code fence or not, and cut back to its last whole item if it was cut off. */
@@ -2408,6 +2434,278 @@
     box.hidden = false;
   }
 
+  // Biggest events: explicit, grounded searches; nothing here is saved except the chosen limit.
+
+  function biggestToday() {
+    return feed ? today : todayIn(document.body.dataset.zone || 'UTC');
+  }
+
+  function initBiggest() {
+    if (biggest.initialized) return;
+    biggest.initialized = true;
+    const d = isoDay(biggestToday());
+    biggest.day = d;
+    biggest.from = d;
+    biggest.to = d;
+    const saved = load('biggest-limit', HappeningsBiggest.DEFAULT_LIMIT);
+    if (Number.isSafeInteger(saved) && saved > 0) biggest.limit = saved;
+    $('biggest-day').value = d;
+    $('biggest-from').value = d;
+    $('biggest-to').value = d;
+    $('biggest-limit').value = String(biggest.limit);
+  }
+
+  function biggestRange() {
+    const t = isoDay(biggestToday());
+    if (biggest.preset === 'today') return HappeningsBiggest.range(t);
+    if (biggest.preset === 'weekend') return HappeningsBiggest.weekend(t);
+    if (biggest.preset === 'day') return { from: biggest.day, to: biggest.day };
+    return { from: biggest.from, to: biggest.to };
+  }
+
+  function biggestContext(r) {
+    const city = document.body.dataset.city || (feed && feed.area) || '';
+    const zone = (feed && feed.zone) || document.body.dataset.zone || 'UTC';
+    return {
+      today: isoDay(biggestToday()), range: r, limit: biggest.limit, city, zone,
+      area: (feed && feed.gemini && feed.gemini.area) || (city === 'Tokyo' ? 'Tokyo and around it' : `the ${city} area`),
+      english: !!(feed && feed.gemini && feed.gemini.english) || city === 'Tokyo',
+    };
+  }
+
+  function resetBiggest() {
+    if (biggest.running) biggest.running.abort();
+    biggest.running = null;
+    biggest.days = [];
+    biggest.sources = [];
+    biggest.suggestions = [];
+    biggest.queries = [];
+    biggest.progress = null;
+    biggest.error = null;
+    biggest.searched = null;
+  }
+
+  function changeBiggest(key, value) {
+    if (biggest[key] === value) return;
+    resetBiggest();
+    biggest[key] = value;
+    if (key === 'limit' && Number.isSafeInteger(value) && value > 0) save('biggest-limit', value);
+    paintBiggest();
+  }
+
+  function stopBiggest() {
+    if (!biggest.running) return;
+    biggest.running.abort();
+    biggest.running = null;
+    biggest.progress = null;
+    biggest.error = biggest.days.length ? 'Search stopped. The days found so far are still shown.' : 'Search stopped.';
+    paintBiggest();
+  }
+
+  async function runBiggest() {
+    if (biggest.running) return;
+    const r = biggestRange();
+    if (!HappeningsBiggest.valid(r) || !Number.isSafeInteger(biggest.limit) || biggest.limit < 1) return;
+    const key = savedKey();
+    if (!key) {
+      openKey(null, 'biggest');
+      return;
+    }
+    resetBiggest();
+    const ctl = new AbortController();
+    biggest.running = ctl;
+    biggest.searched = { range: r, limit: biggest.limit };
+    biggest.progress = 'Searching for the biggest events…';
+    paintBiggest();
+    try {
+      const list = models && models.key === key ? models.list : await listModels(key, ctl.signal);
+      models = { key, list };
+      const c = client(key, list, ctl.signal);
+      const batches = HappeningsBiggest.batches(r);
+      const known = HappeningsBiggest.candidates(feed ? feed.events : [], r);
+      for (const [i, batch] of batches.entries()) {
+        if (biggest.running !== ctl) return;
+        biggest.progress = batches.length === 1 ? 'Searching for the biggest events…' :
+          `Searching ${batch.from} to ${batch.to} (${i + 1} of ${batches.length})…`;
+        paintBiggest();
+        const reply = await ask(c, HappeningsBiggest.prompt(biggestContext(batch)), HappeningsBiggest.user(
+          known.filter((e) => e.start <= batch.to && e.end >= batch.from),
+        ), null, true);
+        if (biggest.running !== ctl) return;
+        const got = HappeningsBiggest.parse(reply.json);
+        if (got === null) throw new GeminiError('reply', 'Gemini\'s answer didn\'t list events. Try again.');
+        const enriched = HappeningsBiggest.enrich(got, known);
+        biggest.days.push(...HappeningsBiggest.rank(enriched, batch, biggest.limit));
+        for (const source of reply.grounding.sources) if (!biggest.sources.some((s) => s.url === source.url)) biggest.sources.push(source);
+        if (reply.grounding.suggestions && !biggest.suggestions.includes(reply.grounding.suggestions)) biggest.suggestions.push(reply.grounding.suggestions);
+        for (const q of reply.grounding.queries) if (!biggest.queries.includes(q)) biggest.queries.push(q);
+        paintBiggest();
+      }
+    } catch (err) {
+      if (biggest.running !== ctl) return;
+      if (!(err instanceof GeminiError)) console.error(err);
+      const e = ctl.signal.aborted ? stopped() : err instanceof GeminiError ? err : new GeminiError('reply', 'Something went wrong. Try again.');
+      if (e.kind === 'key') {
+        forgetKey();
+        biggest.error = 'Google didn\'t accept the key. Check it and try again.';
+        openKey(biggest.error, 'biggest');
+      } else {
+        biggest.error = TROUBLE[e.kind] || e.message;
+      }
+      if (biggest.days.length && e.kind !== 'key') biggest.error += ' Dates found so far are still shown.';
+    } finally {
+      if (biggest.running === ctl) {
+        biggest.running = null;
+        biggest.progress = null;
+        paintBiggest();
+      }
+    }
+  }
+
+  function paintBiggest() {
+    if (!biggest.initialized) initBiggest();
+    const r = biggestRange();
+    const valid = HappeningsBiggest.valid(r);
+    const count = Number.isSafeInteger(biggest.limit) && biggest.limit > 0;
+    const key = !!savedKey();
+    for (const b of document.querySelectorAll('[data-biggest-preset]')) b.setAttribute('aria-pressed', String(b.dataset.biggestPreset === biggest.preset));
+    $('biggest-day-fields').hidden = biggest.preset !== 'day';
+    $('biggest-range-fields').hidden = biggest.preset !== 'range';
+    $('biggest-date-error').hidden = biggest.preset !== 'range' || valid;
+    $('biggest-limit-error').hidden = count;
+    $('biggest-key-note').hidden = key;
+    $('biggest-key').hidden = key;
+    $('biggest-key-change').hidden = !key;
+    $('biggest-find').disabled = !valid || !count || !!biggest.running;
+    $('biggest-stop').hidden = !biggest.running;
+    $('biggest-progress').hidden = !biggest.running;
+    $('biggest-progress').textContent = biggest.progress || '';
+    $('biggest-error').hidden = !biggest.error;
+    $('biggest-error').textContent = biggest.error || '';
+    $('biggest-results').setAttribute('aria-busy', String(!!biggest.running));
+    const result = document.createDocumentFragment();
+    for (const day of biggest.days) {
+      const group = el('section', 'biggest-day');
+      const d = epochDay(day.date);
+      group.append(el('h3', null, `${weekday(d)}, ${month(d)} ${dom(d)}, ${year(d)}`));
+      if (!day.events.length) group.append(el('p', 'fine', 'No public events with reliable dates were found for this day.'));
+      else {
+        const cards = el('div', 'biggest-cards');
+        day.events.forEach((e, i) => cards.append(biggestCard(e, i + 1)));
+        group.append(cards);
+      }
+      result.append(group);
+    }
+    $('biggest-results').replaceChildren(result);
+    paintBiggestSources();
+  }
+
+  function biggestCard(e, rank) {
+    const c = el('article', 'biggest-card');
+    c.append(el('h4', null, `${rank}. ${e.title}`), el('p', 'audience', HappeningsBiggest.audience(e)));
+    if (e.place) c.append(el('p', null, e.place));
+    if (e.basis) c.append(el('p', 'basis', e.basis));
+    if (e.url) c.append(link(e.url, 'button quiet small', 'Event website', 'web'));
+    return c;
+  }
+
+  function paintBiggestSources() {
+    const box = $('biggest-sources');
+    const frag = document.createDocumentFragment();
+    if (biggest.suggestions.length) {
+      for (const html of biggest.suggestions.slice(0, 5)) frag.append(suggestions(html));
+    } else if (biggest.queries.length) {
+      frag.append(el('h3', null, 'Search on Google'));
+      const links = el('div', 'biggest-links');
+      for (const q of biggest.queries.slice(0, 5)) links.append(link(`https://www.google.com/search?q=${encodeURIComponent(q)}`, null, q, null));
+      frag.append(links);
+    } else if (biggest.searched) {
+      const city = document.body.dataset.city || '';
+      const r = biggest.searched.range;
+      frag.append(link(`https://www.google.com/search?q=${encodeURIComponent(`${city} events ${r.from} to ${r.to}`)}`, null, 'Search on Google', null));
+    }
+    if (biggest.sources.length) {
+      frag.append(el('h3', null, 'Sources from Google Search'));
+      const links = el('div', 'biggest-links');
+      for (const source of biggest.sources) links.append(link(source.url, null, source.title, null));
+      frag.append(links);
+    }
+    box.hidden = !frag.childElementCount;
+    box.replaceChildren(frag);
+  }
+
+  /** Google's supplied suggestions, isolated from page CSS; scripts and third-party assets are never run. */
+  function suggestions(html) {
+    const host = el('div', 'biggest-suggestions');
+    if (!host.attachShadow) return host;
+    const shadow = host.attachShadow({ mode: 'open' });
+    const sheet = (css) => {
+      try {
+        if (typeof CSSStyleSheet !== 'function' || !('adoptedStyleSheets' in shadow)) return null;
+        const s = new CSSStyleSheet();
+        s.replaceSync(css);
+        return s;
+      } catch {
+        return null;
+      }
+    };
+    const base = sheet(':host{display:block;color:inherit;font:inherit} a{color:inherit;text-decoration:underline} img{max-width:100%;height:auto}');
+    const styles = [];
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    const safeCss = (css) => !/@import|expression\s*\(|behavior\s*:|-moz-binding/i.test(css) &&
+      [...css.matchAll(/url\s*\(\s*['"]?([^)'"]+)/gi)].every((m) => /^https:\/\/(?:www\.)?(?:google\.com|gstatic\.com)(?:\/|$)/i.test(m[1]) || /^data:image\//i.test(m[1]));
+    const tags = new Set(['A', 'DIV', 'SPAN', 'P', 'BR', 'B', 'STRONG', 'EM', 'I', 'UL', 'OL', 'LI', 'SMALL', 'BUTTON', 'IMG', 'SVG', 'PATH', 'CIRCLE', 'RECT', 'LINE', 'POLYLINE', 'POLYGON', 'ELLIPSE', 'G', 'USE', 'TITLE', 'SECTION', 'HEADER', 'FOOTER', 'FIGURE', 'FIGCAPTION', 'MAIN', 'ASIDE', 'NAV', 'ARTICLE', 'DETAILS', 'SUMMARY']);
+    const unsafe = new Set(['SCRIPT', 'IFRAME', 'OBJECT', 'EMBED', 'LINK', 'BASE', 'META', 'FORM', 'INPUT', 'VIDEO', 'AUDIO', 'SOURCE', 'TRACK']);
+    function copy(n) {
+      if (n.nodeType === Node.TEXT_NODE) return document.createTextNode(n.textContent);
+      if (n.nodeType !== Node.ELEMENT_NODE) return null;
+      if (n.tagName === 'STYLE') {
+        if (safeCss(n.textContent)) styles.push(n.textContent);
+        return null;
+      }
+      const tag = n.tagName.toUpperCase();
+      if (unsafe.has(tag)) return null;
+      if (!tags.has(tag) && !n.tagName.includes('-')) {
+        const children = document.createDocumentFragment();
+        for (const c of n.childNodes) {
+          const child = copy(c);
+          if (child) children.append(child);
+        }
+        return children;
+      }
+      const e = n.cloneNode(false);
+      for (const a of [...e.attributes]) {
+        const name = a.name.toLowerCase();
+        if (name.startsWith('on') || name === 'srcdoc') e.removeAttribute(a.name);
+        else if (name === 'href' || name === 'src') {
+          const value = a.value;
+          const u = value.startsWith('#') && name === 'href' ? value : HappeningsBiggest.safeUrl(value);
+          if (!u || (name === 'src' && !/^https:\/\/(?:www\.)?(?:google\.com|gstatic\.com)(?:\/|$)/i.test(u))) e.removeAttribute(a.name);
+        } else if (name === 'style') {
+          e.removeAttribute(a.name);
+          if (safeCss(a.value)) e.style.cssText = a.value;
+        }
+      }
+      if (e.tagName.toUpperCase() === 'A' && e.hasAttribute('href')) {
+        e.setAttribute('target', '_blank');
+        e.setAttribute('rel', 'noopener');
+      }
+      for (const c of n.childNodes) {
+        const child = copy(c);
+        if (child) e.append(child);
+      }
+      return e;
+    }
+    for (const n of doc.head.children) if (n.tagName === 'STYLE' && safeCss(n.textContent)) styles.push(n.textContent);
+    for (const n of doc.body.childNodes) {
+      const child = copy(n);
+      if (child) shadow.append(child);
+    }
+    const supplied = styles.length ? sheet(styles.join('\n')) : null;
+    if (base || supplied) shadow.adoptedStyleSheets = [base, supplied].filter(Boolean);
+    return host;
+  }
+
   // The key's dialog
 
   let checking = false;
@@ -2418,7 +2716,8 @@
     p.hidden = !text;
   }
 
-  function openKey(error) {
+  function openKey(error, action = 'search') {
+    keyAction = action;
     const input = $('key-input');
     input.value = '';
     keyError(error);
@@ -2456,7 +2755,8 @@
       models = { key, list };
       keepKey(key, $('key-remember').checked);
       $('gemini-key').close();
-      search();
+      if (keyAction === 'biggest') runBiggest();
+      else search();
     } catch (err) {
       if (!(err instanceof GeminiError)) console.error(err);
       keyError(err instanceof GeminiError && err.kind === 'key'
@@ -2487,10 +2787,19 @@
     $('weekend').setAttribute('aria-pressed', String(on));
   }
 
-  function setMode(mode) {
+  function setMode(mode, updateHash = true) {
     view.mode = mode;
     for (const tab of document.querySelectorAll('[role="tab"]')) tab.setAttribute('aria-selected', String(tab.dataset.mode === mode));
-    render();
+    $('list').hidden = mode === 'biggest';
+    $('list').setAttribute('aria-labelledby', `tab-${mode === 'biggest' ? 'upcoming' : mode}`);
+    $('biggest-panel').hidden = mode !== 'biggest';
+    document.querySelector('.narrow').hidden = mode === 'biggest';
+    if (updateHash) {
+      if (mode === 'biggest' && location.hash !== '#biggest') history.pushState(null, '', `${location.pathname}${location.search}#biggest`);
+      else if (mode !== 'biggest' && location.hash === '#biggest') history.replaceState(null, '', `${location.pathname}${location.search}`);
+    }
+    if (feed) render();
+    else if (view.mode === 'biggest') paintBiggest();
     const intro = document.querySelector('.intro');
     const y = intro.offsetTop + intro.offsetHeight;
     if (window.scrollY > y) window.scrollTo(0, y);
@@ -2519,6 +2828,7 @@
     store = `happenings:${String(data.app || 'happenings').toLowerCase().replace(/[^a-z0-9]+/g, '-')}:v1`;
     today = todayIn(data.zone);
     loadedAt = Date.now();
+    initBiggest();
     learnPlaces(data.gemini || {});
     if (!searching) found = loadFound();
     index();
@@ -2586,12 +2896,19 @@
   }
 
   function openFromHash() {
+    if (location.hash === '#biggest') {
+      if ($('details').open) $('details').close();
+      setMode('biggest', false);
+      return;
+    }
     const id = hashId();
     const details = $('details');
     if (!id) {
+      if (view.mode === 'biggest') setMode('upcoming', false);
       if (details.open) details.close();
       return;
     }
+    if (view.mode === 'biggest') setMode('upcoming', false);
     const e = byId.get(id);
     if (e && e.e >= today) {
       openDetails(e, false);
@@ -2617,6 +2934,7 @@
     footer();
     render();
     paintStatus();
+    paintBiggest();
   }
 
   async function start() {
@@ -2629,6 +2947,7 @@
       box.append(el('p', null, 'The events couldn\'t be loaded. Check your connection and try again.'));
       box.append(button('button', 'Try again', null, () => location.reload()));
       list.replaceChildren(box);
+      if (location.hash === '#biggest') setMode('biggest', false);
       return;
     }
     show();
@@ -2674,7 +2993,17 @@
   }
 
   function wire() {
+    initBiggest();
     for (const tab of document.querySelectorAll('[role="tab"]')) tab.addEventListener('click', () => setMode(tab.dataset.mode));
+    for (const b of document.querySelectorAll('[data-biggest-preset]')) b.addEventListener('click', () => changeBiggest('preset', b.dataset.biggestPreset));
+    $('biggest-day').addEventListener('input', (ev) => changeBiggest('day', ev.target.value));
+    $('biggest-from').addEventListener('input', (ev) => changeBiggest('from', ev.target.value));
+    $('biggest-to').addEventListener('input', (ev) => changeBiggest('to', ev.target.value));
+    $('biggest-limit').addEventListener('input', (ev) => changeBiggest('limit', Number(ev.target.value)));
+    $('biggest-find').addEventListener('click', () => runBiggest());
+    $('biggest-stop').addEventListener('click', stopBiggest);
+    $('biggest-key').addEventListener('click', () => openKey(null, 'biggest'));
+    $('biggest-key-change').addEventListener('click', () => openKey(null, 'biggest'));
 
     let typing = 0;
     $('q').addEventListener('input', () => {
@@ -2720,8 +3049,10 @@
     $('key-form').addEventListener('submit', submitKey);
     $('key-forget').addEventListener('click', () => {
       forgetKey();
+      if (biggest.running) stopBiggest();
       $('gemini-key').close();
       paintStatus();
+      paintBiggest();
       toast('The key is forgotten. What Gemini found stays on the list.', 3500);
     });
 
@@ -2741,7 +3072,7 @@
       else history.replaceState(null, '', `${location.pathname}${location.search}`);
     });
     window.addEventListener('popstate', () => {
-      if (feed) openFromHash();
+      if (feed || location.hash === '#biggest') openFromHash();
     });
 
     const controls = $('controls');
@@ -2773,6 +3104,7 @@
       if (current && !$('details').open) current = null;
       render();
       paintStatus();
+      paintBiggest();
     });
   }
 

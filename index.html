@@ -14,9 +14,10 @@
   <link rel="canonical" href="https://seattlehappenings.org/">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/icon-32.png">
   <link rel="apple-touch-icon" sizes="192x192" href="./assets/icon-192.png">
-  <link rel="stylesheet" href="app.css?v=c94b854b0b">
-  <link rel="stylesheet" href="theme.css?v=c94b854b0b">
-  <script src="app.js?v=c94b854b0b" defer></script>
+  <link rel="stylesheet" href="app.css?v=b4b0829d82">
+  <link rel="stylesheet" href="theme.css?v=b4b0829d82">
+  <script src="biggest.js?v=b4b0829d82" defer></script>
+  <script src="app.js?v=b4b0829d82" defer></script>
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Seattle Happenings">
@@ -29,7 +30,7 @@
   <meta property="og:image:alt" content="Seattle Happenings artwork with Mount Rainier, festival lights, and a sunset over Puget Sound">
   <meta name="twitter:card" content="summary_large_image">
 </head>
-<body data-email="nichkt@gmail.com" data-uid-host="nichkt.github.io">
+<body data-email="nichkt@gmail.com" data-uid-host="nichkt.github.io" data-city="Seattle" data-zone="America/Los_Angeles">
   <svg class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-search" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></symbol>
@@ -77,9 +78,10 @@
 
     <div class="controls" id="controls">
       <div class="tabs" role="tablist" aria-label="Show">
-        <button type="button" role="tab" id="tab-upcoming" data-mode="upcoming" aria-selected="true">Upcoming</button>
-        <button type="button" role="tab" id="tab-free" data-mode="free" aria-selected="false">Free</button>
-        <button type="button" role="tab" id="tab-starred" data-mode="starred" aria-selected="false">Starred<span class="count" id="star-count"></span></button>
+        <button type="button" role="tab" id="tab-upcoming" data-mode="upcoming" aria-controls="list" aria-selected="true">Upcoming</button>
+        <button type="button" role="tab" id="tab-free" data-mode="free" aria-controls="list" aria-selected="false">Free</button>
+        <button type="button" role="tab" id="tab-starred" data-mode="starred" aria-controls="list" aria-selected="false">Starred<span class="count" id="star-count"></span></button>
+        <button type="button" role="tab" id="tab-biggest" data-mode="biggest" aria-controls="biggest-panel" aria-selected="false">Biggest events</button>
       </div>
       <div class="narrow">
         <label class="search">
@@ -95,9 +97,44 @@
     </div>
 
     <p id="notice" class="notice" hidden></p>
-    <div id="list" class="list" aria-live="polite" aria-busy="true">
+    <div id="list" class="list" role="tabpanel" aria-labelledby="tab-upcoming" aria-live="polite" aria-busy="true">
       <p class="empty">Loading events…</p>
     </div>
+
+    <section id="biggest-panel" class="biggest-panel" role="tabpanel" aria-labelledby="tab-biggest" hidden>
+      <h2>Biggest events</h2>
+      <p>Find the biggest public events in Seattle and the area around it. Gemini searches the web and ranks events by estimated people attending each day, largest first. Figures are estimates, not confirmed attendance; check the sources before you go.</p>
+      <div class="biggest-presets" aria-label="Dates">
+        <button type="button" class="chip" data-biggest-preset="today" aria-pressed="true">Today</button>
+        <button type="button" class="chip" data-biggest-preset="weekend" aria-pressed="false">This weekend</button>
+        <button type="button" class="chip" data-biggest-preset="day" aria-pressed="false">Choose day</button>
+        <button type="button" class="chip" data-biggest-preset="range" aria-pressed="false">Date range</button>
+      </div>
+      <div id="biggest-day-fields" class="biggest-fields" hidden>
+        <label>Day<input type="date" id="biggest-day" required></label>
+      </div>
+      <div id="biggest-range-fields" class="biggest-fields" hidden>
+        <label>Start date<input type="date" id="biggest-from" required></label>
+        <label>End date<input type="date" id="biggest-to" required></label>
+      </div>
+      <p id="biggest-date-error" class="key-error" role="alert" hidden>The end date must be on or after the start date.</p>
+      <div class="biggest-fields">
+        <label>Events per day<input type="number" id="biggest-limit" min="1" step="1" value="3" inputmode="numeric" required></label>
+        <p class="fine">The number to show for each day; fewer may be found.</p>
+      </div>
+      <p id="biggest-limit-error" class="key-error" role="alert" hidden>Enter a positive whole number.</p>
+      <p id="biggest-key-note" class="biggest-key-note">Use your own Gemini key from Google AI Studio. This search is only made when you ask; Google Search may use additional quota.</p>
+      <div class="biggest-actions">
+        <button type="button" class="button gemini" id="biggest-find"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg>Find biggest events</button>
+        <button type="button" class="button quiet" id="biggest-stop" hidden>Stop</button>
+        <button type="button" class="button quiet" id="biggest-key" hidden>Add Gemini key</button>
+        <button type="button" class="button quiet" id="biggest-key-change" hidden>Gemini key</button>
+      </div>
+      <p id="biggest-progress" class="biggest-progress" role="status" aria-live="polite" hidden></p>
+      <p id="biggest-error" class="key-error" role="alert" hidden></p>
+      <div id="biggest-results" class="biggest-results" aria-live="polite" aria-busy="false"></div>
+      <div id="biggest-sources" class="biggest-sources" hidden></div>
+    </section>
   </main>
 
   <footer class="foot">
@@ -107,7 +144,7 @@
         <summary>Where these come from</summary>
         <p id="sources"></p>
       </details>
-      <p>No accounts, ads or tracking. Your stars and filters are kept in this browser only. Event photos load from the sites that list them. Search with Gemini uses your own free Gemini key, which is sent only to Google.</p>
+      <p>No accounts, ads or tracking. Your stars and filters are kept in this browser only. Event photos load from the sites that list them. Search with Gemini and Biggest events use your own Gemini key, which is sent only to Google. Biggest events results are not saved.</p>
       <p class="links">
         <a href="about/">About Seattle Happenings</a>
         <a href="https://play.google.com/store/apps/details?id=com.nicholaston.happenings" target="_blank" rel="noopener">Get the Android app</a>
@@ -169,7 +206,7 @@
         <h2 id="key-title">Search with Gemini</h2>
         <button type="button" class="icon-button" data-close aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
       </div>
-      <p class="key-lead">Optional and free. The list comes from community and city calendars. With your own free key from Google AI Studio, Gemini also reads festival pages and local news, and adds what else it finds.</p>
+      <p class="key-lead">Optional. The list comes from community and city calendars. With your own key from Google AI Studio, Gemini also reads festival pages and local news, and can search the web for Biggest events. Google Search may use additional quota.</p>
       <div class="wash-sample">
         <span class="tag gemini"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg>Gemini</span>
         <p>On the list, what only Gemini found is tinted like this and marked Gemini. The rest came from the calendars.</p>
@@ -191,7 +228,7 @@
         <button type="button" class="button quiet" id="key-forget" hidden>Forget the key</button>
         <button type="submit" class="button gemini" id="key-save" data-idle="Save &amp; search" data-busy="Checking…"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg><span>Save &amp; search</span></button>
       </div>
-      <p class="fine">The key is sent only to Google, with the addresses of public festival pages and the text of public news articles, and nothing about you. Google handles them under your key and its <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API terms</a>; on the free tier it may use them to improve its products.</p>
+      <p class="fine">The key is sent only to Google, with public event information and the dates and city you choose for Biggest events, and nothing about you. Google handles them under your key and its <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API terms</a>; on the free tier it may use them to improve its products.</p>
     </form>
   </dialog>
 

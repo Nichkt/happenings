@@ -3,7 +3,7 @@
  "app": "Seattle Happenings",
  "area": "Seattle",
  "zone": "America/Los_Angeles",
- "generatedAt": "2026-12-23T17:59:04Z",
+ "generatedAt": "2026-12-24T01:25:42Z",
  "since": "2026-10-16T07:59:06Z",
  "from": "2026-12-23",
  "until": "2027-03-17",
@@ -103,7 +103,7 @@
   },
   {
    "name": "City of Seattle",
-   "events": 5
+   "events": 4
   },
   {
    "name": "Discover Burien",
@@ -2777,37 +2777,6 @@
     "notes": "Join us in the Studio on Free First Thursday to celebrate David Bowie’s 80th birthday with a museum dance party in the Studio at SAM. Dress up like your…\n\nhttps://www.parentmap.com/calendar/the-studio-at-sam-bowie-bash/"
    },
    "firstSeen": "2026-12-23T17:59:04Z"
-  },
-  {
-   "id": "6d9ad3167a",
-   "series": "b80ee64e68",
-   "title": "First Thursday: Decad Celebration",
-   "start": "2027-01-07",
-   "end": "2027-01-07",
-   "startMinute": 1080,
-   "endMinute": 1110,
-   "dates": "Thu, Jan 7",
-   "time": "6–6:30 PM",
-   "place": "ARTS at King Street Station, Seattle",
-   "placeLines": "ARTS at King Street Station, Seattle",
-   "region": "SEATTLE",
-   "category": "ARTS",
-   "cost": "Free",
-   "free": true,
-   "summary": "Event Types: Arts,Community,Museum/Gallery,Special Events Neighborhoods: Citywide,Pioneer Square Contact: Rana San Contact Phone: (206) 256-6279 Contact Email:…",
-   "description": "Event Types: Arts,Community,Museum/Gallery,Special Events\nNeighborhoods: Citywide,Pioneer Square\nContact: Rana San\nContact Phone: (206) 256-6279\nContact Email: Rana.San@seattle.gov\nAudience: All\nPre-Register: No\nCost: Free\n\nJoin ARTS at King Street Station for First Thursday Art Walk in Pioneer Square to celebrate the exhibitions on view with a live performance and light refreshments!\n\nDecad is a celebratory milestone that reflects on the first ten years of the Lights Dance Festival whilst also envisioning what is to come in its next chapter. Come join us for an evening of screendance from around the world, a live performance, as well as light refreshments, as we usher in another year of Lights Dance.\n\nThe gallery will be open until 8 PM, with remarks and a performance between 6-6:30 PM.\n\nGallery hours are Wednesday – Saturday, 11 AM – 5 PM, and until 8 PM on First Thursdays",
-   "url": "https://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214910013",
-   "sources": [
-    "City of Seattle"
-   ],
-   "map": "ARTS at King Street Station, ARTS at King Street Station, 303 South Jackson Street, Top Floor, Seattle, WA 98104",
-   "calendar": {
-    "allDay": false,
-    "start": "2027-01-08T02:00:00Z",
-    "end": "2027-01-08T02:30:00Z",
-    "notes": "Event Types: Arts,Community,Museum/Gallery,Special Events Neighborhoods: Citywide,Pioneer Square Contact: Rana San Contact Phone: (206) 256-6279 Contact Email:…\n\nhttps://www.seattle.gov/event-calendar?trumbaEmbed=view%3Devent%26eventid%3D214910013"
-   },
-   "firstSeen": "2026-12-10T01:35:34Z"
   },
   {
    "id": "07c39c2d12",

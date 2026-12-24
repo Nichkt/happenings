@@ -359,6 +359,11 @@ img {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
 }
 
+@media (max-width: 440px) {
+  .tabs { gap: 1px; }
+  .tabs button { padding-inline: 8px; font-size: 0.78rem; white-space: nowrap; }
+}
+
 .count:not(:empty) {
   min-width: 22px;
   padding: 0 6px;
@@ -727,6 +732,33 @@ img {
 .empty .button {
   margin-top: 14px;
 }
+
+/* Biggest events */
+
+.biggest-panel { padding: 22px 0 40px; }
+.biggest-panel h2 { margin: 0 0 8px; }
+.biggest-panel > p { max-width: 70ch; color: var(--muted); }
+.biggest-presets, .biggest-fields, .biggest-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
+.biggest-fields label { display: grid; gap: 4px; font-weight: 650; }
+.biggest-fields input { min-height: 44px; max-width: 100%; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); }
+.biggest-fields input[type="number"] { width: 100px; }
+.biggest-fields .fine { margin: 18px 0 0; }
+.biggest-key-note { margin-top: 18px; }
+.biggest-progress { color: var(--gem-ink) !important; font-weight: 650; }
+.biggest-day { margin-top: 26px; }
+.biggest-day h3 { margin: 0 0 8px; color: var(--muted); font-size: 0.95rem; }
+.biggest-cards { display: grid; gap: 10px; }
+.biggest-card { padding: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.biggest-card h4 { margin: 0 0 4px; font-size: 1.08rem; }
+.biggest-card p { margin: 4px 0; overflow-wrap: anywhere; }
+.biggest-card .audience { color: var(--brand); font-weight: 750; }
+.biggest-card .basis { color: var(--muted); font-size: 0.9rem; }
+.biggest-card .button { margin-top: 6px; }
+.biggest-sources { margin-top: 24px; }
+.biggest-sources h3 { font-size: 1rem; margin: 0 0 8px; }
+.biggest-links { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; }
+.biggest-links a { overflow-wrap: anywhere; }
+.biggest-suggestions { display: block; margin: 8px 0; max-width: 100%; overflow-wrap: anywhere; }
 
 /* Sheets: a bottom sheet on phones, a centred dialog on wider screens */
 
