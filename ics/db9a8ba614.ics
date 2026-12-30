@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:db9a8ba614-seattle-happenings@nichkt.github.io
-DTSTAMP:20261229T185700Z
-SEQUENCE:6
-LAST-MODIFIED:20261229T185700Z
-DTSTART;VALUE=DATE:20261227
+DTSTAMP:20261230T183410Z
+SEQUENCE:7
+LAST-MODIFIED:20261230T183410Z
+DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
 SUMMARY:Zoolights
@@ -16,7 +16,7 @@ LOCATION:Point Defiance Zoo & Aquarium\, 5400 N Pearl St\, Tacoma\, WA\, 98
  407-3224
 DESCRIPTION:Hours: 4:30–10 PM\n\nStroll through a magical world with over
   1.5 million sparkling lights.\n\nhttps://www.parentmap.com/calendar/56485
- -2/2026-12-27/
-URL:https://www.parentmap.com/calendar/56485-2/2026-12-27/
+ -2/2026-12-28/
+URL:https://www.parentmap.com/calendar/56485-2/2026-12-28/
 END:VEVENT
 END:VCALENDAR

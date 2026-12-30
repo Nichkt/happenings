@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:98596a2d16-seattle-happenings@nichkt.github.io
-DTSTAMP:20261229T185700Z
-SEQUENCE:4
-LAST-MODIFIED:20261229T185700Z
-DTSTART;VALUE=DATE:20261227
+DTSTAMP:20261230T183410Z
+SEQUENCE:5
+LAST-MODIFIED:20261230T183410Z
+DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270102
 TRANSP:TRANSPARENT
 SUMMARY:Annual Model Train Festival
@@ -17,8 +17,8 @@ LOCATION:Washington State History Museum\, 1911 Pacific Ave\, Tacoma\, WA\,
 DESCRIPTION:Hours: 10 AM–5 PM\n\nCelebrate with us as Model Train Festiva
  l returns for its 30th year at the Washington State History Museum!\n\nhtt
  ps://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-2
- 7/
+ 8/
 URL:https://www.parentmap.com/calendar/29th-annual-model-train-festival/202
- 6-12-27/
+ 6-12-28/
 END:VEVENT
 END:VCALENDAR

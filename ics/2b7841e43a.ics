@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2b7841e43a-seattle-happenings@nichkt.github.io
-DTSTAMP:20261229T185700Z
-SEQUENCE:3
-LAST-MODIFIED:20261229T185700Z
-DTSTART;VALUE=DATE:20261227
+DTSTAMP:20261230T183410Z
+SEQUENCE:4
+LAST-MODIFIED:20261230T183410Z
+DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
 SUMMARY:Issaquah Reindeer Festival
@@ -16,8 +16,8 @@ LOCATION:Cougar Mountain Zoo\, 19525 SE 54th St\, Issaquah\, WA\, 98027-867
  6
 DESCRIPTION:Hours: 10:30 AM–3:30 PM\n\nEnjoy the sights and sounds of the
   holidays with family and friends!\n\nhttps://www.parentmap.com/calendar/i
- ssaquah-reindeer-festival/2026-12-27/
+ ssaquah-reindeer-festival/2026-12-28/
 URL:https://www.parentmap.com/calendar/issaquah-reindeer-festival/2026-12-2
- 7/
+ 8/
 END:VEVENT
 END:VCALENDAR
