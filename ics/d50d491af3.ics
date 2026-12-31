@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d50d491af3-seattle-happenings@nichkt.github.io
+DTSTAMP:20261231T185406Z
+SEQUENCE:0
+DTSTART:20270115T023000Z
+DTEND:20270115T050000Z
+SUMMARY:History Café: Discovering the 1962 Seattle World’s Fair
+LOCATION:MOHAI\, MOHAI\, 860 Terry Ave North\, Seattle\, WA 98109
+DESCRIPTION:Neighborhoods: Cascade/Eastlake/South Lake Union Event Types: A
+ rts/Film\,Community\,Museum/Gallery\,Special Events\,Other Audience: All S
+ ponsoring Organization:…\n\nhttps://bit.ly/4DkP5bb
+URL:https://bit.ly/4DkP5bb
+END:VEVENT
+END:VCALENDAR

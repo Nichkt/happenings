@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:606f68f743-seattle-happenings@nichkt.github.io
+DTSTAMP:20261231T185406Z
+SEQUENCE:0
+DTSTART:20270115T013000Z
+DTEND:20270115T033000Z
+SUMMARY:Dr. Martin Luther King\, Jr. Celebration with King County
+LOCATION:Langston Hughes Performing Arts Center\, 104 17th Ave S\, Seattle\
+ , WA\, 98144-2107
+DESCRIPTION:Community members and King County employees will gather to hono
+ r our nation’s foremost human rights leader and King County’s namesake
+ \, Dr.\n\nhttps://www.parentmap.com/calendar/dr-martin-luther-king-jr-cele
+ bration-king-county/
+URL:https://www.parentmap.com/calendar/dr-martin-luther-king-jr-celebration
+ -king-county/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4067386456-seattle-happenings@nichkt.github.io
+DTSTAMP:20261231T185406Z
+SEQUENCE:0
+DTSTART:20270118T000000Z
+DTEND:20270118T020000Z
+SUMMARY:The Greater Everett MLK Community Sunday Celebration
+LOCATION:First Presbyterian Church Everett\, 2936 Rockefeller Ave\, Everett
+ \, WA\, 98201-4020
+DESCRIPTION:Join us for the Annual Greater Everett Rev.\n\nhttps://www.pare
+ ntmap.com/calendar/greater-everett-mlk-community-sunday-celebration/
+URL:https://www.parentmap.com/calendar/greater-everett-mlk-community-sunday
+ -celebration/
+END:VEVENT
+END:VCALENDAR

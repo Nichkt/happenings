@@ -3,10 +3,10 @@
  "app": "Seattle Happenings",
  "area": "Seattle",
  "zone": "America/Los_Angeles",
- "generatedAt": "2026-12-30T18:34:10Z",
+ "generatedAt": "2026-12-31T18:54:06Z",
  "since": "2026-10-16T07:59:06Z",
- "from": "2026-12-30",
- "until": "2027-03-24",
+ "from": "2026-12-31",
+ "until": "2027-03-25",
  "regions": [
   {
    "id": "SEATTLE",
@@ -87,7 +87,7 @@
  "sources": [
   {
    "name": "Bellevue Botanical Garden",
-   "events": 2
+   "events": 1
   },
   {
    "name": "City of Bellevue",
@@ -103,11 +103,11 @@
   },
   {
    "name": "City of Seattle",
-   "events": 4
+   "events": 5
   },
   {
    "name": "Discover Burien",
-   "events": 14
+   "events": 15
   },
   {
    "name": "Northwest Asian Weekly",
@@ -115,7 +115,7 @@
   },
   {
    "name": "ParentMap",
-   "events": 70
+   "events": 72
   },
   {
    "name": "Phinney Center",
@@ -131,9 +131,9 @@
    "id": "7b4d4bb46e",
    "series": "c293ef60ad",
    "title": "Westlake Park Holiday Carousel",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-03",
-   "dates": "Dec 28–Jan 3",
+   "dates": "Dec 29–Jan 3",
    "place": "Westlake Park, Seattle",
    "placeLines": "Westlake Park, Seattle\n401 Pine Street, Seattle, WA, 98101",
    "region": "SEATTLE",
@@ -142,7 +142,7 @@
    "free": false,
    "summary": "After a six-year hiatus, this beloved family tradition is back!",
    "description": "After a six-year hiatus, this beloved family tradition is back! Come take a ride on our holiday carousel, presented by Nordstrom, open Nov. 27-Jan. 3. Regular hours will be 11 a.m.-8 p.m. The carousel will close at 3 p.m. on Christmas Eve and New Year’s Eve, and will be closed on Christmas Day.\n\nTake a spin for a suggested donation of $4 per ride, which will go right back towards supporting our downtown parks. If a donation isn’t possible, just let the attendant know and hop on. Parents riding with children under 12 can also ride for free.",
-   "url": "https://www.parentmap.com/calendar/westlake-park-holiday-carousel/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/westlake-park-holiday-carousel/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/10/events-holiday-carousel-2026.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -151,23 +151,23 @@
    "map": "Westlake Park, 401 Pine Street, Seattle, WA, 98101",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-04",
-    "notes": "After a six-year hiatus, this beloved family tradition is back!\n\nhttps://www.parentmap.com/calendar/westlake-park-holiday-carousel/2026-12-28/"
+    "notes": "After a six-year hiatus, this beloved family tradition is back!\n\nhttps://www.parentmap.com/calendar/westlake-park-holiday-carousel/2026-12-29/"
    },
    "firstSeen": "2026-11-05T18:51:28Z",
-   "revision": 36,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 37,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "2bf21dbade",
    "series": "f2e9922617",
    "title": "Holiday Train Window Display",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-03",
    "startMinute": 540,
    "endMinute": 1020,
-   "dates": "Dec 28–Jan 3",
+   "dates": "Dec 29–Jan 3",
    "time": "9 AM–5 PM",
    "place": "Pacific Place Shopping Center, Seattle",
    "placeLines": "Pacific Place Shopping Center, Seattle\n600 Pine Street, Seattle, WA, 98101",
@@ -177,7 +177,7 @@
    "free": true,
    "summary": "Relive nostalgic holiday memories at an all-new interactive train window display in downtown Seattle.",
    "description": "Relive nostalgic holiday memories at an all-new interactive train window display in downtown Seattle. DSA is delighted to be presenting a newly designed window display featuring a model train and some Seattle-themed surprises at Pacific Place. Stop by the corner of 6th and Pine, and check it out this season! The train will be viewable 24 hours a day beginning Nov. 27. Train display was built by Seattle Artist Jason Puccinelli.\n\nSpecial thanks to Sound Transit and Pacific Place.\n\nPictured here is the downtown window display from the past – we’re still tinkering with this year’s design, so stay tuned for new photos!\n\nTrain is easy to get to: It’s just a block away from the Westlake light rail station, across the street from Nordstrom. And if you’re driving, Pacific Place has a parking garage.",
-   "url": "https://www.parentmap.com/calendar/holiday-train-window-display/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/holiday-train-window-display/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/11/events-train-window-1.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -186,23 +186,23 @@
    "map": "Pacific Place Shopping Center, 600 Pine Street, Seattle, WA, 98101",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-04",
-    "notes": "Hours: 9 AM–5 PM\n\nRelive nostalgic holiday memories at an all-new interactive train window display in downtown Seattle.\n\nhttps://www.parentmap.com/calendar/holiday-train-window-display/2026-12-28/"
+    "notes": "Hours: 9 AM–5 PM\n\nRelive nostalgic holiday memories at an all-new interactive train window display in downtown Seattle.\n\nhttps://www.parentmap.com/calendar/holiday-train-window-display/2026-12-29/"
    },
    "firstSeen": "2026-11-06T07:19:19Z",
-   "revision": 32,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 33,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "bb58429e4d",
    "series": "6452fdb7d4",
    "title": "A Very Merry Tropical Holiday Display",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-03",
    "startMinute": 600,
    "endMinute": 900,
-   "dates": "Dec 28–Jan 3",
+   "dates": "Dec 29–Jan 3",
    "time": "10 AM–3 PM",
    "place": "W.W. Seymour Botanical Conservatory, Tacoma",
    "placeLines": "W.W. Seymour Botanical Conservatory, Tacoma\n316 S G St, Tacoma, WA, 98405-4733",
@@ -212,7 +212,7 @@
    "free": false,
    "summary": "December 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory $3 suggested donation The Winter Flower Show sparkles with a vibrant tropical…",
    "description": "December 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory\n$3 suggested donation\n\nThe Winter Flower Show sparkles with a vibrant tropical foliage and whimsical touches throughout our historical conservatory.\n\nThe conservatory highlights the beauty of the seasons with four distinctive displays each year. As we plan each show, we think of a theme that reminds us to breathe in magical moments when we come across them, and to remind ourselves to appreciate the joy of nature.",
-   "url": "https://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Winter_Flower_Show_1920x1080-Copy-768x432.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -221,23 +221,23 @@
    "map": "W.W. Seymour Botanical Conservatory, 316 S G St, Tacoma, WA, 98405-4733",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-04",
-    "notes": "Hours: 10 AM–3 PM\n\nDecember 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory $3 suggested donation The Winter Flower Show sparkles with a vibrant tropical…\n\nhttps://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2026-12-28/"
+    "notes": "Hours: 10 AM–3 PM\n\nDecember 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory $3 suggested donation The Winter Flower Show sparkles with a vibrant tropical…\n\nhttps://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2026-12-29/"
    },
    "firstSeen": "2026-11-18T19:27:04Z",
-   "revision": 29,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 30,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "98596a2d16",
    "series": "fa61e33b79",
    "title": "Annual Model Train Festival",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-01",
    "startMinute": 600,
    "endMinute": 1020,
-   "dates": "Dec 28–Jan 1",
+   "dates": "Dec 29–Jan 1",
    "time": "10 AM–5 PM",
    "place": "Washington State History Museum, Tacoma",
    "placeLines": "Washington State History Museum, Tacoma\n1911 Pacific Ave, Tacoma, WA, 98402-3109",
@@ -247,7 +247,7 @@
    "free": false,
    "summary": "Celebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum!",
    "description": "Celebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum! Join us for a beloved Tacoma holiday tradition that brings history and imagination to life for all ages. Explore intricate model train layouts, enjoy hands-on family activities, watch train films in the auditorium, and capture memories at festive photo stations. Whether you’re a lifelong rail fan or simply looking for holiday fun, the Model Train Festival promises magical moments and memories for all!",
-   "url": "https://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192837811-150-dpi-3-inch-blond-girl-with-model-train-99b1a422f924.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -256,23 +256,23 @@
    "map": "Washington State History Museum, 1911 Pacific Ave, Tacoma, WA, 98402-3109",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-02",
-    "notes": "Hours: 10 AM–5 PM\n\nCelebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum!\n\nhttps://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-28/"
+    "notes": "Hours: 10 AM–5 PM\n\nCelebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum!\n\nhttps://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-29/"
    },
    "firstSeen": "2026-12-08T22:29:07Z",
-   "revision": 5,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 6,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "349943090f",
    "series": "2e9ac2827a",
    "title": "Winterfest Train & Village Display",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2026-12-31",
    "startMinute": 600,
    "endMinute": 1080,
-   "dates": "Dec 28–31",
+   "dates": "Dec 29–31",
    "time": "10 AM–6 PM",
    "place": "Seattle Center Armory",
    "placeLines": "Seattle Center Armory\n305 Harrison Street, Seattle, WA, 98109",
@@ -282,7 +282,7 @@
    "free": true,
    "summary": "Delight in viewing a late 19th-century model train and village display, installed inside the Seattle Center Armory Food & Event Hall.",
    "description": "Delight in viewing a late 19th-century model train and village display, installed inside the Seattle Center Armory Food & Event Hall. This annual tradition has been on display for 50 years! The public is invited to take a turn operating the train, or interact by participating in our Scavenger Hunt. Pick up your entry sheet at the Train Station, and see how many clues you can spot. The train operates 10am to 6pm daily from November 27th through December 31st. Visitors are invited to operate the train between 10:30am and 5:30pm. Donations accepted to keep the train operating. Audio description and accessible transcripts for the display available from the Yard Boss at the Train Station.",
-   "url": "https://www.parentmap.com/calendar/28004/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/28004/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/03/1774037988334-winterfest-seattle-center-holiday-train--village-source-website-063566f954bd.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -291,58 +291,23 @@
    "map": "Seattle Center Armory, 305 Harrison Street, Seattle, WA, 98109",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-01",
-    "notes": "Hours: 10 AM–6 PM\n\nDelight in viewing a late 19th-century model train and village display, installed inside the Seattle Center Armory Food & Event Hall.\n\nhttps://www.parentmap.com/calendar/28004/2026-12-28/"
+    "notes": "Hours: 10 AM–6 PM\n\nDelight in viewing a late 19th-century model train and village display, installed inside the Seattle Center Armory Food & Event Hall.\n\nhttps://www.parentmap.com/calendar/28004/2026-12-29/"
    },
    "firstSeen": "2026-10-16T07:59:06Z",
-   "revision": 51,
-   "changed": "2026-12-30T18:34:10Z"
-  },
-  {
-   "id": "2b7841e43a",
-   "series": "81a5ec9f49",
-   "title": "Issaquah Reindeer Festival",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "startMinute": 630,
-   "endMinute": 930,
-   "dates": "Dec 28–30",
-   "time": "10:30 AM–3:30 PM",
-   "place": "Cougar Mountain Zoo, Issaquah",
-   "placeLines": "Cougar Mountain Zoo, Issaquah\n19525 SE 54th St, Issaquah, WA, 98027-8676",
-   "region": "EASTSIDE",
-   "category": "COMMUNITY",
-   "cost": "$3 – $23.50",
-   "free": false,
-   "summary": "Enjoy the sights and sounds of the holidays with family and friends!",
-   "description": "Enjoy the sights and sounds of the holidays with family and friends! Take part in the most unique annual holiday celebration in the Northwest, offering excitement and fun for everyone!\n\nSanta is here November 27 – December 23, 10:30am-4:00pm*\n\nDecember 26-30 Santa goes back to the North Pole, but the Holiday Fun continues! 10:30am-3:30pm Daily!",
-   "url": "https://www.parentmap.com/calendar/issaquah-reindeer-festival/2026-12-28/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775187532279-activitiesirfsantafeedreindeer-5e69a7afd2c9.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Cougar Mountain Zoo, 19525 SE 54th St, Issaquah, WA, 98027-8676",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-28",
-    "end": "2026-12-31",
-    "notes": "Hours: 10:30 AM–3:30 PM\n\nEnjoy the sights and sounds of the holidays with family and friends!\n\nhttps://www.parentmap.com/calendar/issaquah-reindeer-festival/2026-12-28/"
-   },
-   "firstSeen": "2026-12-08T22:29:07Z",
-   "revision": 4,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 52,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "0d6f4102f7",
    "series": "8242fea67a",
    "title": "Renton’s Clam Lights",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-03",
    "startMinute": 960,
    "endMinute": 1260,
-   "dates": "Dec 28–Jan 3",
+   "dates": "Dec 29–Jan 3",
    "time": "4–9 PM",
    "place": "Gene Coulon Memorial Park, Renton",
    "placeLines": "Gene Coulon Memorial Park, Renton\n1201 Lake Washington Blvd N, Renton, WA, 98056-2567",
@@ -352,7 +317,7 @@
    "free": true,
    "summary": "Celebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park!",
    "description": "Celebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park!\n\nKick off the holiday season at Renton’s Clam Lights Opening Night Celebration! Join us as Gene Coulon Memorial Beach Park comes alive with twinkling lights, festive music, and holiday cheer for the whole family.\n\nEnjoy a tree lighting ceremony, holiday music atmosphere, and the arrival of Santa Claus as the park transforms into a glowing winter wonderland along Lake Washington. Bundle up, bring your loved ones, and share in this cherished Renton tradition that marks the start of the holiday season!\n\nClam Lights will be lit nightly from 4 to 9 p.m. beginning December 5 through January 3",
-   "url": "https://www.parentmap.com/calendar/34328/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/34328/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189909588-6x4a5615-5a22415c84dd-768x345.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -361,23 +326,23 @@
    "map": "Gene Coulon Memorial Park, 1201 Lake Washington Blvd N, Renton, WA, 98056-2567",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-04",
-    "notes": "Hours: 4–9 PM\n\nCelebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park!\n\nhttps://www.parentmap.com/calendar/34328/2026-12-28/"
+    "notes": "Hours: 4–9 PM\n\nCelebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park!\n\nhttps://www.parentmap.com/calendar/34328/2026-12-29/"
    },
    "firstSeen": "2026-10-16T07:59:06Z",
-   "revision": 45,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 46,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "71176e5a45",
    "series": "35fa83d171",
    "title": "The Toy Room Holiday Pop-up at Fog Room",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-03",
    "startMinute": 960,
    "endMinute": 1439,
-   "dates": "Dec 28–Jan 3",
+   "dates": "Dec 29–Jan 3",
    "time": "4–11:59 PM",
    "place": "Fog Room Rooftop Lounge, Seattle",
    "placeLines": "Fog Room Rooftop Lounge, Seattle\n1610 2nd Ave, Seattle, WA, 98101",
@@ -387,7 +352,7 @@
    "free": true,
    "summary": "Rediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by…",
    "description": "Rediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by Hilton! From November 15, 2026, through January 3, 2027, Fog Room Rooftop Lounge transforms into a whimsical, vintage toy shop-inspired holiday wonderland, complete with nostalgic décor, festive cocktails, seasonal bites and sweeping views of downtown Seattle.\n\nThroughout the season, guests can enjoy a variety of festive experiences, including weekly hair tinsel pop-ups on Tuesdays, family-friendly Story Time with Santa on Sundays and more!\n\nIn the spirit of giving, The Toy Room is also partnering with Seattle nonprofit WestSide Baby to host a holiday toy drive supporting local children and families in need.\n\nWhether you’re planning a festive family outing or looking for a unique way to celebrate the season, The Toy Room invites you to experience the wonder and nostalgia of the holidays high above Seattle.\n\nFog Room’s bar area is 21+, while our dining room welcomes guests of all ages.",
-   "url": "https://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Toy-Room-Teaser-Assets-6-768x432.png",
    "imageCredit": "ParentMap",
    "sources": [
@@ -396,59 +361,58 @@
    "map": "Fog Room Rooftop Lounge, 1610 2nd Ave, Seattle, WA, 98101",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-04",
-    "notes": "Hours: 4–11:59 PM\n\nRediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by…\n\nhttps://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2026-12-28/"
+    "notes": "Hours: 4–11:59 PM\n\nRediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by…\n\nhttps://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2026-12-29/"
    },
    "firstSeen": "2026-11-17T19:56:05Z",
-   "revision": 39,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 40,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "7b2752cab9",
    "series": "3829ecb91a",
    "title": "Garden d’Lights",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-03",
    "startMinute": 990,
    "endMinute": 1260,
-   "dates": "Dec 28–Jan 3",
+   "dates": "Dec 29–Jan 3",
    "time": "4:30–9 PM",
-   "place": "Garden Grounds, Bellevue",
-   "placeLines": "Garden Grounds, Bellevue\n12001 Main Street, Bellevue, 98005",
+   "place": "Bellevue Botanical Garden",
+   "placeLines": "Bellevue Botanical Garden\n12001 Main St, Bellevue, WA, 98005-3529",
    "region": "EASTSIDE",
    "category": "SEASONAL",
-   "cost": "$10",
+   "cost": "$5 – $10",
    "free": false,
-   "summary": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland, featuring over half a million…",
-   "description": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland, featuring over half a million sparkling lights in whimsical shapes of plants, flowers, birds, animals, and cascading waterfalls.\n\nSet amid the Garden’s natural beauty, this beloved, family-friendly event has enchanted visitors for decades and is a cherished part of the community’s holiday season. Now celebrating its 32nd year, Garden d’Lights captivates guests of all ages with its festive charm and imaginative displays.\n\n$10 per person. Children 10 and under are free.",
-   "url": "https://bellevuebotanical.org/event/garden-dlights-6-2/2026-12-28/",
-   "image": "https://bellevuebotanical.org/wp-content/uploads/2024/10/073_D-Lites_LH0A3659_M_Burton_2018-REDUCED.jpg",
-   "imageCredit": "Bellevue Botanical Garden",
+   "summary": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland of over half a million sparkling lights…",
+   "description": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland of over half a million sparkling lights in whimsical shapes of plants, flowers, birds, animals, and cascading waterfalls, all set amid the Garden’s natural beauty. Now celebrating its 32nd year, this beloved family event continues to enchant visitors with festive charm and imaginative displays.\n\nDATES & LOCATION\nSaturday, November 28, 2026 – Sunday, January 3, 2027 (including Christmas Eve, New Year’s Eve, and New Year’s Day. The event is closed on Christmas Day).\nBellevue Botanical Garden, 12001 Main Street, Bellevue, WA\n\nTIMES & COST\nGENERAL ADMISSION NIGHTS\nNov 28, 29, Dec 4-6, Dec 11-Jan 3 (closed on Dec 25)\nFirst entry at 4:30 pm every night\nLast entry at 9:00 pm\nLights go out at 9:30 pm\n\n11 Years and Older: $10.00 per person\nKids 10 and under are always free\n\nSPECIAL $5.00 NIGHTS\nFirst two weeks, Monday through Thursday, Nov 30-Dec 3 and Dec 7-10\nFirst entry at 4:30 pm and last entry at 8:00 pm\nLights go out at 8:30 pm\n11 Years and Older: $5 per person\nKids 10 and under are always free",
+   "url": "https://www.parentmap.com/calendar/garden-dlights/2026-12-29/",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775152545438-gdl-2017-rr-024-andi-saiorse-caoilinn-e-smaller-fc51bc150614.jpg",
+   "imageCredit": "ParentMap",
    "sources": [
-    "Bellevue Botanical Garden",
     "ParentMap"
    ],
-   "map": "Garden Grounds, 12001 Main Street, Bellevue, 98005",
+   "map": "Bellevue Botanical Garden, 12001 Main St, Bellevue, WA, 98005-3529",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-04",
-    "notes": "Hours: 4:30–9 PM\n\nGarden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland, featuring over half a million…\n\nhttps://bellevuebotanical.org/event/garden-dlights-6-2/2026-12-28/"
+    "notes": "Hours: 4:30–9 PM\n\nGarden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland of over half a million sparkling lights…\n\nhttps://www.parentmap.com/calendar/garden-dlights/2026-12-29/"
    },
    "firstSeen": "2026-12-13T03:02:44Z",
-   "revision": 15,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 16,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "db9a8ba614",
    "series": "6bfa5e59c9",
    "title": "Zoolights",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-03",
    "startMinute": 990,
    "endMinute": 1320,
-   "dates": "Dec 28–Jan 3",
+   "dates": "Dec 29–Jan 3",
    "time": "4:30–10 PM",
    "place": "Point Defiance Zoo & Aquarium, Tacoma",
    "placeLines": "Point Defiance Zoo & Aquarium, Tacoma\n5400 N Pearl St, Tacoma, WA, 98407-3224",
@@ -458,7 +422,7 @@
    "free": false,
    "summary": "Stroll through a magical world with over 1.5 million sparkling lights.",
    "description": "Stroll through a magical world with over 1.5 million sparkling lights. A classic holiday tradition, Zoolights has dazzled our community for 39 years. Our aquariums are closed and animals are sleeping during Zoolights. Visit during the day to see your favorite animals. Closed Dec. 24 & 25. Zoolights is presented by BECU.\n\nSee the zoo transform into a colorful winter wonderland with over 1.5 million lights. From the giant Pacific octopus to the Narrows Bridges, the Flame Tree to the Seahawks tree, and a magical tunnel of lights, come find your favorite displays… and don’t forget to hunt for Sasquatch!\n\n**Online timed tickets are required for Zoolights**",
-   "url": "https://www.parentmap.com/calendar/56485-2/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/56485-2/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079644677-kgc_66212-bc4fcc003c7e.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -467,58 +431,23 @@
    "map": "Point Defiance Zoo & Aquarium, 5400 N Pearl St, Tacoma, WA, 98407-3224",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-04",
-    "notes": "Hours: 4:30–10 PM\n\nStroll through a magical world with over 1.5 million sparkling lights.\n\nhttps://www.parentmap.com/calendar/56485-2/2026-12-28/"
+    "notes": "Hours: 4:30–10 PM\n\nStroll through a magical world with over 1.5 million sparkling lights.\n\nhttps://www.parentmap.com/calendar/56485-2/2026-12-29/"
    },
    "firstSeen": "2026-12-08T22:29:07Z",
-   "revision": 7,
-   "changed": "2026-12-30T18:34:10Z"
-  },
-  {
-   "id": "f371a6b09f",
-   "series": "2c961befa6",
-   "title": "Kwanzaa Lights at Wa Na Wari",
-   "start": "2026-12-28",
-   "end": "2026-12-30",
-   "startMinute": 1020,
-   "endMinute": 1200,
-   "dates": "Dec 28–30",
-   "time": "5–8 PM",
-   "place": "Wa Na Wari, Seattle",
-   "placeLines": "Wa Na Wari, Seattle\n911 24th Avenue, Seattle, WA, 98122",
-   "region": "SEATTLE",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Kwanzaa Lights is baaaccckk?",
-   "description": "Kwanzaa Lights is baaaccckk? December 26-30 from 5pm-8pm. Lights installations indoors and outdoors, hot cocoa and cookies and kids activities.",
-   "url": "https://www.parentmap.com/calendar/kwanzaa-lights-wa-na-wari/2026-12-28/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775187696090-screenshot-2024-12-16-094353-64ae4d47fa58.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Wa Na Wari, 911 24th Avenue, Seattle, WA, 98122",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-28",
-    "end": "2026-12-31",
-    "notes": "Hours: 5–8 PM\n\nKwanzaa Lights is baaaccckk?\n\nhttps://www.parentmap.com/calendar/kwanzaa-lights-wa-na-wari/2026-12-28/"
-   },
-   "firstSeen": "2026-12-15T08:47:22Z",
-   "revision": 2,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 8,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "bb74df7872",
    "series": "64471cee9a",
    "title": "Redmond Lights",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-04",
    "startMinute": 1020,
    "endMinute": 1380,
-   "dates": "Dec 28–Jan 4",
+   "dates": "Dec 29–Jan 4",
    "time": "5–11 PM",
    "region": "EASTSIDE",
    "category": "SEASONAL",
@@ -526,7 +455,7 @@
    "free": true,
    "summary": "A free, month-long celebration of light and art in Downtown Park & Esterra Park.",
    "description": "A free, month-long celebration of light and art in Downtown Park & Esterra Park.\n\nSaturday, Dec. 5, 2026 – Monday, Jan. 4, 2027",
-   "url": "https://www.parentmap.com/calendar/redmond-lights/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/redmond-lights/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/10/admin-ajax.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -534,23 +463,23 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-05",
-    "notes": "Hours: 5–11 PM\n\nA free, month-long celebration of light and art in Downtown Park & Esterra Park.\n\nhttps://www.parentmap.com/calendar/redmond-lights/2026-12-28/"
+    "notes": "Hours: 5–11 PM\n\nA free, month-long celebration of light and art in Downtown Park & Esterra Park.\n\nhttps://www.parentmap.com/calendar/redmond-lights/2026-12-29/"
    },
    "firstSeen": "2026-10-27T16:44:46Z",
-   "revision": 42,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 43,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "d114e36e4e",
    "series": "bc5d1a9f6c",
    "title": "Winterfest Campus Lighting",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2026-12-31",
    "startMinute": 1020,
    "endMinute": 1260,
-   "dates": "Dec 28–31",
+   "dates": "Dec 29–31",
    "time": "5–9 PM",
    "place": "Seattle Center Campus",
    "placeLines": "Seattle Center Campus\n305 Harrison Street, Seattle, WA, 98109",
@@ -560,7 +489,7 @@
    "free": true,
    "summary": "We are keeping the annual tradition of decking out our campus alive with twinkling lights in the trees and other specialty light features across the grounds.",
    "description": "We are keeping the annual tradition of decking out our campus alive with twinkling lights in the trees and other specialty light features across the grounds. Pop by Seattle Center after dark and delight in the wonderland of light! Sponsored by Climate Pledge Arena.",
-   "url": "https://www.parentmap.com/calendar/winterfest-campus-lighting/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/winterfest-campus-lighting/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/09/admin-ajax-1.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -569,23 +498,23 @@
    "map": "Seattle Center Campus, 305 Harrison Street, Seattle, WA, 98109",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-01",
-    "notes": "Hours: 5–9 PM\n\nWe are keeping the annual tradition of decking out our campus alive with twinkling lights in the trees and other specialty light features across the grounds.\n\nhttps://www.parentmap.com/calendar/winterfest-campus-lighting/2026-12-28/"
+    "notes": "Hours: 5–9 PM\n\nWe are keeping the annual tradition of decking out our campus alive with twinkling lights in the trees and other specialty light features across the grounds.\n\nhttps://www.parentmap.com/calendar/winterfest-campus-lighting/2026-12-29/"
    },
    "firstSeen": "2026-10-16T07:59:06Z",
-   "revision": 49,
-   "changed": "2026-12-30T18:34:10Z"
+   "revision": 50,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "b2aae686f2",
    "series": "977a14e8db",
    "title": "Holiday on the Docks",
-   "start": "2026-12-28",
+   "start": "2026-12-29",
    "end": "2027-01-03",
    "startMinute": 1080,
    "endMinute": 1290,
-   "dates": "Dec 28–Jan 3",
+   "dates": "Dec 29–Jan 3",
    "time": "6–9:30 PM",
    "place": "Port of Edmonds Marina",
    "placeLines": "Port of Edmonds Marina\n358 Admiral Way, Edmonds, WA, 98020",
@@ -595,7 +524,7 @@
    "free": true,
    "summary": "Visit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January…",
    "description": "Visit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January 3rd.",
-   "url": "https://www.parentmap.com/calendar/holiday-docks/2026-12-28/",
+   "url": "https://www.parentmap.com/calendar/holiday-docks/2026-12-29/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079862448-holiday-on-the-docks-a1b793741da0.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -604,46 +533,13 @@
    "map": "Port of Edmonds Marina, 358 Admiral Way, Edmonds, WA, 98020",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-28",
+    "start": "2026-12-29",
     "end": "2027-01-04",
-    "notes": "Hours: 6–9:30 PM\n\nVisit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January…\n\nhttps://www.parentmap.com/calendar/holiday-docks/2026-12-28/"
+    "notes": "Hours: 6–9:30 PM\n\nVisit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January…\n\nhttps://www.parentmap.com/calendar/holiday-docks/2026-12-29/"
    },
    "firstSeen": "2026-10-29T17:28:36Z",
-   "revision": 42,
-   "changed": "2026-12-30T18:34:10Z"
-  },
-  {
-   "id": "f8d0de0643",
-   "series": "a6317db569",
-   "title": "Festival of Trees at White River Valley Museum",
-   "start": "2026-12-30",
-   "end": "2026-12-30",
-   "startMinute": 720,
-   "endMinute": 960,
-   "dates": "Wed, Dec 30",
-   "time": "12–4 PM",
-   "place": "White River Valley Museum, Auburn",
-   "placeLines": "White River Valley Museum, Auburn\n918 H St SE, Auburn, WA, 98002-6112",
-   "region": "SOUTH",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "2026 Festival of Trees will feature trees decorated by local businesses and community organizations.",
-   "description": "2026 Festival of Trees will feature trees decorated by local businesses and community organizations.\n\nOn display Nov. 18–Jan. 3. Open Wednesday through Sunday, noon–4 p.m.\nClosed: Thanksgiving, Christmas Eve and Christmas Day, and New Year’s Eve and New Year’s Day",
-   "url": "https://www.parentmap.com/calendar/festival-trees-white-river-valley-museum/2026-12-30/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775156966299-img_3452-f5f81919790e-768x432.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "White River Valley Museum, 918 H St SE, Auburn, WA, 98002-6112",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-30T20:00:00Z",
-    "end": "2026-12-31T00:00:00Z",
-    "notes": "2026 Festival of Trees will feature trees decorated by local businesses and community organizations.\n\nhttps://www.parentmap.com/calendar/festival-trees-white-river-valley-museum/2026-12-30/"
-   },
-   "firstSeen": "2026-12-11T04:30:44Z"
+   "revision": 43,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "f01b13a973",
@@ -1317,7 +1213,8 @@
    },
    "firstSeen": "2026-12-15T08:47:22Z",
    "revision": 1,
-   "changed": "2026-12-29T18:57:00Z"
+   "changed": "2026-12-29T18:57:00Z",
+   "keptSince": "2026-12-31T18:54:06Z"
   },
   {
    "id": "f4a9103e22",
@@ -1795,6 +1692,70 @@
    "firstSeen": "2026-12-02T09:09:01Z"
   },
   {
+   "id": "606f68f743",
+   "series": "79d6c94423",
+   "title": "Dr. Martin Luther King, Jr. Celebration with King County",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "startMinute": 1050,
+   "endMinute": 1170,
+   "dates": "Thu, Jan 14",
+   "time": "5:30–7:30 PM",
+   "place": "Langston Hughes Performing Arts Center, Seattle",
+   "placeLines": "Langston Hughes Performing Arts Center, Seattle\n104 17th Ave S, Seattle, WA, 98144-2107",
+   "region": "SEATTLE",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Community members and King County employees will gather to honor our nation’s foremost human rights leader and King County’s namesake, Dr.",
+   "description": "Community members and King County employees will gather to honor our nation’s foremost human rights leader and King County’s namesake, Dr. Martin Luther King, Jr., on Jan. 14, 2027 at Langston Hughes Performing Arts Institute in Seattle.\n\nThe theme for the 2027 Annual Dr. Martin Luther King, Jr. Celebration is “Good Trouble: Honoring Those Who Dare to Make a Difference.”\n\nEvent Information\nThursday Jan. 14, 2027 | 5:30 – 7:30 p.m.\n\nLangston Hughes Performing Arts Institute, Seattle\n\nFree and open to the public. Space is limited.",
+   "url": "https://www.parentmap.com/calendar/dr-martin-luther-king-jr-celebration-king-county/",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079736507-capture_706jpg-16496a731047.jpg",
+   "imageCredit": "ParentMap",
+   "sources": [
+    "ParentMap"
+   ],
+   "map": "Langston Hughes Performing Arts Center, 104 17th Ave S, Seattle, WA, 98144-2107",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-15T01:30:00Z",
+    "end": "2027-01-15T03:30:00Z",
+    "notes": "Community members and King County employees will gather to honor our nation’s foremost human rights leader and King County’s namesake, Dr.\n\nhttps://www.parentmap.com/calendar/dr-martin-luther-king-jr-celebration-king-county/"
+   },
+   "firstSeen": "2026-12-31T18:54:06Z"
+  },
+  {
+   "id": "d50d491af3",
+   "series": "71c44598fa",
+   "title": "History Café: Discovering the 1962 Seattle World’s Fair",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "startMinute": 1110,
+   "endMinute": 1260,
+   "dates": "Thu, Jan 14",
+   "time": "6:30–9 PM",
+   "place": "MOHAI, Seattle",
+   "placeLines": "MOHAI, Seattle",
+   "region": "SEATTLE",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Neighborhoods: Cascade/Eastlake/South Lake Union Event Types: Arts/Film,Community,Museum/Gallery,Special Events,Other Audience: All Sponsoring Organization:…",
+   "description": "Neighborhoods: Cascade/Eastlake/South Lake Union\nEvent Types: Arts/Film,Community,Museum/Gallery,Special Events,Other\nAudience: All\nSponsoring Organization: Museum of History and Industry (MOHAI)\nContact: MOHAI Programs\nContact Email: programs@mohai.org\nPre-Register: Yes\nCost: Free-$50\nRegistration Details: https://bit.ly/4DkP5bb\nLink: https://bit.ly/4DkP5bb\n\nFrom the Space Needle and science to skyrides and showgirls, 65 years ago the 1962 Seattle World’s Fair optimistically imagined what the future might hold. The Century 21 Exposition drew 10 million visitors, captured America on the cusp of a cultural revolution, and left behind the Seattle Center which became the city’s artistic and cultural hub. Join authors Alan Stein and Paula Becker as they recount the research efforts behind their book The Future Remembered, The 1962 Seattle World’s Fair and Its Legacy.",
+   "url": "https://bit.ly/4DkP5bb",
+   "sources": [
+    "City of Seattle"
+   ],
+   "map": "MOHAI, MOHAI, 860 Terry Ave North, Seattle, WA 98109",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-15T02:30:00Z",
+    "end": "2027-01-15T05:00:00Z",
+    "notes": "Neighborhoods: Cascade/Eastlake/South Lake Union Event Types: Arts/Film,Community,Museum/Gallery,Special Events,Other Audience: All Sponsoring Organization:…\n\nhttps://bit.ly/4DkP5bb"
+   },
+   "firstSeen": "2026-12-31T18:54:06Z"
+  },
+  {
    "id": "9abad39e74",
    "series": "889e06f037",
    "title": "Leavenworth Winter Karneval",
@@ -1839,24 +1800,31 @@
    "endMinute": 780,
    "dates": "Sat, Jan 16",
    "time": "10 AM–1 PM",
-   "place": "Seattle",
-   "placeLines": "9000 8th Ave SW, Seattle, WA 98106",
+   "place": "The Brockey Conference Center, Seattle",
+   "placeLines": "The Brockey Conference Center, Seattle\n9000 8th Ave SW, Seattle, WA 98106",
    "region": "SEATTLE",
    "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
    "summary": "Neighborhoods: Highland Park Sponsoring Organization: Green Seattle Partnership Contact: Dirt Corps Contact Email: community@thedirtcorps.com Audience: All…",
    "description": "Neighborhoods: Highland Park\nSponsoring Organization: Green Seattle Partnership\nContact: Dirt Corps\nContact Email: community@thedirtcorps.com\nAudience: All\nPre-Register: No\nLink: http://seattle.greencitypartnerships.org/event/45509/\n\nJoin us for a restoration work party at Westcrest Park - See website for important details on what to bring and where to meet.",
    "url": "http://seattle.greencitypartnerships.org/event/45509/",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775161705387-martin-luther-king-1147195__340-8f622260badf.png",
+   "imageCredit": "ParentMap",
    "sources": [
-    "City of Seattle"
+    "City of Seattle",
+    "ParentMap"
    ],
-   "map": "9000 8th Ave SW, Seattle, WA 98106",
+   "map": "The Brockey Conference Center, 9000 8th Ave SW, Seattle, WA 98106",
    "calendar": {
     "allDay": false,
     "start": "2027-01-16T18:00:00Z",
     "end": "2027-01-16T21:00:00Z",
     "notes": "Neighborhoods: Highland Park Sponsoring Organization: Green Seattle Partnership Contact: Dirt Corps Contact Email: community@thedirtcorps.com Audience: All…\n\nhttp://seattle.greencitypartnerships.org/event/45509/"
    },
-   "firstSeen": "2026-12-16T20:21:22Z"
+   "firstSeen": "2026-12-16T20:21:22Z",
+   "revision": 1,
+   "changed": "2026-12-31T18:54:06Z"
   },
   {
    "id": "e545cdad88",
@@ -1890,6 +1858,40 @@
     "notes": "Join us at the Performing Arts & Event Center for our MLK Celebration on Saturday, January 16, 2027 at 31510 Pete von Reichbauer Way S, Federal Way, WA 98003…\n\nhttps://www.parentmap.com/calendar/federal-way-mlk-day-celebration/"
    },
    "firstSeen": "2026-12-15T08:47:22Z"
+  },
+  {
+   "id": "d176cb5dc5",
+   "series": "0c0a2f920e",
+   "title": "Youth-Led MLK March",
+   "start": "2027-01-16",
+   "end": "2027-01-16",
+   "startMinute": 660,
+   "endMinute": 960,
+   "dates": "Sat, Jan 16",
+   "time": "11 AM–4 PM",
+   "place": "Martin Luther King Jr. Memorial Park, Seattle",
+   "placeLines": "Martin Luther King Jr. Memorial Park, Seattle\n2200 Martin Luther King Jr. Way S., Seattle, WA, 98144",
+   "region": "SEATTLE",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "political": true,
+   "summary": "Join Seattle Parks and Recreation for our annual MLK Jr.",
+   "description": "Join Seattle Parks and Recreation for our annual MLK Jr. March and Celebration, as we gather to honor the life, legacy, and lasting vision of Dr. Martin Luther King Jr. This cherished, annual occasion for reflection, unity, and community action features a youth-led march and celebration. This year our actions are grounded in the theme: “We’re all in this together.”\n\nIn this spirit of collective movement, we invite you, your kin, and your whole community to join us for this free event dedicated to celebrating Dr. King’s message as we elevate and uplift the powerful voices of our youth in our community.\n\nThe event is free and open to everyone, with no RSVP required.\n\nAnnual Martin Luther King Jr. Youth-Led March and Celebration\n\nSaturday, January 16, 2027\n\nFree, family-friendly, intergenerational, all-inclusive event. All ages welcome.\n\nMarch Schedule\n\nActivities for the day start with a gathering at the Martin Luther King, Jr. Memorial Park, followed by spirited march to the Rainier Community Center.\n\n• 11:00 AM – Gather at MLK Jr. Memorial Park\n• Location: 2200 Martin Luther King, Jr. Way, Seattle, WA 98144\n• Join us at this significant local landmark to honor Dr. King and prepare for the day’s events.\n\n• 11:30 AM – Youth Speeches and Entertainment\n• Listen to empowered youth leaders and enjoy live performances that set the tone for the march.\n\n• 12:30 PM – Youth-Led March to Rainier Community Center\n• Walk in solidarity as we march from the park to the community center…",
+   "url": "https://www.parentmap.com/calendar/youth-led-mlk-march/",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775190742437-mlk-pic-96b9f505558e-768x596.png",
+   "imageCredit": "ParentMap",
+   "sources": [
+    "ParentMap"
+   ],
+   "map": "Martin Luther King Jr. Memorial Park, 2200 Martin Luther King Jr. Way S., Seattle, WA, 98144",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-16T19:00:00Z",
+    "end": "2027-01-17T00:00:00Z",
+    "notes": "Join Seattle Parks and Recreation for our annual MLK Jr.\n\nhttps://www.parentmap.com/calendar/youth-led-mlk-march/"
+   },
+   "firstSeen": "2026-12-31T18:54:06Z"
   },
   {
    "id": "a49ac4a416",
@@ -1958,6 +1960,39 @@
    "firstSeen": "2026-12-15T08:47:22Z"
   },
   {
+   "id": "4067386456",
+   "series": "b30d01e073",
+   "title": "The Greater Everett MLK Community Sunday Celebration",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "startMinute": 960,
+   "endMinute": 1080,
+   "dates": "Sun, Jan 17",
+   "time": "4–6 PM",
+   "place": "First Presbyterian Church Everett",
+   "placeLines": "First Presbyterian Church Everett\n2936 Rockefeller Ave, Everett, WA, 98201-4020",
+   "region": "NORTH",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "Join us for the Annual Greater Everett Rev.",
+   "description": "Join us for the Annual Greater Everett Rev. Dr. Martin Luther King Jr. Community Celebration Sunday Service Event!\n\nThis long standing MLK Sunday Service Event is once again at First Presbyterian Church of Everett, and is open to the public. Service begins at 4pm with Music, Occasional Speakers and more.",
+   "url": "https://www.parentmap.com/calendar/greater-everett-mlk-community-sunday-celebration/",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775188994107-screenshot-2026-01-05-103022-819fe363f41d.jpg",
+   "imageCredit": "ParentMap",
+   "sources": [
+    "ParentMap"
+   ],
+   "map": "First Presbyterian Church Everett, 2936 Rockefeller Ave, Everett, WA, 98201-4020",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-18T00:00:00Z",
+    "end": "2027-01-18T02:00:00Z",
+    "notes": "Join us for the Annual Greater Everett Rev.\n\nhttps://www.parentmap.com/calendar/greater-everett-mlk-community-sunday-celebration/"
+   },
+   "firstSeen": "2026-12-31T18:54:06Z"
+  },
+  {
    "id": "b506249352",
    "series": "b232207e9f",
    "title": "Martin Luther King Jr. Day at Wilburton Hill Park",
@@ -2020,6 +2055,39 @@
    "firstSeen": "2026-10-26T17:28:11Z",
    "revision": 3,
    "changed": "2026-10-29T17:28:36Z"
+  },
+  {
+   "id": "36e3392e73",
+   "series": "7fda1d1ad2",
+   "title": "City of Tacoma Martin Luther King, Jr. Birthday Celebration",
+   "start": "2027-01-18",
+   "end": "2027-01-18",
+   "startMinute": 660,
+   "endMinute": 1020,
+   "dates": "Mon, Jan 18",
+   "time": "11 AM–5 PM",
+   "place": "Greater Tacoma Convention & Trade Center",
+   "placeLines": "Greater Tacoma Convention & Trade Center\n1516 Commerce St, Tacoma, WA, 98402-3307",
+   "region": "FARTHER",
+   "category": "COMMUNITY",
+   "cost": "Free",
+   "free": true,
+   "summary": "The annual Dr.",
+   "description": "The annual Dr. Martin Luther King, Jr. Celebration brings community members together to celebrate Dr. King’s life and legacy, and to honor those who exemplify his teachings in the community with the Community Service Awards.\n\nThis year’s theme, Together We Rise: Embracing our City of Destiny, celebrates the collective efforts that strengthen communities, how lives and futures are connected, and how individual actions can impact the community.\n\nThe City’s Events and Recognitions Committee (CERC) oversees the production and award nomination process for this celebration, selecting recipients who have demonstrated a meaningful contribution to serving the community through human rights efforts, commitment to education, or skills sharing.\n\n“CERC is thrilled to recognize and celebrate the efforts of Tacoma’s local changemakers and community leaders,” said Kirsten Putman, CERC subcommittee chair. “This year’s theme reminds us that owning our potential and leading with service and good will is what makes communities strong. When we work together and lead from the heart, we can turn Dr. King’s legacy into daily action.”\n\nIn addition to these honors, the celebration will feature a dynamic program and Community Outreach Fair. The fair offers organizations an opportunity to share resources and directly engage the community.",
+   "url": "https://www.parentmap.com/calendar/29412/",
+   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192089756-29412-1fda96d7e11d.jpg",
+   "imageCredit": "ParentMap",
+   "sources": [
+    "ParentMap"
+   ],
+   "map": "Greater Tacoma Convention & Trade Center, 1516 Commerce St, Tacoma, WA, 98402-3307",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-01-18T19:00:00Z",
+    "end": "2027-01-19T01:00:00Z",
+    "notes": "The annual Dr.\n\nhttps://www.parentmap.com/calendar/29412/"
+   },
+   "firstSeen": "2026-12-31T18:54:06Z"
   },
   {
    "id": "70f017a260",
@@ -3544,6 +3612,37 @@
     "notes": "Burien Farmer’s Market Farmers markets are an essential part of our economy and community.\n\nhttps://www.discoverburien.org/calendar/2026/1/8/burien-winter-market-2nxr5-http2-rglbx-preea-95t5s-5t382-apten-knd2s-8zn3b-3efa6"
    },
    "firstSeen": "2026-12-24T17:50:39Z"
+  },
+  {
+   "id": "472753307a",
+   "series": "7172f1d6d4",
+   "title": "Burien Winter Market",
+   "start": "2027-03-25",
+   "end": "2027-03-25",
+   "startMinute": 600,
+   "endMinute": 960,
+   "dates": "Thu, Mar 25",
+   "time": "10 AM–4 PM",
+   "place": "Burien Town Square",
+   "placeLines": "Burien Town Square\n480 SW 152nd Street, Burien, WA, 98166",
+   "region": "SOUTH",
+   "category": "NIGHT_MARKET",
+   "summary": "Burien Farmer’s Market Farmers markets are an essential part of our economy and community.",
+   "description": "Burien Farmer’s Market\n\nFarmers markets are an essential part of our economy and community. Shopping at farmers markets helps to support agricultural producers, ensured food access for all and builds connections between producers and consumers.\n\n(Inclement weather rule in-effect: if there is snow present and/or temperature is below 20 degrees, the farmer’s market will be closed. We will post signs at Town Square and on Social Media)\n\nDETAILS:\n\n• The market is open every Thursday.\n\n• Winter Market is open 10am - 4pm (Nov-Apr)\n\n• Summer Market is open 10am - 6pm (May-Oct)\n\n• Most vendors accept and prefer cash but can also process credit and debit cards. You can purchase market tokens with your card at the information booth to use for purchase at all booths. We can also process your Community Gift e-Card - Buy Here\n\n• EBT is accepted! Inquire at the main tent to see how you can receive up to $10 with the SNAP Market Match program\n\n• Enjoy Live Music and Food Tents during the Summer (May to October)\n\n• Vendors rotate often and seasonally, no week is every the same as that last: fruits, vegetables and seasonal produce, jams, honey, preserves, kombucha, baked goods, fresh flowers, cheese, bath and body products, house plants and potted plants, gems & stones, gifts, wine, meat, snacks and art (jewelry, glass works, yard art, cloth and textile crafts, face)\n\n• Pets are allowed on leash\n\nInterested in becoming a VENDOR at the Burien Farmers Market?\n\nCLICK HERE TO GET MORE INFORMATION…",
+   "url": "https://www.discoverburien.org/calendar/2026/1/8/burien-winter-market-2nxr5-http2-rglbx-preea-95t5s-5t382-apten-knd2s-8zn3b-3efa6-z9ddm",
+   "image": "https://images.squarespace-cdn.com/content/v1/5ac80d6fcef3723a4076ca3f/9e015b7a-9203-4bd9-b627-d4c71c7fc815/Winter+Market+2023.png?format=1000w",
+   "imageCredit": "Discover Burien",
+   "sources": [
+    "Discover Burien"
+   ],
+   "map": "Burien Town Square, 480 SW 152nd Street, Burien, WA, 98166",
+   "calendar": {
+    "allDay": false,
+    "start": "2027-03-25T17:00:00Z",
+    "end": "2027-03-25T23:00:00Z",
+    "notes": "Burien Farmer’s Market Farmers markets are an essential part of our economy and community.\n\nhttps://www.discoverburien.org/calendar/2026/1/8/burien-winter-market-2nxr5-http2-rglbx-preea-95t5s-5t382-apten-knd2s-8zn3b-3efa6-z9ddm"
+   },
+   "firstSeen": "2026-12-31T18:54:06Z"
   }
  ],
  "gemini": {

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d176cb5dc5-seattle-happenings@nichkt.github.io
+DTSTAMP:20261231T185406Z
+SEQUENCE:0
+DTSTART:20270116T190000Z
+DTEND:20270117T000000Z
+SUMMARY:Youth-Led MLK March
+LOCATION:Martin Luther King Jr. Memorial Park\, 2200 Martin Luther King Jr.
+  Way S.\, Seattle\, WA\, 98144
+DESCRIPTION:Join Seattle Parks and Recreation for our annual MLK Jr.\n\nhtt
+ ps://www.parentmap.com/calendar/youth-led-mlk-march/
+URL:https://www.parentmap.com/calendar/youth-led-mlk-march/
+END:VEVENT
+END:VCALENDAR

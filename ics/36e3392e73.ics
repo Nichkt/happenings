@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nicholas Ton//Seattle Happenings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:36e3392e73-seattle-happenings@nichkt.github.io
+DTSTAMP:20261231T185406Z
+SEQUENCE:0
+DTSTART:20270118T190000Z
+DTEND:20270119T010000Z
+SUMMARY:City of Tacoma Martin Luther King\, Jr. Birthday Celebration
+LOCATION:Greater Tacoma Convention & Trade Center\, 1516 Commerce St\, Taco
+ ma\, WA\, 98402-3307
+DESCRIPTION:The annual Dr.\n\nhttps://www.parentmap.com/calendar/29412/
+URL:https://www.parentmap.com/calendar/29412/
+END:VEVENT
+END:VCALENDAR
