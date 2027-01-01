@@ -3,10 +3,10 @@
  "app": "Seattle Happenings",
  "area": "Seattle",
  "zone": "America/Los_Angeles",
- "generatedAt": "2026-12-31T18:54:06Z",
+ "generatedAt": "2027-01-01T18:56:00Z",
  "since": "2026-10-16T07:59:06Z",
- "from": "2026-12-31",
- "until": "2027-03-25",
+ "from": "2027-01-01",
+ "until": "2027-03-26",
  "regions": [
   {
    "id": "SEATTLE",
@@ -87,11 +87,11 @@
  "sources": [
   {
    "name": "Bellevue Botanical Garden",
-   "events": 1
+   "events": 2
   },
   {
    "name": "City of Bellevue",
-   "events": 2
+   "events": 1
   },
   {
    "name": "City of Mukilteo",
@@ -115,7 +115,7 @@
   },
   {
    "name": "ParentMap",
-   "events": 72
+   "events": 55
   },
   {
    "name": "Phinney Center",
@@ -131,9 +131,9 @@
    "id": "7b4d4bb46e",
    "series": "c293ef60ad",
    "title": "Westlake Park Holiday Carousel",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-03",
-   "dates": "Dec 29–Jan 3",
+   "dates": "Dec 30–Jan 3",
    "place": "Westlake Park, Seattle",
    "placeLines": "Westlake Park, Seattle\n401 Pine Street, Seattle, WA, 98101",
    "region": "SEATTLE",
@@ -142,7 +142,7 @@
    "free": false,
    "summary": "After a six-year hiatus, this beloved family tradition is back!",
    "description": "After a six-year hiatus, this beloved family tradition is back! Come take a ride on our holiday carousel, presented by Nordstrom, open Nov. 27-Jan. 3. Regular hours will be 11 a.m.-8 p.m. The carousel will close at 3 p.m. on Christmas Eve and New Year’s Eve, and will be closed on Christmas Day.\n\nTake a spin for a suggested donation of $4 per ride, which will go right back towards supporting our downtown parks. If a donation isn’t possible, just let the attendant know and hop on. Parents riding with children under 12 can also ride for free.",
-   "url": "https://www.parentmap.com/calendar/westlake-park-holiday-carousel/2026-12-29/",
+   "url": "https://www.parentmap.com/calendar/westlake-park-holiday-carousel/2026-12-30/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/10/events-holiday-carousel-2026.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -151,23 +151,23 @@
    "map": "Westlake Park, 401 Pine Street, Seattle, WA, 98101",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-04",
-    "notes": "After a six-year hiatus, this beloved family tradition is back!\n\nhttps://www.parentmap.com/calendar/westlake-park-holiday-carousel/2026-12-29/"
+    "notes": "After a six-year hiatus, this beloved family tradition is back!\n\nhttps://www.parentmap.com/calendar/westlake-park-holiday-carousel/2026-12-30/"
    },
    "firstSeen": "2026-11-05T18:51:28Z",
-   "revision": 37,
-   "changed": "2026-12-31T18:54:06Z"
+   "revision": 38,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "2bf21dbade",
    "series": "f2e9922617",
    "title": "Holiday Train Window Display",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-03",
    "startMinute": 540,
    "endMinute": 1020,
-   "dates": "Dec 29–Jan 3",
+   "dates": "Dec 30–Jan 3",
    "time": "9 AM–5 PM",
    "place": "Pacific Place Shopping Center, Seattle",
    "placeLines": "Pacific Place Shopping Center, Seattle\n600 Pine Street, Seattle, WA, 98101",
@@ -177,7 +177,7 @@
    "free": true,
    "summary": "Relive nostalgic holiday memories at an all-new interactive train window display in downtown Seattle.",
    "description": "Relive nostalgic holiday memories at an all-new interactive train window display in downtown Seattle. DSA is delighted to be presenting a newly designed window display featuring a model train and some Seattle-themed surprises at Pacific Place. Stop by the corner of 6th and Pine, and check it out this season! The train will be viewable 24 hours a day beginning Nov. 27. Train display was built by Seattle Artist Jason Puccinelli.\n\nSpecial thanks to Sound Transit and Pacific Place.\n\nPictured here is the downtown window display from the past – we’re still tinkering with this year’s design, so stay tuned for new photos!\n\nTrain is easy to get to: It’s just a block away from the Westlake light rail station, across the street from Nordstrom. And if you’re driving, Pacific Place has a parking garage.",
-   "url": "https://www.parentmap.com/calendar/holiday-train-window-display/2026-12-29/",
+   "url": "https://www.parentmap.com/calendar/holiday-train-window-display/2026-12-30/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/11/events-train-window-1.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -186,23 +186,23 @@
    "map": "Pacific Place Shopping Center, 600 Pine Street, Seattle, WA, 98101",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-04",
-    "notes": "Hours: 9 AM–5 PM\n\nRelive nostalgic holiday memories at an all-new interactive train window display in downtown Seattle.\n\nhttps://www.parentmap.com/calendar/holiday-train-window-display/2026-12-29/"
+    "notes": "Hours: 9 AM–5 PM\n\nRelive nostalgic holiday memories at an all-new interactive train window display in downtown Seattle.\n\nhttps://www.parentmap.com/calendar/holiday-train-window-display/2026-12-30/"
    },
    "firstSeen": "2026-11-06T07:19:19Z",
-   "revision": 33,
-   "changed": "2026-12-31T18:54:06Z"
+   "revision": 34,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "bb58429e4d",
    "series": "6452fdb7d4",
    "title": "A Very Merry Tropical Holiday Display",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-03",
    "startMinute": 600,
    "endMinute": 900,
-   "dates": "Dec 29–Jan 3",
+   "dates": "Dec 30–Jan 3",
    "time": "10 AM–3 PM",
    "place": "W.W. Seymour Botanical Conservatory, Tacoma",
    "placeLines": "W.W. Seymour Botanical Conservatory, Tacoma\n316 S G St, Tacoma, WA, 98405-4733",
@@ -212,7 +212,7 @@
    "free": false,
    "summary": "December 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory $3 suggested donation The Winter Flower Show sparkles with a vibrant tropical…",
    "description": "December 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory\n$3 suggested donation\n\nThe Winter Flower Show sparkles with a vibrant tropical foliage and whimsical touches throughout our historical conservatory.\n\nThe conservatory highlights the beauty of the seasons with four distinctive displays each year. As we plan each show, we think of a theme that reminds us to breathe in magical moments when we come across them, and to remind ourselves to appreciate the joy of nature.",
-   "url": "https://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2026-12-29/",
+   "url": "https://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2026-12-30/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Winter_Flower_Show_1920x1080-Copy-768x432.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -221,23 +221,23 @@
    "map": "W.W. Seymour Botanical Conservatory, 316 S G St, Tacoma, WA, 98405-4733",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-04",
-    "notes": "Hours: 10 AM–3 PM\n\nDecember 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory $3 suggested donation The Winter Flower Show sparkles with a vibrant tropical…\n\nhttps://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2026-12-29/"
+    "notes": "Hours: 10 AM–3 PM\n\nDecember 5, 2026 – January 3, 2027 | 10 am-3 pm at W.W. Seymour Conservatory $3 suggested donation The Winter Flower Show sparkles with a vibrant tropical…\n\nhttps://www.parentmap.com/calendar/a-very-merry-tropical-holiday-display/2026-12-30/"
    },
    "firstSeen": "2026-11-18T19:27:04Z",
-   "revision": 30,
-   "changed": "2026-12-31T18:54:06Z"
+   "revision": 31,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "98596a2d16",
    "series": "fa61e33b79",
    "title": "Annual Model Train Festival",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-01",
    "startMinute": 600,
    "endMinute": 1020,
-   "dates": "Dec 29–Jan 1",
+   "dates": "Dec 30–Jan 1",
    "time": "10 AM–5 PM",
    "place": "Washington State History Museum, Tacoma",
    "placeLines": "Washington State History Museum, Tacoma\n1911 Pacific Ave, Tacoma, WA, 98402-3109",
@@ -247,7 +247,7 @@
    "free": false,
    "summary": "Celebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum!",
    "description": "Celebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum! Join us for a beloved Tacoma holiday tradition that brings history and imagination to life for all ages. Explore intricate model train layouts, enjoy hands-on family activities, watch train films in the auditorium, and capture memories at festive photo stations. Whether you’re a lifelong rail fan or simply looking for holiday fun, the Model Train Festival promises magical moments and memories for all!",
-   "url": "https://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-29/",
+   "url": "https://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-30/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775192837811-150-dpi-3-inch-blond-girl-with-model-train-99b1a422f924.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -256,58 +256,23 @@
    "map": "Washington State History Museum, 1911 Pacific Ave, Tacoma, WA, 98402-3109",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-02",
-    "notes": "Hours: 10 AM–5 PM\n\nCelebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum!\n\nhttps://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-29/"
+    "notes": "Hours: 10 AM–5 PM\n\nCelebrate with us as Model Train Festival returns for its 30th year at the Washington State History Museum!\n\nhttps://www.parentmap.com/calendar/29th-annual-model-train-festival/2026-12-30/"
    },
    "firstSeen": "2026-12-08T22:29:07Z",
-   "revision": 6,
-   "changed": "2026-12-31T18:54:06Z"
-  },
-  {
-   "id": "349943090f",
-   "series": "2e9ac2827a",
-   "title": "Winterfest Train & Village Display",
-   "start": "2026-12-29",
-   "end": "2026-12-31",
-   "startMinute": 600,
-   "endMinute": 1080,
-   "dates": "Dec 29–31",
-   "time": "10 AM–6 PM",
-   "place": "Seattle Center Armory",
-   "placeLines": "Seattle Center Armory\n305 Harrison Street, Seattle, WA, 98109",
-   "region": "SEATTLE",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Delight in viewing a late 19th-century model train and village display, installed inside the Seattle Center Armory Food & Event Hall.",
-   "description": "Delight in viewing a late 19th-century model train and village display, installed inside the Seattle Center Armory Food & Event Hall. This annual tradition has been on display for 50 years! The public is invited to take a turn operating the train, or interact by participating in our Scavenger Hunt. Pick up your entry sheet at the Train Station, and see how many clues you can spot. The train operates 10am to 6pm daily from November 27th through December 31st. Visitors are invited to operate the train between 10:30am and 5:30pm. Donations accepted to keep the train operating. Audio description and accessible transcripts for the display available from the Yard Boss at the Train Station.",
-   "url": "https://www.parentmap.com/calendar/28004/2026-12-29/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/03/1774037988334-winterfest-seattle-center-holiday-train--village-source-website-063566f954bd.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Seattle Center Armory, 305 Harrison Street, Seattle, WA, 98109",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-29",
-    "end": "2027-01-01",
-    "notes": "Hours: 10 AM–6 PM\n\nDelight in viewing a late 19th-century model train and village display, installed inside the Seattle Center Armory Food & Event Hall.\n\nhttps://www.parentmap.com/calendar/28004/2026-12-29/"
-   },
-   "firstSeen": "2026-10-16T07:59:06Z",
-   "revision": 52,
-   "changed": "2026-12-31T18:54:06Z"
+   "revision": 7,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "0d6f4102f7",
    "series": "8242fea67a",
    "title": "Renton’s Clam Lights",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-03",
    "startMinute": 960,
    "endMinute": 1260,
-   "dates": "Dec 29–Jan 3",
+   "dates": "Dec 30–Jan 3",
    "time": "4–9 PM",
    "place": "Gene Coulon Memorial Park, Renton",
    "placeLines": "Gene Coulon Memorial Park, Renton\n1201 Lake Washington Blvd N, Renton, WA, 98056-2567",
@@ -317,7 +282,7 @@
    "free": true,
    "summary": "Celebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park!",
    "description": "Celebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park!\n\nKick off the holiday season at Renton’s Clam Lights Opening Night Celebration! Join us as Gene Coulon Memorial Beach Park comes alive with twinkling lights, festive music, and holiday cheer for the whole family.\n\nEnjoy a tree lighting ceremony, holiday music atmosphere, and the arrival of Santa Claus as the park transforms into a glowing winter wonderland along Lake Washington. Bundle up, bring your loved ones, and share in this cherished Renton tradition that marks the start of the holiday season!\n\nClam Lights will be lit nightly from 4 to 9 p.m. beginning December 5 through January 3",
-   "url": "https://www.parentmap.com/calendar/34328/2026-12-29/",
+   "url": "https://www.parentmap.com/calendar/34328/2026-12-30/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189909588-6x4a5615-5a22415c84dd-768x345.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -326,23 +291,23 @@
    "map": "Gene Coulon Memorial Park, 1201 Lake Washington Blvd N, Renton, WA, 98056-2567",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-04",
-    "notes": "Hours: 4–9 PM\n\nCelebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park!\n\nhttps://www.parentmap.com/calendar/34328/2026-12-29/"
+    "notes": "Hours: 4–9 PM\n\nCelebrate the start of the holiday season with lights, music, Santa, and a tree lighting at Gene Coulon Beach Park!\n\nhttps://www.parentmap.com/calendar/34328/2026-12-30/"
    },
    "firstSeen": "2026-10-16T07:59:06Z",
-   "revision": 46,
-   "changed": "2026-12-31T18:54:06Z"
+   "revision": 47,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "71176e5a45",
    "series": "35fa83d171",
    "title": "The Toy Room Holiday Pop-up at Fog Room",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-03",
    "startMinute": 960,
    "endMinute": 1439,
-   "dates": "Dec 29–Jan 3",
+   "dates": "Dec 30–Jan 3",
    "time": "4–11:59 PM",
    "place": "Fog Room Rooftop Lounge, Seattle",
    "placeLines": "Fog Room Rooftop Lounge, Seattle\n1610 2nd Ave, Seattle, WA, 98101",
@@ -352,7 +317,7 @@
    "free": true,
    "summary": "Rediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by…",
    "description": "Rediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by Hilton! From November 15, 2026, through January 3, 2027, Fog Room Rooftop Lounge transforms into a whimsical, vintage toy shop-inspired holiday wonderland, complete with nostalgic décor, festive cocktails, seasonal bites and sweeping views of downtown Seattle.\n\nThroughout the season, guests can enjoy a variety of festive experiences, including weekly hair tinsel pop-ups on Tuesdays, family-friendly Story Time with Santa on Sundays and more!\n\nIn the spirit of giving, The Toy Room is also partnering with Seattle nonprofit WestSide Baby to host a holiday toy drive supporting local children and families in need.\n\nWhether you’re planning a festive family outing or looking for a unique way to celebrate the season, The Toy Room invites you to experience the wonder and nostalgia of the holidays high above Seattle.\n\nFog Room’s bar area is 21+, while our dining room welcomes guests of all ages.",
-   "url": "https://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2026-12-29/",
+   "url": "https://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2026-12-30/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Toy-Room-Teaser-Assets-6-768x432.png",
    "imageCredit": "ParentMap",
    "sources": [
@@ -361,58 +326,59 @@
    "map": "Fog Room Rooftop Lounge, 1610 2nd Ave, Seattle, WA, 98101",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-04",
-    "notes": "Hours: 4–11:59 PM\n\nRediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by…\n\nhttps://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2026-12-29/"
+    "notes": "Hours: 4–11:59 PM\n\nRediscover the magic of the holidays at The Toy Room Holiday Pop-up at Fog Room, located on the 16th floor of The Charter Hotel Seattle, Curio Collection by…\n\nhttps://www.parentmap.com/calendar/the-toy-room-holiday-pop-up-at-fog-room/2026-12-30/"
    },
    "firstSeen": "2026-11-17T19:56:05Z",
-   "revision": 40,
-   "changed": "2026-12-31T18:54:06Z"
+   "revision": 41,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "7b2752cab9",
    "series": "3829ecb91a",
    "title": "Garden d’Lights",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-03",
    "startMinute": 990,
    "endMinute": 1260,
-   "dates": "Dec 29–Jan 3",
+   "dates": "Dec 30–Jan 3",
    "time": "4:30–9 PM",
-   "place": "Bellevue Botanical Garden",
-   "placeLines": "Bellevue Botanical Garden\n12001 Main St, Bellevue, WA, 98005-3529",
+   "place": "Garden Grounds, Bellevue",
+   "placeLines": "Garden Grounds, Bellevue\n12001 Main Street, Bellevue, 98005",
    "region": "EASTSIDE",
    "category": "SEASONAL",
-   "cost": "$5 – $10",
+   "cost": "$10",
    "free": false,
-   "summary": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland of over half a million sparkling lights…",
-   "description": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland of over half a million sparkling lights in whimsical shapes of plants, flowers, birds, animals, and cascading waterfalls, all set amid the Garden’s natural beauty. Now celebrating its 32nd year, this beloved family event continues to enchant visitors with festive charm and imaginative displays.\n\nDATES & LOCATION\nSaturday, November 28, 2026 – Sunday, January 3, 2027 (including Christmas Eve, New Year’s Eve, and New Year’s Day. The event is closed on Christmas Day).\nBellevue Botanical Garden, 12001 Main Street, Bellevue, WA\n\nTIMES & COST\nGENERAL ADMISSION NIGHTS\nNov 28, 29, Dec 4-6, Dec 11-Jan 3 (closed on Dec 25)\nFirst entry at 4:30 pm every night\nLast entry at 9:00 pm\nLights go out at 9:30 pm\n\n11 Years and Older: $10.00 per person\nKids 10 and under are always free\n\nSPECIAL $5.00 NIGHTS\nFirst two weeks, Monday through Thursday, Nov 30-Dec 3 and Dec 7-10\nFirst entry at 4:30 pm and last entry at 8:00 pm\nLights go out at 8:30 pm\n11 Years and Older: $5 per person\nKids 10 and under are always free",
-   "url": "https://www.parentmap.com/calendar/garden-dlights/2026-12-29/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775152545438-gdl-2017-rr-024-andi-saiorse-caoilinn-e-smaller-fc51bc150614.jpg",
-   "imageCredit": "ParentMap",
+   "summary": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland, featuring over half a million…",
+   "description": "Garden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland, featuring over half a million sparkling lights in whimsical shapes of plants, flowers, birds, animals, and cascading waterfalls.\n\nSet amid the Garden’s natural beauty, this beloved, family-friendly event has enchanted visitors for decades and is a cherished part of the community’s holiday season. Now celebrating its 32nd year, Garden d’Lights captivates guests of all ages with its festive charm and imaginative displays.\n\n$10 per person. Children 10 and under are free.",
+   "url": "https://bellevuebotanical.org/event/garden-dlights-6-2/2026-12-30/",
+   "image": "https://bellevuebotanical.org/wp-content/uploads/2024/10/073_D-Lites_LH0A3659_M_Burton_2018-REDUCED.jpg",
+   "imageCredit": "Bellevue Botanical Garden",
    "sources": [
+    "Bellevue Botanical Garden",
     "ParentMap"
    ],
-   "map": "Bellevue Botanical Garden, 12001 Main St, Bellevue, WA, 98005-3529",
+   "map": "Garden Grounds, 12001 Main Street, Bellevue, 98005",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-04",
-    "notes": "Hours: 4:30–9 PM\n\nGarden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland of over half a million sparkling lights…\n\nhttps://www.parentmap.com/calendar/garden-dlights/2026-12-29/"
+    "notes": "Hours: 4:30–9 PM\n\nGarden d’Lights is a dazzling holiday tradition that transforms the Bellevue Botanical Garden into a magical wonderland, featuring over half a million…\n\nhttps://bellevuebotanical.org/event/garden-dlights-6-2/2026-12-30/"
    },
    "firstSeen": "2026-12-13T03:02:44Z",
-   "revision": 16,
-   "changed": "2026-12-31T18:54:06Z"
+   "revision": 17,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "db9a8ba614",
    "series": "6bfa5e59c9",
    "title": "Zoolights",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-03",
    "startMinute": 990,
    "endMinute": 1320,
-   "dates": "Dec 29–Jan 3",
+   "dates": "Dec 30–Jan 3",
    "time": "4:30–10 PM",
    "place": "Point Defiance Zoo & Aquarium, Tacoma",
    "placeLines": "Point Defiance Zoo & Aquarium, Tacoma\n5400 N Pearl St, Tacoma, WA, 98407-3224",
@@ -422,7 +388,7 @@
    "free": false,
    "summary": "Stroll through a magical world with over 1.5 million sparkling lights.",
    "description": "Stroll through a magical world with over 1.5 million sparkling lights. A classic holiday tradition, Zoolights has dazzled our community for 39 years. Our aquariums are closed and animals are sleeping during Zoolights. Visit during the day to see your favorite animals. Closed Dec. 24 & 25. Zoolights is presented by BECU.\n\nSee the zoo transform into a colorful winter wonderland with over 1.5 million lights. From the giant Pacific octopus to the Narrows Bridges, the Flame Tree to the Seahawks tree, and a magical tunnel of lights, come find your favorite displays… and don’t forget to hunt for Sasquatch!\n\n**Online timed tickets are required for Zoolights**",
-   "url": "https://www.parentmap.com/calendar/56485-2/2026-12-29/",
+   "url": "https://www.parentmap.com/calendar/56485-2/2026-12-30/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079644677-kgc_66212-bc4fcc003c7e.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -431,23 +397,23 @@
    "map": "Point Defiance Zoo & Aquarium, 5400 N Pearl St, Tacoma, WA, 98407-3224",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-04",
-    "notes": "Hours: 4:30–10 PM\n\nStroll through a magical world with over 1.5 million sparkling lights.\n\nhttps://www.parentmap.com/calendar/56485-2/2026-12-29/"
+    "notes": "Hours: 4:30–10 PM\n\nStroll through a magical world with over 1.5 million sparkling lights.\n\nhttps://www.parentmap.com/calendar/56485-2/2026-12-30/"
    },
    "firstSeen": "2026-12-08T22:29:07Z",
-   "revision": 8,
-   "changed": "2026-12-31T18:54:06Z"
+   "revision": 9,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "bb74df7872",
    "series": "64471cee9a",
    "title": "Redmond Lights",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-04",
    "startMinute": 1020,
    "endMinute": 1380,
-   "dates": "Dec 29–Jan 4",
+   "dates": "Dec 30–Jan 4",
    "time": "5–11 PM",
    "region": "EASTSIDE",
    "category": "SEASONAL",
@@ -455,7 +421,7 @@
    "free": true,
    "summary": "A free, month-long celebration of light and art in Downtown Park & Esterra Park.",
    "description": "A free, month-long celebration of light and art in Downtown Park & Esterra Park.\n\nSaturday, Dec. 5, 2026 – Monday, Jan. 4, 2027",
-   "url": "https://www.parentmap.com/calendar/redmond-lights/2026-12-29/",
+   "url": "https://www.parentmap.com/calendar/redmond-lights/2026-12-30/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/10/admin-ajax.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -463,58 +429,23 @@
    ],
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-05",
-    "notes": "Hours: 5–11 PM\n\nA free, month-long celebration of light and art in Downtown Park & Esterra Park.\n\nhttps://www.parentmap.com/calendar/redmond-lights/2026-12-29/"
+    "notes": "Hours: 5–11 PM\n\nA free, month-long celebration of light and art in Downtown Park & Esterra Park.\n\nhttps://www.parentmap.com/calendar/redmond-lights/2026-12-30/"
    },
    "firstSeen": "2026-10-27T16:44:46Z",
-   "revision": 43,
-   "changed": "2026-12-31T18:54:06Z"
-  },
-  {
-   "id": "d114e36e4e",
-   "series": "bc5d1a9f6c",
-   "title": "Winterfest Campus Lighting",
-   "start": "2026-12-29",
-   "end": "2026-12-31",
-   "startMinute": 1020,
-   "endMinute": 1260,
-   "dates": "Dec 29–31",
-   "time": "5–9 PM",
-   "place": "Seattle Center Campus",
-   "placeLines": "Seattle Center Campus\n305 Harrison Street, Seattle, WA, 98109",
-   "region": "SEATTLE",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "We are keeping the annual tradition of decking out our campus alive with twinkling lights in the trees and other specialty light features across the grounds.",
-   "description": "We are keeping the annual tradition of decking out our campus alive with twinkling lights in the trees and other specialty light features across the grounds. Pop by Seattle Center after dark and delight in the wonderland of light! Sponsored by Climate Pledge Arena.",
-   "url": "https://www.parentmap.com/calendar/winterfest-campus-lighting/2026-12-29/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/09/admin-ajax-1.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Seattle Center Campus, 305 Harrison Street, Seattle, WA, 98109",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-29",
-    "end": "2027-01-01",
-    "notes": "Hours: 5–9 PM\n\nWe are keeping the annual tradition of decking out our campus alive with twinkling lights in the trees and other specialty light features across the grounds.\n\nhttps://www.parentmap.com/calendar/winterfest-campus-lighting/2026-12-29/"
-   },
-   "firstSeen": "2026-10-16T07:59:06Z",
-   "revision": 50,
-   "changed": "2026-12-31T18:54:06Z"
+   "revision": 44,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "b2aae686f2",
    "series": "977a14e8db",
    "title": "Holiday on the Docks",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-03",
    "startMinute": 1080,
    "endMinute": 1290,
-   "dates": "Dec 29–Jan 3",
+   "dates": "Dec 30–Jan 3",
    "time": "6–9:30 PM",
    "place": "Port of Edmonds Marina",
    "placeLines": "Port of Edmonds Marina\n358 Admiral Way, Edmonds, WA, 98020",
@@ -524,7 +455,7 @@
    "free": true,
    "summary": "Visit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January…",
    "description": "Visit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January 3rd.",
-   "url": "https://www.parentmap.com/calendar/holiday-docks/2026-12-29/",
+   "url": "https://www.parentmap.com/calendar/holiday-docks/2026-12-30/",
    "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775079862448-holiday-on-the-docks-a1b793741da0.jpg",
    "imageCredit": "ParentMap",
    "sources": [
@@ -533,483 +464,13 @@
    "map": "Port of Edmonds Marina, 358 Admiral Way, Edmonds, WA, 98020",
    "calendar": {
     "allDay": true,
-    "start": "2026-12-29",
+    "start": "2026-12-30",
     "end": "2027-01-04",
-    "notes": "Hours: 6–9:30 PM\n\nVisit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January…\n\nhttps://www.parentmap.com/calendar/holiday-docks/2026-12-29/"
+    "notes": "Hours: 6–9:30 PM\n\nVisit boats decked out in holiday decorations and twinkling lights, on display in the Port of Edmonds Marina for all to enjoy nightly, December 1st- January…\n\nhttps://www.parentmap.com/calendar/holiday-docks/2026-12-30/"
    },
    "firstSeen": "2026-10-29T17:28:36Z",
-   "revision": 43,
-   "changed": "2026-12-31T18:54:06Z"
-  },
-  {
-   "id": "f01b13a973",
-   "series": "047ed29970",
-   "title": "Coliseum of Art: Let There Be Light",
-   "start": "2026-12-30",
-   "end": "2026-12-31",
-   "startMinute": 840,
-   "endMinute": 1200,
-   "dates": "Dec 30–31",
-   "time": "2–8 PM",
-   "place": "The Coliseum, Seattle",
-   "placeLines": "The Coliseum, Seattle\n500 Pike St, Seattle, 98101",
-   "region": "SEATTLE",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Seattle gets dark at 4:30.",
-   "description": "Seattle gets dark at 4:30. We’re turning the lights on.\n\nLet There Be Light fills the historic Coliseum at Fifth and Pike with light art: glowing sculpture, projection, and interactive pieces that respond to you. It’s all indoors, so the weather doesn’t matter.\n\nCome after work, on a weekend afternoon, or whenever the short days start to get to you. Admission is free. Stay five minutes or an hour.",
-   "url": "https://www.parentmap.com/calendar/coliseum-of-light-let-there-be-light/2026-12-30/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-140531.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "The Coliseum, 500 Pike St, Seattle, 98101",
-   "calendar": {
-    "allDay": true,
-    "start": "2026-12-30",
-    "end": "2027-01-01",
-    "notes": "Hours: 2–8 PM\n\nSeattle gets dark at 4:30.\n\nhttps://www.parentmap.com/calendar/coliseum-of-light-let-there-be-light/2026-12-30/"
-   },
-   "firstSeen": "2026-12-11T04:30:44Z",
-   "revision": 1,
-   "changed": "2026-12-12T04:20:27Z"
-  },
-  {
-   "id": "12d1b63959",
-   "series": "3b0731f090",
-   "title": "New Year’s Eve Countdown at KidsQuest",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 570,
-   "endMinute": 1020,
-   "dates": "Thu, Dec 31",
-   "time": "9:30 AM–5 PM",
-   "place": "KidsQuest Children’s Museum, Bellevue",
-   "placeLines": "KidsQuest Children’s Museum, Bellevue\n1116 108th Ave NE, Bellevue, WA, 98004",
-   "region": "EASTSIDE",
-   "category": "SEASONAL",
-   "cost": "$18",
-   "free": false,
-   "kids": true,
-   "summary": "Join us for an all-day celebration as we ring in the new year at KidsQuest!",
-   "description": "Join us for an all-day celebration as we ring in the new year at KidsQuest! With activities happening every hour, delight and joy never ends. Ring in the New Year at 10am, 12pm, 2pm and 4pm!",
-   "url": "https://www.parentmap.com/calendar/new-years-eve-countdown-kidsquest-0/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775186637819-screenshot-2023-11-28-141238-f5bd7c8ed1e5.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "KidsQuest Children’s Museum, 1116 108th Ave NE, Bellevue, WA, 98004",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T17:30:00Z",
-    "end": "2027-01-01T01:00:00Z",
-    "notes": "Join us for an all-day celebration as we ring in the new year at KidsQuest!\n\nhttps://www.parentmap.com/calendar/new-years-eve-countdown-kidsquest-0/"
-   },
-   "firstSeen": "2026-12-11T04:30:44Z"
-  },
-  {
-   "id": "0fcce01a7e",
-   "series": "562d692fc2",
-   "title": "Noon Year’s Eve Party",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 600,
-   "endMinute": 780,
-   "dates": "Thu, Dec 31",
-   "time": "10 AM–1 PM",
-   "place": "Frontier Park, Graham",
-   "placeLines": "Frontier Park, Graham\n21714 Meridian E., Graham, WA, 98338",
-   "category": "COMMUNITY",
-   "cost": "$2 – $25",
-   "free": false,
-   "summary": "Join us for a fun-filled morning as we countdown the New Year!",
-   "description": "Join us for a fun-filled morning as we countdown the New Year! Drop off you kids in grades K-6 for an exciting event packed with activities just for them:\n\nMusic and Dancing: Kds will groove to upbeat tunes and dance their hears out.\nThemed Games and Crafts\nPhoto Fun: Capture the moment with fun photo ops.\nYummy Treats: Sip on refreshing punch and nibble on light snacks.\nCountdown & Balloon Drop: At precisely 12:00 PM, we’ll gather for an exhilarating countdown and a thrilling balloon drop to celebrate the New Year!\n\nThis high-energy celebration is made just for kids with all the excitement of New Year’s Eve, just a little earlier!",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-party-0/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775188896699-new-year-9205602_640-7a1f7d8f8c32.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Frontier Park, 21714 Meridian E., Graham, WA, 98338",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T18:00:00Z",
-    "end": "2026-12-31T21:00:00Z",
-    "notes": "Join us for a fun-filled morning as we countdown the New Year!\n\nhttps://www.parentmap.com/calendar/noon-years-eve-party-0/"
-   },
-   "firstSeen": "2026-12-11T04:30:44Z"
-  },
-  {
-   "id": "ab6df576ae",
-   "series": "5177a46312",
-   "title": "Noon Year’s Eve: Ball Bash",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 600,
-   "endMinute": 900,
-   "dates": "Thu, Dec 31",
-   "time": "10 AM–3 PM",
-   "place": "Seattle Children’s Museum",
-   "placeLines": "Seattle Children’s Museum\n305 Harrison St, Seattle, WA, 98109-4623",
-   "region": "SEATTLE",
-   "category": "COMMUNITY",
-   "cost": "$20 – $22",
-   "free": false,
-   "kids": true,
-   "summary": "Who says you have to stay up until midnight to celebrate the New Year?",
-   "description": "Who says you have to stay up until midnight to celebrate the New Year?\nBring your kiddos to our Noon Year’s Eve: Ball Bash and ring in 2027 with a celebration made just for them!\n\nGet ready for THREE spectacular ball drops at 11 a.m., 12 p.m., and 1 p.m., featuring 10,000 colorful balls cascading from the ceiling! Pick your favorite countdown time and get ready to celebrate as you and your kiddos dance, play, create, and welcome the new year together.\n\nThe fun doesn’t stop at the ball drops! You and your little ones can enjoy:\n\n– DJ Dance Party: Dance into the new year with music and plenty of room to move and groove.\n– Wishing Bracelet-Making: Create a colorful bracelet and make a wish for the year ahead.\n– DIY Body Glitter & Paint: Add a little sparkle to your celebration.\n– Orca Cove Ball Pit: Little ones ages 0-3 can play in a mini-sea of colorful ball pit fun.\n– Plexi Painting: Get creative with hands-on art.\n\nMake some memories, celebrate together, and start a new family tradition at SCM!",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-colorful-countdown/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2023/11/Screenshot-2026-12-02-110951.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Seattle Children’s Museum, 305 Harrison St, Seattle, WA, 98109-4623",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T18:00:00Z",
-    "end": "2026-12-31T23:00:00Z",
-    "notes": "Who says you have to stay up until midnight to celebrate the New Year?\n\nhttps://www.parentmap.com/calendar/noon-years-eve-colorful-countdown/"
-   },
-   "firstSeen": "2026-12-11T04:30:44Z"
-  },
-  {
-   "id": "50ba02052d",
-   "series": "41bc1363b9",
-   "title": "Noon Year’s Eve Party at Marysville Library",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 630,
-   "endMinute": 720,
-   "dates": "Thu, Dec 31",
-   "time": "10:30 AM–12 PM",
-   "place": "Marysville Library",
-   "placeLines": "Marysville Library\n6120 Grove St, Marysville, WA, 98270",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Can’t make it to midnight?",
-   "description": "Can’t make it to midnight? Create party hats and sparkling crafts, and enjoy the party atmosphere at this kid-centered celebration for ringing in the New Year. For children aged 4 through 12 with an accompanying adult.\n\nDrop in any time during this 90-minute session.",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-party-at-marysville-library/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/clock-with-bright-spangles-table-768x512.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Marysville Library, 6120 Grove St, Marysville, WA, 98270",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T18:30:00Z",
-    "end": "2026-12-31T20:00:00Z",
-    "notes": "Can’t make it to midnight?\n\nhttps://www.parentmap.com/calendar/noon-years-eve-party-at-marysville-library/"
-   },
-   "firstSeen": "2026-12-12T04:20:27Z"
-  },
-  {
-   "id": "f1d84ddd48",
-   "series": "3cec8db06e",
-   "title": "New Year’s Eve Celebration at Greenwood Branch",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 660,
-   "endMinute": 720,
-   "dates": "Thu, Dec 31",
-   "time": "11 AM–12 PM",
-   "place": "Greenwood Branch Library, Seattle",
-   "placeLines": "Greenwood Branch Library, Seattle\n8016 Greenwood Ave N, Seattle, WA, 98103-4229",
-   "region": "SEATTLE",
-   "category": "SEASONAL",
-   "cost": "Free",
-   "free": true,
-   "summary": "Ring in the new year (a little early) at the Library!",
-   "description": "Ring in the new year (a little early) at the Library! Join us for celebratory activities and a special countdown to the new year.\n\nFamilies of all ages are welcome, including caregivers.",
-   "url": "https://www.parentmap.com/calendar/new-years-eve-celebration-at-greenwood-branch/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/DgC5ZMV_412ivkBIuiNq0HHh.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Greenwood Branch Library, 8016 Greenwood Ave N, Seattle, WA, 98103-4229",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T19:00:00Z",
-    "end": "2026-12-31T20:00:00Z",
-    "notes": "Ring in the new year (a little early) at the Library!\n\nhttps://www.parentmap.com/calendar/new-years-eve-celebration-at-greenwood-branch/"
-   },
-   "firstSeen": "2026-12-12T04:20:27Z"
-  },
-  {
-   "id": "03909a5416",
-   "series": "e5bc03a232",
-   "title": "Noon Year’s Eve Balloon Drop",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 660,
-   "endMinute": 735,
-   "dates": "Thu, Dec 31",
-   "time": "11 AM–12:15 PM",
-   "place": "My Gym Bellevue",
-   "placeLines": "My Gym Bellevue\n13800 NE Bel Red Rd Ste 3, Bellevue, WA, 98005-4521",
-   "region": "EASTSIDE",
-   "category": "COMMUNITY",
-   "cost": "$30 – $35",
-   "free": false,
-   "kids": true,
-   "summary": "Ring in the New Year (Early!) at Our EPIC ‘Noon’ Year’s Eve Balloon Drop!",
-   "description": "Ring in the New Year (Early!) at Our EPIC ‘Noon’ Year’s Eve Balloon Drop!\n\nWhy wait until midnight? Join us for the most thrilling family New Year’s countdown! Forget the early bedtime drama—this party is all about maximum fun before the sun goes down!\n\nGet ready to GO WILD with an EPIC Dance Party and non-stop activities, including:\n\nHigh-Energy Games & Dancing: Keep the party pumping!\n\nAmazing Gymnastics & Free Play: Run, jump, and tumble the last day of the year away!\n\nAwesome Photo Booth Props: Capture the fun and make memories!\n\nThe main event? A thrilling ‘NOON’ Year’s Eve Countdown culminating in our spectacular Balloon Drop! Every child gets to celebrate with noise makers and an apple juice toast (plus a special treat!).\n\nEvent Details\n\nWhen: Thursday, December 31st\n\nWho: Mixed ages (6 months to 10 years old)\n\nTime: 11:00 am to 12:15 pm\n\nPrice: $35",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-balloon-drop/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775185828830-new-years-ff708f7c2391.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "My Gym Bellevue, 13800 NE Bel Red Rd Ste 3, Bellevue, WA, 98005-4521",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T19:00:00Z",
-    "end": "2026-12-31T20:15:00Z",
-    "notes": "Ring in the New Year (Early!) at Our EPIC ‘Noon’ Year’s Eve Balloon Drop!\n\nhttps://www.parentmap.com/calendar/noon-years-eve-balloon-drop/"
-   },
-   "firstSeen": "2026-12-12T04:20:27Z"
-  },
-  {
-   "id": "08c765c0c5",
-   "series": "a81421894c",
-   "title": "Noon Year’s Eve Celebration at the Newcastle Library",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 660,
-   "endMinute": 750,
-   "dates": "Thu, Dec 31",
-   "time": "11 AM–12:30 PM",
-   "place": "Newcastle Library",
-   "placeLines": "Newcastle Library\n12901 Newcastle Way, Newcastle, WA, 98056-1331",
-   "region": "EASTSIDE",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Say “farewell” to 2026 and “hello” to 2027!",
-   "description": "Say “farewell” to 2026 and “hello” to 2027! Join the Newcastle Library and the Newcastle Arts Council for “Noon” Year’s Eve celebration as we get ready for the New Year! Join us in making a craft or two, set some New Year’s resolutions, and stay for the countdown to 12 pm (noon).",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-celebration-at-the-newcastle-library/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/clock-with-bright-spangles-table-768x512.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Newcastle Library, 12901 Newcastle Way, Newcastle, WA, 98056-1331",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T19:00:00Z",
-    "end": "2026-12-31T20:30:00Z",
-    "notes": "Say “farewell” to 2026 and “hello” to 2027!\n\nhttps://www.parentmap.com/calendar/noon-years-eve-celebration-at-the-newcastle-library/"
-   },
-   "firstSeen": "2026-12-12T04:20:27Z"
-  },
-  {
-   "id": "664ceaba60",
-   "series": "0bfb8232b0",
-   "title": "Noon Year’s Eve: Dancing Through the Decades at the Lakewood Library",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 660,
-   "endMinute": 780,
-   "dates": "Thu, Dec 31",
-   "time": "11 AM–1 PM",
-   "place": "Lakewood Library",
-   "placeLines": "Lakewood Library\n6300 Wildaire Rd SW, Lakewood, WA, 98499-1321",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "Stop by and help us ring in the new year at our “Noon Year’s Eve” celebration!",
-   "description": "Stop by and help us ring in the new year at our “Noon Year’s Eve” celebration! There will be activities for the entire family including a countdown to a balloon drop at 12pm. There will be face painting and balloon twisting provided by Paint with Melissa LLC.\n\nThis year’s Celebration will include a theme: Dancing through the Decades! Participants are invited to dress in their favorite style from a previous decade!\n\nThis is a community event for all ages.",
-   "url": "https://www.parentmap.com/calendar/noon-years-eve-dancing-through-the-decades/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/46173-disco-345118_1280.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Lakewood Library, 6300 Wildaire Rd SW, Lakewood, WA, 98499-1321",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T19:00:00Z",
-    "end": "2026-12-31T21:00:00Z",
-    "notes": "Stop by and help us ring in the new year at our “Noon Year’s Eve” celebration!\n\nhttps://www.parentmap.com/calendar/noon-years-eve-dancing-through-the-decades/"
-   },
-   "firstSeen": "2026-12-12T04:20:27Z"
-  },
-  {
-   "id": "5805e56d04",
-   "series": "582c5ca0bd",
-   "title": "New Year’s Celebration at My Gym Kent",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 780,
-   "endMinute": 825,
-   "dates": "Thu, Dec 31",
-   "time": "1–1:45 PM",
-   "place": "My Gym Kent",
-   "placeLines": "My Gym Kent\n24030 132nd Ave SE, Kent, WA, 98042",
-   "region": "SOUTH",
-   "category": "COMMUNITY",
-   "cost": "$15",
-   "free": false,
-   "kids": true,
-   "summary": "Let’s ring in the new year with a New Year’s Celebration!",
-   "description": "Let’s ring in the new year with a New Year’s Celebration! We will have an EPIC dance party with bubbles, games, gymnastics, free play, and more!\n\nSign up now – you won’t want to miss this amazing event!! Don’t wait, spaces will fill up FAST!\n\nWHEN: Wednesday, Dec. 31st\n\nTIME: 1:00-1:45pm\n\nCOST: 1st child $15, select 2+ sessions for siblings\n\nAll children are required to wear My Gym grip socks. Please purchase at checkout for $3.50 + tax\n\nAGES: 6 mos-10.5yrs (parent supervised event)",
-   "url": "https://www.parentmap.com/calendar/new-years-celebration-0/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/03/1774038104522-nye-new-years-celebration-fb-event-1200x628-1-199a8004b77a.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "My Gym Kent, 24030 132nd Ave SE, Kent, WA, 98042",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T21:00:00Z",
-    "end": "2026-12-31T21:45:00Z",
-    "notes": "Let’s ring in the new year with a New Year’s Celebration!\n\nhttps://www.parentmap.com/calendar/new-years-celebration-0/"
-   },
-   "firstSeen": "2026-12-12T04:20:27Z"
-  },
-  {
-   "id": "04c95b6351",
-   "series": "ebf353209d",
-   "title": "Bellevue New Year’s Eve Night Market",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 900,
-   "endMinute": 1260,
-   "dates": "Thu, Dec 31",
-   "time": "3–9 PM",
-   "place": "Old Bellevue",
-   "placeLines": "Old Bellevue",
-   "region": "EASTSIDE",
-   "category": "NIGHT_MARKET",
-   "cost": "Free",
-   "free": true,
-   "summary": "Join Ascend Hospitality Group for a vibrant New Year’s Eve community marketplace featuring local businesses, artists, makers, food and beverage vendors, and…",
-   "description": "Join Ascend Hospitality Group for a vibrant New Year’s Eve community marketplace featuring local businesses, artists, makers, food and beverage vendors, and family-friendly entertainment in Old Main.\n\nLearn more on Ascend Hospitality Group's website.\n\nThis event is part of the city's community-led, city-supported Community Programming Fund and is not hosted by the City of Bellevue.",
-   "url": "https://bellevuewa.gov/events/bellevue-new-years-eve-night-market",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189023692-screenshot-2024-12-16-155056-58fde2f382e2.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "City of Bellevue",
-    "ParentMap"
-   ],
-   "map": "Old Bellevue, Old Bellevue, 9 103rd Ave NE",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T23:00:00Z",
-    "end": "2027-01-01T05:00:00Z",
-    "notes": "Join Ascend Hospitality Group for a vibrant New Year’s Eve community marketplace featuring local businesses, artists, makers, food and beverage vendors, and…\n\nhttps://bellevuewa.gov/events/bellevue-new-years-eve-night-market"
-   },
-   "firstSeen": "2026-11-13T18:36:27Z",
-   "revision": 1,
-   "changed": "2026-12-12T04:20:27Z"
-  },
-  {
-   "id": "c43fc2eeae",
-   "series": "93c26dda83",
-   "title": "First Night Underwater Odyssey",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 900,
-   "endMinute": 1140,
-   "dates": "Thu, Dec 31",
-   "time": "3–7 PM",
-   "place": "Downtown Port Townsend",
-   "placeLines": "Downtown Port Townsend\n250 Madison, Port Townsend, WA, 98368",
-   "region": "FARTHER",
-   "category": "COMMUNITY",
-   "cost": "Free",
-   "free": true,
-   "summary": "First Night Port Townsend: Underwater Odyssey December 31st, 2026 | 3–7 PM | Downtown Port Townsend, WA Ring in the New Year with a magical coastal celebration…",
-   "description": "First Night Port Townsend: Underwater Odyssey\nDecember 31st, 2026 | 3–7 PM | Downtown Port Townsend, WA\n\nRing in the New Year with a magical coastal celebration in historic downtown Port Townsend! Presented by The Production Alliance, First Night Port Townsend: Underwater Odyssey transforms this charming Victorian seaport into a vibrant, ocean-inspired celebration filled with live music, circus performances, glowing lanterns, fire dancing, delicious food, and a spectacular fireworks finale over the waterfront.\n\nVisitors of all ages are invited to explore downtown, create their own underwater-inspired lanterns, join a festive lantern parade led by the Unexpected Brass Band, and enjoy live entertainment featuring internationally acclaimed Zimbabwean musician Blessing Chimanga and the Nu Krew.\n\nMake your visit even more memorable with Seaside Silverlinings, a dazzling circus production featuring incredible acrobatics and artistry, with performances continuing throughout New Year’s weekend. Advance circus ticket purchases are encouraged.\n\nWhether you’re planning a family getaway, a romantic coastal escape, or a festive outing with friends, First Night is a wonderful way to experience the creativity, community spirit, and seaside beauty of Port Townsend.\n\nFirst Night admission is by donation, and no one will be turned away for lack of funds. Circus performances are separately ticketed.",
-   "url": "https://www.parentmap.com/calendar/first-night-underwater-odyssey/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/11/Screenshot-2026-11-19-083505.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Downtown Port Townsend, 250 Madison, Port Townsend, WA, 98368",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T23:00:00Z",
-    "end": "2027-01-01T03:00:00Z",
-    "notes": "First Night Port Townsend: Underwater Odyssey December 31st, 2026 | 3–7 PM | Downtown Port Townsend, WA Ring in the New Year with a magical coastal celebration…\n\nhttps://www.parentmap.com/calendar/first-night-underwater-odyssey/"
-   },
-   "firstSeen": "2026-12-12T04:20:27Z"
-  },
-  {
-   "id": "69e003e0a7",
-   "series": "1136f15ab2",
-   "title": "Glow Family New Year’s Eve Party",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 900,
-   "endMinute": 1080,
-   "dates": "Thu, Dec 31",
-   "time": "3–6 PM",
-   "place": "Pacific Place, Seattle",
-   "placeLines": "Pacific Place, Seattle\n600 Pine St., Seattle, WA, 98101",
-   "region": "SEATTLE",
-   "category": "SEASONAL",
-   "cost": "$28.52",
-   "free": false,
-   "summary": "Join us at Pacific Place for a kid-friendly New Year’s Eve celebration!",
-   "description": "Join us at Pacific Place for a kid-friendly New Year’s Eve celebration!\n\nKick off the festivities at 3 PM with an unforgettable afternoon of music, dancing, sweet treats, special character appearances, and plenty of GLOW! Dress up in your favorite party gear, grab a glow necklace and get ready to dance the afternoon away with the whole family.\n\nMeet and take photos with special guest characters as they make their way throughout the event, enjoy an assortment of sweet treats, and celebrate together as we count down to the New Year!\n\nWe’ll wrap up the festivities with a special New Year’s Eve countdown at 5 PM, so even our littlest partygoers can join in the celebration!",
-   "url": "https://www.parentmap.com/calendar/glow-family-new-years-eve-party/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/12/Glow-Family-NYE-Kids-Party-STUDY-OPTION-1-REVISED-768x384.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Pacific Place, 600 Pine St., Seattle, WA, 98101",
-   "calendar": {
-    "allDay": false,
-    "start": "2026-12-31T23:00:00Z",
-    "end": "2027-01-01T02:00:00Z",
-    "notes": "Join us at Pacific Place for a kid-friendly New Year’s Eve celebration!\n\nhttps://www.parentmap.com/calendar/glow-family-new-years-eve-party/"
-   },
-   "firstSeen": "2026-12-22T18:02:40Z"
-  },
-  {
-   "id": "7caa17b192",
-   "series": "92367dc9b3",
-   "title": "Des Moines Burning Boat Festival",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 1080,
-   "endMinute": 1260,
-   "dates": "Thu, Dec 31",
-   "time": "6–9 PM",
-   "place": "Des Moines Marina",
-   "placeLines": "Des Moines Marina\n410 S 222nd St, Des Moines, WA, 98198",
-   "region": "SOUTH",
-   "category": "SEASONAL",
-   "cost": "$5 – $25",
-   "free": false,
-   "summary": "New Year’s Eve | 6–9 p.m.",
-   "description": "New Year’s Eve | 6–9 p.m. | Des Moines Marina Pier North Parking Lot**\n\nRing in 2027 at this family-friendly celebration benefiting the City of Des Moines Community Enrichment Services, including Parks and Recreation youth scholarships.\n\nWarm up around **22 fire pits—10 more than last year**—and enjoy s’mores, hot cocoa, food trucks, beer and wine, and music from Plutonium Media Productions. Kids can enjoy face painting, crafts, a scavenger hunt, and a cookie walk.\n\nWrite down a hope for 2027 or something you’re ready to leave behind, then place your note in the model wooden boat built by Maritime High School. **At 8 p.m., the boat will be set ablaze** in a community tradition of hope and renewal.\n\nRegister here.",
-   "url": "https://www.parentmap.com/calendar/des-moines-burning-boat-festival/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775080290639-screenshot-2023-12-18-100947-392c1a47ef8f.png",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Des Moines Marina, 410 S 222nd St, Des Moines, WA, 98198",
-   "calendar": {
-    "allDay": false,
-    "start": "2027-01-01T02:00:00Z",
-    "end": "2027-01-01T05:00:00Z",
-    "notes": "New Year’s Eve | 6–9 p.m.\n\nhttps://www.parentmap.com/calendar/des-moines-burning-boat-festival/"
-   },
-   "firstSeen": "2026-12-12T04:20:27Z"
+   "revision": 44,
+   "changed": "2027-01-01T18:56:00Z"
   },
   {
    "id": "0177f68112",
@@ -1045,39 +506,6 @@
    "firstSeen": "2026-12-12T04:20:27Z",
    "revision": 3,
    "changed": "2026-12-15T08:47:22Z"
-  },
-  {
-   "id": "d399845ee0",
-   "series": "a2dfbc3a4b",
-   "title": "All Ages NYE Glow Party",
-   "start": "2026-12-31",
-   "end": "2026-12-31",
-   "startMinute": 1170,
-   "endMinute": 1290,
-   "dates": "Thu, Dec 31",
-   "time": "7:30–9:30 PM",
-   "place": "Mosaic Room, Seattle",
-   "placeLines": "Mosaic Room, Seattle\n11742 15th Ave NE, Seattle, WA, 98125",
-   "region": "SEATTLE",
-   "category": "SEASONAL",
-   "cost": "$14",
-   "free": false,
-   "summary": "Family-Friendly New Year’s Eve Glow Party Ring in the New Year with a fun, festive celebration!",
-   "description": "Family-Friendly New Year’s Eve Glow Party\n\nRing in the New Year with a fun, festive celebration! This is a family-friendly New Year’s Eve party featuring music, dancing, glow vibes, games, and a New York countdown at 9 — perfect for all ages.\n\nJoin us for:\nGlow dance party + music\nDrinks and snacks included\nA few games and activities\n9:00 PM “New York” Ball Drop Countdown (Perfect for kids who want the NYE excitement without staying up late!)\n\nWhat to Wear\nWear fancy white and silver with glow accessories! We’ve got extra strong black lights this year so anyone in white will glow bright!\n\nPricing\nFamily of 2 $39 ($19.50 each)\nFamily of 3 $48 ($16 each)\nFamily of 4 $60 ($15 each)\nFamily of 5 $70 ($14 each)",
-   "url": "https://www.parentmap.com/calendar/all-ages-nye-glow-party/",
-   "image": "https://www.parentmap.com/wp-content/uploads/2026/04/1775189289629-img_6502-1024x683-7f12f0e291eb.jpg",
-   "imageCredit": "ParentMap",
-   "sources": [
-    "ParentMap"
-   ],
-   "map": "Mosaic Room, 11742 15th Ave NE, Seattle, WA, 98125",
-   "calendar": {
-    "allDay": false,
-    "start": "2027-01-01T03:30:00Z",
-    "end": "2027-01-01T05:30:00Z",
-    "notes": "Family-Friendly New Year’s Eve Glow Party Ring in the New Year with a fun, festive celebration!\n\nhttps://www.parentmap.com/calendar/all-ages-nye-glow-party/"
-   },
-   "firstSeen": "2026-12-12T04:20:27Z"
   },
   {
    "id": "d6dcfacc29",
@@ -1213,8 +641,7 @@
    },
    "firstSeen": "2026-12-15T08:47:22Z",
    "revision": 1,
-   "changed": "2026-12-29T18:57:00Z",
-   "keptSince": "2026-12-31T18:54:06Z"
+   "changed": "2026-12-29T18:57:00Z"
   },
   {
    "id": "f4a9103e22",
